@@ -1,0 +1,32 @@
+{
+  "generation_wall_seconds": 1070.188462833,
+  "n_generated": 819,
+  "seconds_per_example": 1.3067014198205127,
+  "generated_tokens_per_second": 37.13364643718956,
+  "generation_peak_gpu_bytes": 1216845824,
+  "generation_peak_gpu_reason": null,
+  "generation_hardware": {
+    "device": "cuda",
+    "precision": "FP32",
+    "gpu": "Tesla T4",
+    "cuda": "13.0",
+    "software": {
+      "python": "3.13.18",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "packages": {
+        "torch": "2.14.1+cu130",
+        "transformers": "4.57.3",
+        "tokenizers": "0.22.2",
+        "numpy": "2.4.6",
+        "sentencepiece": "0.2.1",
+        "safetensors": "0.8.0",
+        "huggingface-hub": "0.36.2",
+        "rouge-score": "0.1.2",
+        "spacy": "3.8.21",
+        "nltk": "3.10.4"
+      }
+    }
+  },
+  "warmup_examples": 4,
+  "inference_batch_size": 1
+}

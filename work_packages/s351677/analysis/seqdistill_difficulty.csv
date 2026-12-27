@@ -1,0 +1,13 @@
+model,grouping,group,count,mean_gap,mean_preference
+small,edit_ratio,low,2,0.3322969675064087,1.0
+small,edit_ratio,medium,11,0.5816430937160145,1.0
+small,edit_ratio,high,47,0.5134356224790533,0.8936170212765957
+small,word_length,negative_shorter,23,0.4011172470839127,0.8695652173913043
+small,word_length,equal,3,0.5137134393056234,1.0
+small,word_length,negative_longer,34,0.6008030947516946,0.9411764705882353
+base,edit_ratio,low,2,0.4187513589859009,1.0
+base,edit_ratio,medium,11,0.6773592775518243,1.0
+base,edit_ratio,high,47,0.6323670022031094,0.9361702127659575
+base,word_length,negative_shorter,23,0.5303415682004846,0.8695652173913043
+base,word_length,equal,3,0.6041455268859863,1.0
+base,word_length,negative_longer,34,0.7058650360387915,1.0

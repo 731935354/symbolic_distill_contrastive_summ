@@ -1,0 +1,14 @@
+{
+  "small": {
+    "human": 577,
+    "teacher_pos_0": 580,
+    "teacher_pos_1": 615,
+    "teacher_pos_2": 628
+  },
+  "base": {
+    "human": 577,
+    "teacher_pos_0": 580,
+    "teacher_pos_1": 615,
+    "teacher_pos_2": 628
+  }
+}

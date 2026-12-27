@@ -1,0 +1,25 @@
+{
+  "student_id": "s351677",
+  "method": "seqdistill",
+  "seed": 42,
+  "models": {
+    "small": {"repo_id": "google/flan-t5-small", "revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab"},
+    "base": {"repo_id": "google/flan-t5-base", "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2"}
+  },
+  "prefix": "summarize: ",
+  "max_source_tokens": 512,
+  "max_training_target_tokens": 128,
+  "effective_batch_size": 8,
+  "optimizer_updates": 300,
+  "evaluate_every": 50,
+  "learning_rate": 0.00003,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "generation": {
+    "num_beams": 4,
+    "max_new_tokens": 128,
+    "length_penalty": 1.0,
+    "early_stopping": true,
+    "do_sample": false
+  }
+}

@@ -1,0 +1,4 @@
+# Use the CUDA-enabled PyTorch and NumPy supplied by Colab.
+transformers==4.57.3
+sentencepiece==0.2.1
+rouge-score==0.1.2

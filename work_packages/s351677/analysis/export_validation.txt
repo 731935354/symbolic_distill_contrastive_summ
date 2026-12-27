@@ -1,0 +1,3 @@
+small: source hashes, update 200, 300 updates, 819 predictions, seven metrics, 60 stress pairs
+base: source hashes, update 50, 300 updates, 819 predictions, seven metrics, 60 stress pairs
+Both model exports passed. Checkpoint weights are outside this archive check.

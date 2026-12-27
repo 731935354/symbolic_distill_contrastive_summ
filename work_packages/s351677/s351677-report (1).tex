@@ -1,0 +1,28 @@
+% Include in the shared IEEE report. Citation metadata is in references.bib.
+\paragraph{Sequence-level distillation (s351677).}
+Following sequence-level distillation~\cite{zhu2025factualdialogue}, we
+fine-tuned FLAN-T5-small and FLAN-T5-base from their public checkpoints.
+At each draw from 159 training dialogues, the target was drawn uniformly
+from one human reference and three GPT-3.5 Turbo summaries. Both models
+used token cross-entropy, 300 AdamW updates, eight dialogues per update,
+and seed 42. We selected the checkpoint with the highest mean AlignScore
+on 20 development dialogues evaluated every 50 updates.
+
+On 819 test dialogues, Small at update 200 and Base at update 50 reached
+AlignScores of 0.7630 and 0.8268, with ROUGE-L of 0.3082 and 0.3551.
+On a Tesla T4, training including development evaluation took 9.1 minutes
+for Small and 15.1 for Base. Test generation alone took 13.3 and 17.8
+minutes, respectively. Mean output lengths were 36.3 and 33.9 words
+against 20.0 in the references. Relative to the size-matched human-only
+MLE runs, both variants generated longer summaries and scored lower on
+ROUGE-L. Base gained 0.0156 AlignScore, while Small changed by
+\(-0.0043\).
+
+On 60 held-out pairs from 20 dialogues, the intended positive was
+preferred in 55 cases by Small and 57 by Base. Base had a larger
+mean token-normalized log-likelihood gap by 0.114 nats per token (paired
+95\% dialogue-bootstrap interval [0.073, 0.153]). The preference-rate
+difference interval reached zero. Shared errors included attributing a
+cousin to the wrong speaker. These results reflect one seed, automatic
+evaluators and imperfect teacher labels, which limit conclusions about
+generalization and factuality.

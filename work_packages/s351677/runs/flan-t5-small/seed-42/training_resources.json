@@ -1,0 +1,11 @@
+{
+  "training_wall_seconds": 547.8043866939993,
+  "development_seconds": 275.5331755229997,
+  "training_timing_scope": "Includes development scoring, excludes checkpoint writes and asset loading",
+  "training_peak_gpu_bytes": 1771914240,
+  "training_peak_gpu_reason": null,
+  "total_parameters": 76961152,
+  "trainable_parameters": 76961152,
+  "model_weight_bytes": 307867048,
+  "optimizer_updates": 300
+}

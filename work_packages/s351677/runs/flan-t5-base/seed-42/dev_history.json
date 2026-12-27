@@ -1,0 +1,764 @@
+[
+  {
+    "step": 50,
+    "alignscore": 0.8979788601398468,
+    "n_dev": 20,
+    "seconds": 59.235335112999564,
+    "checkpoint": "checkpoints/step-0050",
+    "evaluator": {
+      "backbone": "roberta-base",
+      "mode": "nli_sp",
+      "source": {
+        "url": "https://github.com/yuh-zha/AlignScore.git",
+        "revision": "a0936d5afee642a46b22f6c02a163478447aa493"
+      },
+      "checkpoint": {
+        "repo_id": "yzha/AlignScore",
+        "revision": "8509e78d25bb914939fc585c626500c9b2944249",
+        "checkpoint_sha256": "6aedb637f0596ab29baef91e94466a57f032e02feea654978518919fe0981607"
+      },
+      "backbone_asset": {
+        "repo_id": "FacebookAI/roberta-base",
+        "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+        "weight_file": "model.safetensors",
+        "weight_sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+      },
+      "spacy_model": "3.7.1",
+      "compatibility": "Pinned local backbone passed through Lightning checkpoint loader; torch 2.6.0 with Lightning 1.9.5.",
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.5.3",
+          "huggingface-hub": "0.30.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5",
+          "nltk": "3.9.1"
+        }
+      }
+    },
+    "scores": [
+      {
+        "id": "d2a3071c6ee88ccb54a0ea6e4694e4d2a916f5b470ef34a56c33844cab36c3ed",
+        "alignscore": 0.9275103807449341
+      },
+      {
+        "id": "d3e9419e616c9e84ea6142347b4a2c9126ee26a3a2faf678c5c1bfb06d170081",
+        "alignscore": 0.9600937962532043
+      },
+      {
+        "id": "d513165bf1c089b67024b582989780e9e1c15df112d7ab182c7965bac7b59d20",
+        "alignscore": 0.9899235367774963
+      },
+      {
+        "id": "d5c2747ce2c22e803e92582ba1ae5ae55ffc1b2cfd83b4f4691c2698d54abc0b",
+        "alignscore": 0.7560602426528931
+      },
+      {
+        "id": "d9f8d1cbd0dc508edb12c38bbd6cfb2e202f1d3dc092cabaadad9ff6c27c55ac",
+        "alignscore": 0.9110509753227234
+      },
+      {
+        "id": "dc5ed62d0cccfe8d166b1f02eff891f32121177df079b6722faccfabca73d6ab",
+        "alignscore": 0.8384578824043274
+      },
+      {
+        "id": "dc9ac8377ced64b991b0013c1a4910aed92a525150cefc647253b1e5e92f6893",
+        "alignscore": 0.9601916074752808
+      },
+      {
+        "id": "dd9ed9a257acb47d3efc27128cad5757c3b16afdf7f567f9ccf93c3e573c6ca0",
+        "alignscore": 0.8114393353462219
+      },
+      {
+        "id": "de504a914837bceeba03a01e51e4fb0ee130269b6820a1af2e3c2cbf3e0f0b97",
+        "alignscore": 0.8909908533096313
+      },
+      {
+        "id": "dfb97af18511e04307db83151cfac831cb350cf65123a801cb7a53fcadb1fc52",
+        "alignscore": 0.9365663528442383
+      },
+      {
+        "id": "e1c913b8613a562472b1691bdc46965d910dcb79b790db939937234d4392b45c",
+        "alignscore": 0.9592388868331909
+      },
+      {
+        "id": "e3776188559bad4b18dd49cb4b2fbd60010a3a95db370e2b51b6144186b35dd2",
+        "alignscore": 0.8880935907363892
+      },
+      {
+        "id": "e445bbaa323ddbd8d53700fe2fa72d8d9e179b6fe2972856f0b6654c35bb4129",
+        "alignscore": 0.9901004433631897
+      },
+      {
+        "id": "e4a76e84622f7b936286981befa3781a47099940a1b0babd77755c1e6d2e3deb",
+        "alignscore": 0.8529000282287598
+      },
+      {
+        "id": "e6b13349dc17dc229e096a0440a7bb2fcf6ffaebf85c76f56086c3e3397b0ea5",
+        "alignscore": 0.9205933809280396
+      },
+      {
+        "id": "e6f9cc2bbb9183f1eff4c6ba5a2aa4382dc10cdc11e5ef5e8e87a6d2a38c33a8",
+        "alignscore": 0.983005166053772
+      },
+      {
+        "id": "e77d37a4197f2b996c4bead64d2382501a6dc977be7507240480da5032ad6cf6",
+        "alignscore": 0.9771990776062012
+      },
+      {
+        "id": "e8470b1f73b45689bb9fcee3462be873bd6df8665a1f05d001f69234fefb1903",
+        "alignscore": 0.8228161931037903
+      },
+      {
+        "id": "e9faece92a404804f6bbf4219a048d6d1b53b1b05cc0667bcbf753113e91d57c",
+        "alignscore": 0.9873661994934082
+      },
+      {
+        "id": "ecd9258f8a1ed774b96a28ae7bd0332725177b37d33f98f2284749f9914cf3ab",
+        "alignscore": 0.5959792733192444
+      }
+    ]
+  },
+  {
+    "step": 100,
+    "alignscore": 0.8887520045042038,
+    "n_dev": 20,
+    "seconds": 63.5095243450005,
+    "checkpoint": "checkpoints/step-0100",
+    "evaluator": {
+      "backbone": "roberta-base",
+      "mode": "nli_sp",
+      "source": {
+        "url": "https://github.com/yuh-zha/AlignScore.git",
+        "revision": "a0936d5afee642a46b22f6c02a163478447aa493"
+      },
+      "checkpoint": {
+        "repo_id": "yzha/AlignScore",
+        "revision": "8509e78d25bb914939fc585c626500c9b2944249",
+        "checkpoint_sha256": "6aedb637f0596ab29baef91e94466a57f032e02feea654978518919fe0981607"
+      },
+      "backbone_asset": {
+        "repo_id": "FacebookAI/roberta-base",
+        "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+        "weight_file": "model.safetensors",
+        "weight_sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+      },
+      "spacy_model": "3.7.1",
+      "compatibility": "Pinned local backbone passed through Lightning checkpoint loader; torch 2.6.0 with Lightning 1.9.5.",
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.5.3",
+          "huggingface-hub": "0.30.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5",
+          "nltk": "3.9.1"
+        }
+      }
+    },
+    "scores": [
+      {
+        "id": "d2a3071c6ee88ccb54a0ea6e4694e4d2a916f5b470ef34a56c33844cab36c3ed",
+        "alignscore": 0.9541107416152954
+      },
+      {
+        "id": "d3e9419e616c9e84ea6142347b4a2c9126ee26a3a2faf678c5c1bfb06d170081",
+        "alignscore": 0.9627963900566101
+      },
+      {
+        "id": "d513165bf1c089b67024b582989780e9e1c15df112d7ab182c7965bac7b59d20",
+        "alignscore": 0.9813111424446106
+      },
+      {
+        "id": "d5c2747ce2c22e803e92582ba1ae5ae55ffc1b2cfd83b4f4691c2698d54abc0b",
+        "alignscore": 0.7560602426528931
+      },
+      {
+        "id": "d9f8d1cbd0dc508edb12c38bbd6cfb2e202f1d3dc092cabaadad9ff6c27c55ac",
+        "alignscore": 0.9455587267875671
+      },
+      {
+        "id": "dc5ed62d0cccfe8d166b1f02eff891f32121177df079b6722faccfabca73d6ab",
+        "alignscore": 0.740250825881958
+      },
+      {
+        "id": "dc9ac8377ced64b991b0013c1a4910aed92a525150cefc647253b1e5e92f6893",
+        "alignscore": 0.9601916074752808
+      },
+      {
+        "id": "dd9ed9a257acb47d3efc27128cad5757c3b16afdf7f567f9ccf93c3e573c6ca0",
+        "alignscore": 0.877833902835846
+      },
+      {
+        "id": "de504a914837bceeba03a01e51e4fb0ee130269b6820a1af2e3c2cbf3e0f0b97",
+        "alignscore": 0.951777458190918
+      },
+      {
+        "id": "dfb97af18511e04307db83151cfac831cb350cf65123a801cb7a53fcadb1fc52",
+        "alignscore": 0.9553238153457642
+      },
+      {
+        "id": "e1c913b8613a562472b1691bdc46965d910dcb79b790db939937234d4392b45c",
+        "alignscore": 0.7916107773780823
+      },
+      {
+        "id": "e3776188559bad4b18dd49cb4b2fbd60010a3a95db370e2b51b6144186b35dd2",
+        "alignscore": 0.9313070774078369
+      },
+      {
+        "id": "e445bbaa323ddbd8d53700fe2fa72d8d9e179b6fe2972856f0b6654c35bb4129",
+        "alignscore": 0.989381730556488
+      },
+      {
+        "id": "e4a76e84622f7b936286981befa3781a47099940a1b0babd77755c1e6d2e3deb",
+        "alignscore": 0.9561396837234497
+      },
+      {
+        "id": "e6b13349dc17dc229e096a0440a7bb2fcf6ffaebf85c76f56086c3e3397b0ea5",
+        "alignscore": 0.7638854384422302
+      },
+      {
+        "id": "e6f9cc2bbb9183f1eff4c6ba5a2aa4382dc10cdc11e5ef5e8e87a6d2a38c33a8",
+        "alignscore": 0.7899988889694214
+      },
+      {
+        "id": "e77d37a4197f2b996c4bead64d2382501a6dc977be7507240480da5032ad6cf6",
+        "alignscore": 0.9781937599182129
+      },
+      {
+        "id": "e8470b1f73b45689bb9fcee3462be873bd6df8665a1f05d001f69234fefb1903",
+        "alignscore": 0.7733149528503418
+      },
+      {
+        "id": "e9faece92a404804f6bbf4219a048d6d1b53b1b05cc0667bcbf753113e91d57c",
+        "alignscore": 0.8525269031524658
+      },
+      {
+        "id": "ecd9258f8a1ed774b96a28ae7bd0332725177b37d33f98f2284749f9914cf3ab",
+        "alignscore": 0.8634660243988037
+      }
+    ]
+  },
+  {
+    "step": 150,
+    "alignscore": 0.8204895757138729,
+    "n_dev": 20,
+    "seconds": 65.75116808599978,
+    "checkpoint": "checkpoints/step-0150",
+    "evaluator": {
+      "backbone": "roberta-base",
+      "mode": "nli_sp",
+      "source": {
+        "url": "https://github.com/yuh-zha/AlignScore.git",
+        "revision": "a0936d5afee642a46b22f6c02a163478447aa493"
+      },
+      "checkpoint": {
+        "repo_id": "yzha/AlignScore",
+        "revision": "8509e78d25bb914939fc585c626500c9b2944249",
+        "checkpoint_sha256": "6aedb637f0596ab29baef91e94466a57f032e02feea654978518919fe0981607"
+      },
+      "backbone_asset": {
+        "repo_id": "FacebookAI/roberta-base",
+        "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+        "weight_file": "model.safetensors",
+        "weight_sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+      },
+      "spacy_model": "3.7.1",
+      "compatibility": "Pinned local backbone passed through Lightning checkpoint loader; torch 2.6.0 with Lightning 1.9.5.",
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.5.3",
+          "huggingface-hub": "0.30.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5",
+          "nltk": "3.9.1"
+        }
+      }
+    },
+    "scores": [
+      {
+        "id": "d2a3071c6ee88ccb54a0ea6e4694e4d2a916f5b470ef34a56c33844cab36c3ed",
+        "alignscore": 0.8719760179519653
+      },
+      {
+        "id": "d3e9419e616c9e84ea6142347b4a2c9126ee26a3a2faf678c5c1bfb06d170081",
+        "alignscore": 0.9192598462104797
+      },
+      {
+        "id": "d513165bf1c089b67024b582989780e9e1c15df112d7ab182c7965bac7b59d20",
+        "alignscore": 0.9830134510993958
+      },
+      {
+        "id": "d5c2747ce2c22e803e92582ba1ae5ae55ffc1b2cfd83b4f4691c2698d54abc0b",
+        "alignscore": 0.7560602426528931
+      },
+      {
+        "id": "d9f8d1cbd0dc508edb12c38bbd6cfb2e202f1d3dc092cabaadad9ff6c27c55ac",
+        "alignscore": 0.8696334958076477
+      },
+      {
+        "id": "dc5ed62d0cccfe8d166b1f02eff891f32121177df079b6722faccfabca73d6ab",
+        "alignscore": 0.11706642806529999
+      },
+      {
+        "id": "dc9ac8377ced64b991b0013c1a4910aed92a525150cefc647253b1e5e92f6893",
+        "alignscore": 0.9601916074752808
+      },
+      {
+        "id": "dd9ed9a257acb47d3efc27128cad5757c3b16afdf7f567f9ccf93c3e573c6ca0",
+        "alignscore": 0.877833902835846
+      },
+      {
+        "id": "de504a914837bceeba03a01e51e4fb0ee130269b6820a1af2e3c2cbf3e0f0b97",
+        "alignscore": 0.928240180015564
+      },
+      {
+        "id": "dfb97af18511e04307db83151cfac831cb350cf65123a801cb7a53fcadb1fc52",
+        "alignscore": 0.9482372999191284
+      },
+      {
+        "id": "e1c913b8613a562472b1691bdc46965d910dcb79b790db939937234d4392b45c",
+        "alignscore": 0.6488028168678284
+      },
+      {
+        "id": "e3776188559bad4b18dd49cb4b2fbd60010a3a95db370e2b51b6144186b35dd2",
+        "alignscore": 0.9553859233856201
+      },
+      {
+        "id": "e445bbaa323ddbd8d53700fe2fa72d8d9e179b6fe2972856f0b6654c35bb4129",
+        "alignscore": 0.8716752529144287
+      },
+      {
+        "id": "e4a76e84622f7b936286981befa3781a47099940a1b0babd77755c1e6d2e3deb",
+        "alignscore": 0.9561396837234497
+      },
+      {
+        "id": "e6b13349dc17dc229e096a0440a7bb2fcf6ffaebf85c76f56086c3e3397b0ea5",
+        "alignscore": 0.7621031403541565
+      },
+      {
+        "id": "e6f9cc2bbb9183f1eff4c6ba5a2aa4382dc10cdc11e5ef5e8e87a6d2a38c33a8",
+        "alignscore": 0.5495838522911072
+      },
+      {
+        "id": "e77d37a4197f2b996c4bead64d2382501a6dc977be7507240480da5032ad6cf6",
+        "alignscore": 0.8397955894470215
+      },
+      {
+        "id": "e8470b1f73b45689bb9fcee3462be873bd6df8665a1f05d001f69234fefb1903",
+        "alignscore": 0.902338981628418
+      },
+      {
+        "id": "e9faece92a404804f6bbf4219a048d6d1b53b1b05cc0667bcbf753113e91d57c",
+        "alignscore": 0.8580890893936157
+      },
+      {
+        "id": "ecd9258f8a1ed774b96a28ae7bd0332725177b37d33f98f2284749f9914cf3ab",
+        "alignscore": 0.8343647122383118
+      }
+    ]
+  },
+  {
+    "step": 200,
+    "alignscore": 0.8331098757684231,
+    "n_dev": 20,
+    "seconds": 71.31254440199973,
+    "checkpoint": "checkpoints/step-0200",
+    "evaluator": {
+      "backbone": "roberta-base",
+      "mode": "nli_sp",
+      "source": {
+        "url": "https://github.com/yuh-zha/AlignScore.git",
+        "revision": "a0936d5afee642a46b22f6c02a163478447aa493"
+      },
+      "checkpoint": {
+        "repo_id": "yzha/AlignScore",
+        "revision": "8509e78d25bb914939fc585c626500c9b2944249",
+        "checkpoint_sha256": "6aedb637f0596ab29baef91e94466a57f032e02feea654978518919fe0981607"
+      },
+      "backbone_asset": {
+        "repo_id": "FacebookAI/roberta-base",
+        "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+        "weight_file": "model.safetensors",
+        "weight_sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+      },
+      "spacy_model": "3.7.1",
+      "compatibility": "Pinned local backbone passed through Lightning checkpoint loader; torch 2.6.0 with Lightning 1.9.5.",
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.5.3",
+          "huggingface-hub": "0.30.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5",
+          "nltk": "3.9.1"
+        }
+      }
+    },
+    "scores": [
+      {
+        "id": "d2a3071c6ee88ccb54a0ea6e4694e4d2a916f5b470ef34a56c33844cab36c3ed",
+        "alignscore": 0.9220516085624695
+      },
+      {
+        "id": "d3e9419e616c9e84ea6142347b4a2c9126ee26a3a2faf678c5c1bfb06d170081",
+        "alignscore": 0.9265231490135193
+      },
+      {
+        "id": "d513165bf1c089b67024b582989780e9e1c15df112d7ab182c7965bac7b59d20",
+        "alignscore": 0.9830134510993958
+      },
+      {
+        "id": "d5c2747ce2c22e803e92582ba1ae5ae55ffc1b2cfd83b4f4691c2698d54abc0b",
+        "alignscore": 0.7560602426528931
+      },
+      {
+        "id": "d9f8d1cbd0dc508edb12c38bbd6cfb2e202f1d3dc092cabaadad9ff6c27c55ac",
+        "alignscore": 0.8696334958076477
+      },
+      {
+        "id": "dc5ed62d0cccfe8d166b1f02eff891f32121177df079b6722faccfabca73d6ab",
+        "alignscore": 0.11706642806529999
+      },
+      {
+        "id": "dc9ac8377ced64b991b0013c1a4910aed92a525150cefc647253b1e5e92f6893",
+        "alignscore": 0.9601916074752808
+      },
+      {
+        "id": "dd9ed9a257acb47d3efc27128cad5757c3b16afdf7f567f9ccf93c3e573c6ca0",
+        "alignscore": 0.9013044238090515
+      },
+      {
+        "id": "de504a914837bceeba03a01e51e4fb0ee130269b6820a1af2e3c2cbf3e0f0b97",
+        "alignscore": 0.9709423184394836
+      },
+      {
+        "id": "dfb97af18511e04307db83151cfac831cb350cf65123a801cb7a53fcadb1fc52",
+        "alignscore": 0.5062444806098938
+      },
+      {
+        "id": "e1c913b8613a562472b1691bdc46965d910dcb79b790db939937234d4392b45c",
+        "alignscore": 0.6488028168678284
+      },
+      {
+        "id": "e3776188559bad4b18dd49cb4b2fbd60010a3a95db370e2b51b6144186b35dd2",
+        "alignscore": 0.960151195526123
+      },
+      {
+        "id": "e445bbaa323ddbd8d53700fe2fa72d8d9e179b6fe2972856f0b6654c35bb4129",
+        "alignscore": 0.8712947368621826
+      },
+      {
+        "id": "e4a76e84622f7b936286981befa3781a47099940a1b0babd77755c1e6d2e3deb",
+        "alignscore": 0.9561396837234497
+      },
+      {
+        "id": "e6b13349dc17dc229e096a0440a7bb2fcf6ffaebf85c76f56086c3e3397b0ea5",
+        "alignscore": 0.7621031403541565
+      },
+      {
+        "id": "e6f9cc2bbb9183f1eff4c6ba5a2aa4382dc10cdc11e5ef5e8e87a6d2a38c33a8",
+        "alignscore": 0.9710444211959839
+      },
+      {
+        "id": "e77d37a4197f2b996c4bead64d2382501a6dc977be7507240480da5032ad6cf6",
+        "alignscore": 0.9781937599182129
+      },
+      {
+        "id": "e8470b1f73b45689bb9fcee3462be873bd6df8665a1f05d001f69234fefb1903",
+        "alignscore": 0.902338981628418
+      },
+      {
+        "id": "e9faece92a404804f6bbf4219a048d6d1b53b1b05cc0667bcbf753113e91d57c",
+        "alignscore": 0.8308031558990479
+      },
+      {
+        "id": "ecd9258f8a1ed774b96a28ae7bd0332725177b37d33f98f2284749f9914cf3ab",
+        "alignscore": 0.8682944178581238
+      }
+    ]
+  },
+  {
+    "step": 250,
+    "alignscore": 0.8171264611184597,
+    "n_dev": 20,
+    "seconds": 85.87800718000017,
+    "checkpoint": "checkpoints/step-0250",
+    "evaluator": {
+      "backbone": "roberta-base",
+      "mode": "nli_sp",
+      "source": {
+        "url": "https://github.com/yuh-zha/AlignScore.git",
+        "revision": "a0936d5afee642a46b22f6c02a163478447aa493"
+      },
+      "checkpoint": {
+        "repo_id": "yzha/AlignScore",
+        "revision": "8509e78d25bb914939fc585c626500c9b2944249",
+        "checkpoint_sha256": "6aedb637f0596ab29baef91e94466a57f032e02feea654978518919fe0981607"
+      },
+      "backbone_asset": {
+        "repo_id": "FacebookAI/roberta-base",
+        "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+        "weight_file": "model.safetensors",
+        "weight_sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+      },
+      "spacy_model": "3.7.1",
+      "compatibility": "Pinned local backbone passed through Lightning checkpoint loader; torch 2.6.0 with Lightning 1.9.5.",
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.5.3",
+          "huggingface-hub": "0.30.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5",
+          "nltk": "3.9.1"
+        }
+      }
+    },
+    "scores": [
+      {
+        "id": "d2a3071c6ee88ccb54a0ea6e4694e4d2a916f5b470ef34a56c33844cab36c3ed",
+        "alignscore": 0.9220516085624695
+      },
+      {
+        "id": "d3e9419e616c9e84ea6142347b4a2c9126ee26a3a2faf678c5c1bfb06d170081",
+        "alignscore": 0.8300378322601318
+      },
+      {
+        "id": "d513165bf1c089b67024b582989780e9e1c15df112d7ab182c7965bac7b59d20",
+        "alignscore": 0.9830134510993958
+      },
+      {
+        "id": "d5c2747ce2c22e803e92582ba1ae5ae55ffc1b2cfd83b4f4691c2698d54abc0b",
+        "alignscore": 0.7560602426528931
+      },
+      {
+        "id": "d9f8d1cbd0dc508edb12c38bbd6cfb2e202f1d3dc092cabaadad9ff6c27c55ac",
+        "alignscore": 0.912614107131958
+      },
+      {
+        "id": "dc5ed62d0cccfe8d166b1f02eff891f32121177df079b6722faccfabca73d6ab",
+        "alignscore": 0.11706642806529999
+      },
+      {
+        "id": "dc9ac8377ced64b991b0013c1a4910aed92a525150cefc647253b1e5e92f6893",
+        "alignscore": 0.9286450147628784
+      },
+      {
+        "id": "dd9ed9a257acb47d3efc27128cad5757c3b16afdf7f567f9ccf93c3e573c6ca0",
+        "alignscore": 0.9013044238090515
+      },
+      {
+        "id": "de504a914837bceeba03a01e51e4fb0ee130269b6820a1af2e3c2cbf3e0f0b97",
+        "alignscore": 0.9856868386268616
+      },
+      {
+        "id": "dfb97af18511e04307db83151cfac831cb350cf65123a801cb7a53fcadb1fc52",
+        "alignscore": 0.9482372999191284
+      },
+      {
+        "id": "e1c913b8613a562472b1691bdc46965d910dcb79b790db939937234d4392b45c",
+        "alignscore": 0.804546058177948
+      },
+      {
+        "id": "e3776188559bad4b18dd49cb4b2fbd60010a3a95db370e2b51b6144186b35dd2",
+        "alignscore": 0.960151195526123
+      },
+      {
+        "id": "e445bbaa323ddbd8d53700fe2fa72d8d9e179b6fe2972856f0b6654c35bb4129",
+        "alignscore": 0.8712947368621826
+      },
+      {
+        "id": "e4a76e84622f7b936286981befa3781a47099940a1b0babd77755c1e6d2e3deb",
+        "alignscore": 0.7071753144264221
+      },
+      {
+        "id": "e6b13349dc17dc229e096a0440a7bb2fcf6ffaebf85c76f56086c3e3397b0ea5",
+        "alignscore": 0.501204252243042
+      },
+      {
+        "id": "e6f9cc2bbb9183f1eff4c6ba5a2aa4382dc10cdc11e5ef5e8e87a6d2a38c33a8",
+        "alignscore": 0.9752188324928284
+      },
+      {
+        "id": "e77d37a4197f2b996c4bead64d2382501a6dc977be7507240480da5032ad6cf6",
+        "alignscore": 0.9781937599182129
+      },
+      {
+        "id": "e8470b1f73b45689bb9fcee3462be873bd6df8665a1f05d001f69234fefb1903",
+        "alignscore": 0.6614300608634949
+      },
+      {
+        "id": "e9faece92a404804f6bbf4219a048d6d1b53b1b05cc0667bcbf753113e91d57c",
+        "alignscore": 0.8580890893936157
+      },
+      {
+        "id": "ecd9258f8a1ed774b96a28ae7bd0332725177b37d33f98f2284749f9914cf3ab",
+        "alignscore": 0.7405086755752563
+      }
+    ]
+  },
+  {
+    "step": 300,
+    "alignscore": 0.8117909215390682,
+    "n_dev": 20,
+    "seconds": 76.74957100900065,
+    "checkpoint": "checkpoints/step-0300",
+    "evaluator": {
+      "backbone": "roberta-base",
+      "mode": "nli_sp",
+      "source": {
+        "url": "https://github.com/yuh-zha/AlignScore.git",
+        "revision": "a0936d5afee642a46b22f6c02a163478447aa493"
+      },
+      "checkpoint": {
+        "repo_id": "yzha/AlignScore",
+        "revision": "8509e78d25bb914939fc585c626500c9b2944249",
+        "checkpoint_sha256": "6aedb637f0596ab29baef91e94466a57f032e02feea654978518919fe0981607"
+      },
+      "backbone_asset": {
+        "repo_id": "FacebookAI/roberta-base",
+        "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+        "weight_file": "model.safetensors",
+        "weight_sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+      },
+      "spacy_model": "3.7.1",
+      "compatibility": "Pinned local backbone passed through Lightning checkpoint loader; torch 2.6.0 with Lightning 1.9.5.",
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.5.3",
+          "huggingface-hub": "0.30.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5",
+          "nltk": "3.9.1"
+        }
+      }
+    },
+    "scores": [
+      {
+        "id": "d2a3071c6ee88ccb54a0ea6e4694e4d2a916f5b470ef34a56c33844cab36c3ed",
+        "alignscore": 0.9220516085624695
+      },
+      {
+        "id": "d3e9419e616c9e84ea6142347b4a2c9126ee26a3a2faf678c5c1bfb06d170081",
+        "alignscore": 0.911113440990448
+      },
+      {
+        "id": "d513165bf1c089b67024b582989780e9e1c15df112d7ab182c7965bac7b59d20",
+        "alignscore": 0.9830134510993958
+      },
+      {
+        "id": "d5c2747ce2c22e803e92582ba1ae5ae55ffc1b2cfd83b4f4691c2698d54abc0b",
+        "alignscore": 0.7560602426528931
+      },
+      {
+        "id": "d9f8d1cbd0dc508edb12c38bbd6cfb2e202f1d3dc092cabaadad9ff6c27c55ac",
+        "alignscore": 0.912614107131958
+      },
+      {
+        "id": "dc5ed62d0cccfe8d166b1f02eff891f32121177df079b6722faccfabca73d6ab",
+        "alignscore": 0.11706642806529999
+      },
+      {
+        "id": "dc9ac8377ced64b991b0013c1a4910aed92a525150cefc647253b1e5e92f6893",
+        "alignscore": 0.9286450147628784
+      },
+      {
+        "id": "dd9ed9a257acb47d3efc27128cad5757c3b16afdf7f567f9ccf93c3e573c6ca0",
+        "alignscore": 0.9013044238090515
+      },
+      {
+        "id": "de504a914837bceeba03a01e51e4fb0ee130269b6820a1af2e3c2cbf3e0f0b97",
+        "alignscore": 0.9732151031494141
+      },
+      {
+        "id": "dfb97af18511e04307db83151cfac831cb350cf65123a801cb7a53fcadb1fc52",
+        "alignscore": 0.9482372999191284
+      },
+      {
+        "id": "e1c913b8613a562472b1691bdc46965d910dcb79b790db939937234d4392b45c",
+        "alignscore": 0.804546058177948
+      },
+      {
+        "id": "e3776188559bad4b18dd49cb4b2fbd60010a3a95db370e2b51b6144186b35dd2",
+        "alignscore": 0.960151195526123
+      },
+      {
+        "id": "e445bbaa323ddbd8d53700fe2fa72d8d9e179b6fe2972856f0b6654c35bb4129",
+        "alignscore": 0.8712947368621826
+      },
+      {
+        "id": "e4a76e84622f7b936286981befa3781a47099940a1b0babd77755c1e6d2e3deb",
+        "alignscore": 0.7071753144264221
+      },
+      {
+        "id": "e6b13349dc17dc229e096a0440a7bb2fcf6ffaebf85c76f56086c3e3397b0ea5",
+        "alignscore": 0.501204252243042
+      },
+      {
+        "id": "e6f9cc2bbb9183f1eff4c6ba5a2aa4382dc10cdc11e5ef5e8e87a6d2a38c33a8",
+        "alignscore": 0.9752188324928284
+      },
+      {
+        "id": "e77d37a4197f2b996c4bead64d2382501a6dc977be7507240480da5032ad6cf6",
+        "alignscore": 0.8585290908813477
+      },
+      {
+        "id": "e8470b1f73b45689bb9fcee3462be873bd6df8665a1f05d001f69234fefb1903",
+        "alignscore": 0.6500391960144043
+      },
+      {
+        "id": "e9faece92a404804f6bbf4219a048d6d1b53b1b05cc0667bcbf753113e91d57c",
+        "alignscore": 0.8308031558990479
+      },
+      {
+        "id": "ecd9258f8a1ed774b96a28ae7bd0332725177b37d33f98f2284749f9914cf3ab",
+        "alignscore": 0.7235354781150818
+      }
+    ]
+  }
+]

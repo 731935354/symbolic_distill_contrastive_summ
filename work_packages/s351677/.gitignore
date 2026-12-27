@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+smoke/
+pilot/
+assets/
+external/
+.eval-env/
+runs/**/checkpoints/

@@ -1,0 +1,47 @@
+{
+  "n_dialogues": 20,
+  "n_pairs": 60,
+  "count": 60,
+  "mean_gap": 0.6334950645764669,
+  "mean_preference": 0.95,
+  "gap_ci_95": [
+    0.514788779715697,
+    0.7463547998170056
+  ],
+  "preference_ci_95": [
+    0.8999999999999998,
+    1.0
+  ],
+  "bootstrap_repetitions": 2000,
+  "bootstrap_seed": 2026,
+  "tie_tolerance": 1e-08,
+  "edit_bins": {
+    "low": {
+      "count": 2,
+      "mean_gap": 0.4187513589859009,
+      "mean_preference": 1.0
+    },
+    "medium": {
+      "count": 11,
+      "mean_gap": 0.6773592775518243,
+      "mean_preference": 1.0
+    },
+    "high": {
+      "count": 47,
+      "mean_gap": 0.6323670022031094,
+      "mean_preference": 0.9361702127659575
+    }
+  },
+  "base_minus_small": {
+    "mean_gap_difference": 0.11359269420305888,
+    "mean_preference_difference": 0.03333333333333334,
+    "gap_ci_95": [
+      0.0726463575164479,
+      0.15254603579640386
+    ],
+    "preference_ci_95": [
+      0.0,
+      0.08333333333333337
+    ]
+  }
+}

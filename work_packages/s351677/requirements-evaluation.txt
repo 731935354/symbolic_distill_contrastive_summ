@@ -1,0 +1,20 @@
+# Python 3.11. Install torch 2.6.0 separately from the official CPU/CUDA wheel index.
+transformers==4.30.2
+tokenizers==0.13.3
+huggingface-hub==0.30.2
+sentencepiece==0.2.0
+safetensors==0.5.3
+numpy==1.26.4
+rouge-score==0.1.2
+nltk==3.9.1
+pytorch-lightning==1.9.5
+torchmetrics==0.11.4
+spacy==3.7.5
+scikit-learn==1.5.2
+datasets==2.14.7
+pyarrow==18.1.0
+setuptools==69.5.1
+jsonlines==2.0.0
+tensorboard==2.18.0
+prettytable==3.12.0
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
