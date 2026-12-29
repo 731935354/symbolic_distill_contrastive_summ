@@ -1,0 +1,23 @@
+\paragraph{MarginContrast (s364094).}
+We fine-tuned FLAN-T5-small and FLAN-T5-base with cross-entropy plus a margin
+loss. For each dialogue, one of four correct summaries (one human, three from the
+teacher) was drawn as the cross-entropy target. The margin loss asks the least
+likely of the other three to score at least 15 above the most likely of three
+corrupted summaries. Scores are average log-probabilities per token. Both models
+received 300 updates of eight dialogues with seed 42. Development AlignScore
+selected update 250 for small and 50 for base.
+
+On 819 test dialogues, small and base reached AlignScores of 0.779 and 0.839 and
+ROUGE-L of 0.338 and 0.380. Base was better on every quality metric but took 1.11
+instead of 0.76 seconds per summary on a Tesla T4.
+
+On 60 held-out pairs, small and base preferred the correct summary in 55 and 58
+cases, with mean gaps of 0.647 and 0.748. This preference only needs a gap above
+zero, while the training margin needs 15. No dialogue reached it, so the penalty
+was always active. Compared with SeqDistill, which uses the same targets without
+the margin loss, the gap grew in 56 pairs for small and all 60 for base. However,
+small failed on the same five pairs, and base corrected only one of three errors.
+The margin loss increased confidence more than it changed decisions. A smaller
+margin, which would stop on easy dialogues, should be tested next.
+
+These results use one seed, 20 stress dialogues and imperfect teacher labels.
