@@ -1,0 +1,57 @@
+{
+  "n_dialogues": 20,
+  "n_pairs": 60,
+  "overall": {
+    "gap": {
+      "mean": 0.5264979660511018,
+      "ci95": [
+        0.4108383880058924,
+        0.6346412558853625
+      ]
+    },
+    "preference": {
+      "mean": 0.9333333333333332,
+      "ci95": [
+        0.8666666666666666,
+        0.9833333333333332
+      ]
+    }
+  },
+  "edit_bins": {
+    "low": {
+      "count": 2,
+      "mean_gap": 0.3786332607269287,
+      "mean_preference": 1.0
+    },
+    "medium": {
+      "count": 11,
+      "mean_gap": 0.6427967981858687,
+      "mean_preference": 1.0
+    },
+    "high": {
+      "count": 47,
+      "mean_gap": 0.5055712055652699,
+      "mean_preference": 0.9148936170212766
+    }
+  },
+  "bootstrap_unit": "dialogue",
+  "bootstrap_seed": 2026,
+  "bootstrap_repetitions": 2000,
+  "tie_tolerance": 1e-08,
+  "base_minus_small": {
+    "gap": {
+      "mean": 0.11292680104573567,
+      "ci95": [
+        0.06667583261926968,
+        0.1610114418963591
+      ]
+    },
+    "preference": {
+      "mean": 0.05,
+      "ci95": [
+        0.0,
+        0.10000000000000002
+      ]
+    }
+  }
+}

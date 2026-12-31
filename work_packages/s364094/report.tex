@@ -13,8 +13,8 @@ instead of 0.76 seconds per summary on a Tesla T4.
 
 On 60 held-out pairs, small and base preferred the correct summary in 55 and 58
 cases, with mean gaps of 0.647 and 0.748. This preference only needs a gap above
-zero, while the training margin needs 15. No dialogue reached it, so the penalty
-was always active. Compared with SeqDistill, which uses the same targets without
+zero, while the training margin needs 15. No stress dialogue reached it, and
+training logs show the penalty was always active. Compared with SeqDistill, which uses the same targets without
 the margin loss, the gap grew in 56 pairs for small and all 60 for base. However,
 small failed on the same five pairs, and base corrected only one of three errors.
 The margin loss increased confidence more than it changed decisions. A smaller
