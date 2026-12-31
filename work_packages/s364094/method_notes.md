@@ -27,11 +27,24 @@ CE is averaged over all target tokens of the 8 dialogues in an update, the hinge
 
 ## Deviations from the team plan
 
-- The experiments were run in a Colab notebook, not through a `run.py` command-line interface.
+- The experiments were run in a Colab notebook. `run.py` was written afterwards from the same code. See the checks below.
 - Library versions are those of Colab (transformers 5.24.1, torch 2.14.1, Tesla T4), not transformers 4.30.2. SeqDistill (s351677) used the same GPU and torch version with transformers 4.57.3. MLE and PairContrast used other GPUs, so timings must not be compared with them.
-- The FLAN-T5 revision was not pinned: the current public version was loaded. The SHA-256 of both fine-tuned checkpoints is in `runs/*/seed-42/config.json`.
+- The FLAN-T5 revision was not pinned in the notebook: the current public version was loaded. `run.py` pins the revisions used by s341418. The SHA-256 of both fine-tuned checkpoints is in `runs/*/seed-42/config.json`.
 - Per-update dialogue IDs were not logged. They follow from the two seeds, `random.Random(42)` for dialogues and `random.Random(43)` for targets.
 - The small model was trained on 25 December in an earlier session of the same notebook. Its cell output was not kept, but its full log is in `runs/flan-t5-small/seed-42/`.
+
+## Checks of `run.py` against the notebook results
+
+Run in Colab on a Tesla T4 with transformers 5.24.1:
+
+| Check | Result |
+| --- | --- |
+| Stress scores from both saved models | Identical, 60 of 60 pairs per model |
+| First 20 test summaries from both saved models | Identical |
+| First 10 training updates of small | Largest difference 2e-7 in CE and 3e-7 in the gap |
+| AlignScore of the 819 small test summaries | Identical |
+
+`analyze` rebuilds the committed tables and stress summaries exactly from the saved scores. A full training run and UniEval were not repeated through `run.py`.
 
 ## Limitations
 
