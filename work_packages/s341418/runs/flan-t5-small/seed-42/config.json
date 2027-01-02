@@ -1,0 +1,223 @@
+{
+  "schema_version": "rawr-results-v1",
+  "protocol": "rawr-fast-2026-12-06",
+  "student_id": "s341418",
+  "method": "mle",
+  "model": "google/flan-t5-small",
+  "seed": 42,
+  "run_id": "s341418__mle__flan-t5-small__seed42",
+  "pilot": false,
+  "experiment": {
+    "schema_version": "rawr-results-v1",
+    "protocol": "rawr-fast-2026-12-06",
+    "student_id": "s341418",
+    "method": "mle",
+    "split_protocol": "rawr-2026-v2",
+    "seed": 42,
+    "source_prefix": "summarize: ",
+    "max_source_tokens": 512,
+    "max_target_tokens": 128,
+    "training": {
+      "steps": 300,
+      "microbatch_dialogues": 1,
+      "effective_batch_dialogues": 8,
+      "learning_rate": 3e-05,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "epsilon": 1e-08,
+      "weight_decay": 0.01,
+      "gradient_clip_norm": 1.0,
+      "warmup_steps": 0,
+      "eval_every": 50,
+      "precision": "float32",
+      "label_smoothing": 0.0,
+      "checkpoint_metric": "dev_alignscore",
+      "checkpoint_tie_break": "earliest_step"
+    },
+    "generation": {
+      "do_sample": false,
+      "num_beams": 4,
+      "max_new_tokens": 128,
+      "length_penalty": 1.0,
+      "early_stopping": true
+    },
+    "evaluation": {
+      "inference_batch_size": 1,
+      "warmup_examples": 4,
+      "alignscore_model": "roberta-base",
+      "alignscore_mode": "nli_sp",
+      "unieval_model": "MingZhong/unieval-sum",
+      "rouge_use_stemmer": false,
+      "score_scale": "0-1",
+      "stress_target_truncation": false,
+      "stress_tie_tolerance": 1e-08,
+      "bootstrap_repetitions": 2000,
+      "bootstrap_seed": 2026
+    },
+    "model_asset": {
+      "repo_id": "google/flan-t5-small",
+      "revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+      "weight_file": "model.safetensors",
+      "weight_sha256": "495fa51e204676f1a857a9fc13c4c89f3f5ba9f480b898cebca02add25e6d749"
+    },
+    "split_manifest_sha256": "1ad3da329eb44608df2551cc533f88bb72006e66a2b17d061dfe4469c3f934ca",
+    "pilot": false
+  },
+  "experiment_fingerprint": "cf63da2f1c49e946b158c0eb01d34cabf7c3fec30c9cf38aa1a7b1b9520689c4",
+  "data_hashes": {
+    "samsum_contrast_200.jsonl": "0d0ed8923cc2cd1066e58292b7d1f8c5b5af1fc68f67d4f127a66c2db5383020",
+    "samsum.test.json": "020c2fc43360a2c5d4655cf32e818f2ca48c3511dcd3a0433b74ebae19e2061f"
+  },
+  "model_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+  "tokenizer_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+  "provenance": {
+    "git_commit": "90984916cf317260e97d3cf0e80e880f1480f35a",
+    "package_source_sha256": {
+      "analysis.py": "3bff7cb54474e984280855faa144854e0cf50bf0a610a568d81745b7a61b7fca",
+      "common.py": "e543e29a0fcb684a173dd3f6ada233718b46ca7d466d6e367b82a41fe441f641",
+      "data.py": "5dbee7aa398e8b8d3e40c01e849aa5f44f94c53a8e95c2e2730ec7481e69f6ef",
+      "evaluation.py": "5d0cb5864c8adb2693384fc6037f1d415c769e66c7cf540e597376f3e35f559b",
+      "execute.py": "da58a40d0eae3430d431473c36933c5e4c9edb81151f5051c18e58af9f9af890",
+      "method.py": "45b8061d38113120b6db01b3ab4d0404f65dfcc9fe70f2b9cb3d5ad8c7f7c755",
+      "metric_worker.py": "22295a4e14716db7303249c6d81236288c56f4db1c8c9545a0780d55203b7679",
+      "run.py": "d6055f52f1a40f0a1f6a7f5d6799cb6504a3dd8028faa70f3a85078ccff25eca",
+      "setup_assets.py": "0f26a38ad96f778055b3e8a77513c2142fdedb68f306841f063aeb536b6e0a6a",
+      "test_package.py": "668cf9d8d4fffd71b53da846dbf0d2afe6fc447e373d9c5d25e5ef6e84275e90",
+      "validation.py": "cc3b77625399ae49ca0ce7321c7f93abcd37fe859a92fd4efc67644884a515fa"
+    }
+  },
+  "status": "trained",
+  "selected_checkpoint": "checkpoints/step-0150",
+  "selected_update": 150,
+  "actual_seed_count": 1,
+  "deviations": [
+    "Low-data 159/20/20 adaptation, fixed 300-update budget and single seed.",
+    "Manual PyTorch MLE loop around standard T5; avoids released trainer test leakage."
+  ],
+  "training_hardware": {
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "cpu": "x86_64",
+    "host": "alienware-workstation",
+    "precision": "float32",
+    "threads": 4,
+    "cuda_runtime": "12.4",
+    "software": {
+      "python": "3.11.18",
+      "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+      "packages": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.30.2",
+        "tokenizers": "0.13.3",
+        "numpy": "1.26.4",
+        "sentencepiece": "0.2.0",
+        "safetensors": "0.4.5",
+        "huggingface-hub": "0.26.2",
+        "rouge-score": "0.1.2",
+        "spacy": "3.7.5",
+        "pytorch-lightning": "1.9.5"
+      }
+    }
+  },
+  "selected_dev_alignscore": 0.8448915414512157,
+  "checkpoint_weights_sha256": {
+    "model.safetensors": "0011cfd625990c03f577d3355e1ab171cd41b78d96f298e3c3dc290eaa1a36fb"
+  },
+  "evaluator_versions": {
+    "alignscore": {
+      "backbone": "roberta-base",
+      "mode": "nli_sp",
+      "source": {
+        "url": "https://github.com/yuh-zha/AlignScore.git",
+        "revision": "a0936d5afee642a46b22f6c02a163478447aa493"
+      },
+      "checkpoint": {
+        "repo_id": "yzha/AlignScore",
+        "revision": "8509e78d25bb914939fc585c626500c9b2944249",
+        "checkpoint_sha256": "6aedb637f0596ab29baef91e94466a57f032e02feea654978518919fe0981607"
+      },
+      "backbone_asset": {
+        "repo_id": "FacebookAI/roberta-base",
+        "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+        "weight_file": "model.safetensors",
+        "weight_sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+      },
+      "spacy_model": "3.7.1",
+      "compatibility": "Pinned local backbone passed through Lightning checkpoint loader; torch 2.6.0 with Lightning 1.9.5.",
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.4.5",
+          "huggingface-hub": "0.26.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5"
+        }
+      }
+    },
+    "unieval": {
+      "source": {
+        "url": "https://github.com/maszhongming/UniEval.git",
+        "revision": "d33e7b6cfebe97b2bafe435adbd818230d5a416a"
+      },
+      "model": {
+        "repo_id": "MingZhong/unieval-sum",
+        "revision": "ed8da5a8aa01b19d49a5f8738d382ced54b73ad0",
+        "weight_file": "pytorch_model.bin",
+        "weight_sha256": "5965efa9fb9ba88b0b7dc4e074e247119ee62e1e105ea314d2af50c91b32354f"
+      },
+      "max_input_length": 1024,
+      "batch_size": 1,
+      "dimensions": [
+        "coherence",
+        "fluency",
+        "relevance"
+      ],
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.4.5",
+          "huggingface-hub": "0.26.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5"
+        }
+      }
+    },
+    "rouge": {
+      "aggregation": "arithmetic mean of per-example F1",
+      "use_stemmer": false,
+      "scale": "0-1",
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.4.5",
+          "huggingface-hub": "0.26.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+-r requirements.txt
+prettytable==3.12.0
+# Official UniEval source revision is fixed in assets.lock.json by setup_assets.py.

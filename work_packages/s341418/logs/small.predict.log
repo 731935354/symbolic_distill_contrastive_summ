@@ -1,0 +1,48 @@
+
+Command started 2026-12-06T19:04:39.869534+00:00: ['predict', '--model', 'small', '--seed', '42', '--device', 'cuda:0']
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Token indices sequence length is longer than the specified maximum sequence length for this model (522 > 512). Running this sequence through the model will result in indexing errors
+small: generated 20/819
+small: generated 40/819
+small: generated 60/819
+small: generated 80/819
+small: generated 100/819
+small: generated 120/819
+small: generated 140/819
+small: generated 160/819
+small: generated 180/819
+small: generated 200/819
+small: generated 220/819
+small: generated 240/819
+small: generated 260/819
+small: generated 280/819
+small: generated 300/819
+small: generated 320/819
+small: generated 340/819
+small: generated 360/819
+small: generated 380/819
+small: generated 400/819
+small: generated 420/819
+small: generated 440/819
+small: generated 460/819
+small: generated 480/819
+small: generated 500/819
+small: generated 520/819
+small: generated 540/819
+small: generated 560/819
+small: generated 580/819
+small: generated 600/819
+small: generated 620/819
+small: generated 640/819
+small: generated 660/819
+small: generated 680/819
+small: generated 700/819
+small: generated 720/819
+small: generated 740/819
+small: generated 760/819
+small: generated 780/819
+small: generated 800/819
+{
+  "predictions": 819
+}

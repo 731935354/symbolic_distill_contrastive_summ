@@ -1,0 +1,204 @@
+{
+  "schema_version": "rawr-results-v1",
+  "protocol": "rawr-fast-2026-12-06",
+  "student_id": "s341418",
+  "method": "mle",
+  "model": "google/flan-t5-small",
+  "seed": 42,
+  "run_id": "s341418__mle__flan-t5-small__seed42__pilot",
+  "pilot": true,
+  "status": "complete",
+  "n_test": 0,
+  "n_dev_pilot": 2,
+  "quality": {
+    "alignscore": 0.7228931337594986,
+    "unieval_coherence": 0.7343661857168133,
+    "unieval_fluency": 0.9537759135431858,
+    "unieval_relevance": 0.8011151803861248,
+    "rouge1": 0.3846153846153847,
+    "rouge2": 0.16666666666666666,
+    "rougeL": 0.3461538461538462
+  },
+  "resources": {
+    "training_wall_seconds": 17.456957415037323,
+    "development_seconds": 15.03553582902532,
+    "training_peak_gpu_bytes": 1556179456,
+    "training_peak_gpu_reason": null,
+    "training_hardware": {
+      "device": "cuda:0",
+      "gpu": "NVIDIA GeForce RTX 2080 Ti",
+      "cpu": "x86_64",
+      "host": "alienware-workstation",
+      "precision": "float32",
+      "threads": 4,
+      "cuda_runtime": "12.4",
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.4.5",
+          "huggingface-hub": "0.26.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5"
+        }
+      }
+    },
+    "total_parameters": 76961152,
+    "trainable_parameters": 76961152,
+    "model_weight_bytes": 307867048,
+    "optimizer_updates": 2,
+    "resumed": false,
+    "timing_note": "Includes development evaluation and checkpoint I/O; excludes loading/downloads.",
+    "generation_wall_seconds": 0.5660992890479974,
+    "seconds_per_example": 0.2830496445239987,
+    "generated_tokens_per_second": 51.227762622293625,
+    "generation_peak_gpu_bytes": 380311552,
+    "generation_peak_gpu_reason": null,
+    "generation_hardware": {
+      "device": "cuda:0",
+      "gpu": "NVIDIA GeForce RTX 2080 Ti",
+      "cpu": "x86_64",
+      "host": "alienware-workstation",
+      "precision": "float32",
+      "threads": 4,
+      "cuda_runtime": "12.4",
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.4.5",
+          "huggingface-hub": "0.26.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5"
+        }
+      }
+    },
+    "inference_batch_size": 1,
+    "warmup_examples": 4,
+    "n_generated": 2,
+    "generation_settings": {
+      "do_sample": false,
+      "num_beams": 4,
+      "max_new_tokens": 128,
+      "length_penalty": 1.0,
+      "early_stopping": true
+    },
+    "predictions_sha256": "71967a67d2dc274b099f06ef56e48179feef97e6df5ba1288662129d77f5499c"
+  },
+  "metric_versions": {
+    "alignscore": {
+      "backbone": "roberta-base",
+      "mode": "nli_sp",
+      "source": {
+        "url": "https://github.com/yuh-zha/AlignScore.git",
+        "revision": "a0936d5afee642a46b22f6c02a163478447aa493"
+      },
+      "checkpoint": {
+        "repo_id": "yzha/AlignScore",
+        "revision": "8509e78d25bb914939fc585c626500c9b2944249",
+        "checkpoint_sha256": "6aedb637f0596ab29baef91e94466a57f032e02feea654978518919fe0981607"
+      },
+      "backbone_asset": {
+        "repo_id": "FacebookAI/roberta-base",
+        "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+        "weight_file": "model.safetensors",
+        "weight_sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+      },
+      "spacy_model": "3.7.1",
+      "compatibility": "Pinned local backbone passed through Lightning checkpoint loader; torch 2.6.0 with Lightning 1.9.5.",
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.4.5",
+          "huggingface-hub": "0.26.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5"
+        }
+      }
+    },
+    "unieval": {
+      "source": {
+        "url": "https://github.com/maszhongming/UniEval.git",
+        "revision": "d33e7b6cfebe97b2bafe435adbd818230d5a416a"
+      },
+      "model": {
+        "repo_id": "MingZhong/unieval-sum",
+        "revision": "ed8da5a8aa01b19d49a5f8738d382ced54b73ad0",
+        "weight_file": "pytorch_model.bin",
+        "weight_sha256": "5965efa9fb9ba88b0b7dc4e074e247119ee62e1e105ea314d2af50c91b32354f"
+      },
+      "max_input_length": 1024,
+      "batch_size": 1,
+      "dimensions": [
+        "coherence",
+        "fluency",
+        "relevance"
+      ],
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.4.5",
+          "huggingface-hub": "0.26.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5"
+        }
+      }
+    },
+    "rouge": {
+      "aggregation": "arithmetic mean of per-example F1",
+      "use_stemmer": false,
+      "scale": "0-1",
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.4.5",
+          "huggingface-hub": "0.26.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5"
+        }
+      }
+    }
+  },
+  "units": {
+    "quality": "0-1",
+    "time": "seconds",
+    "memory": "bytes"
+  },
+  "limitations": [
+    "Low-data adaptation; one seed; automatic metrics are imperfect.",
+    "Completion here describes E1 scoring only; check --stage complete also checks E2 and reports."
+  ]
+}

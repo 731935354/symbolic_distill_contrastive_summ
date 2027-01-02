@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "models": 2,
+  "predictions_per_model": 819,
+  "stress_pairs_per_model": 60
+}

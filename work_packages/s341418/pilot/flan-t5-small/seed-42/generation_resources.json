@@ -1,0 +1,43 @@
+{
+  "generation_wall_seconds": 0.5660992890479974,
+  "seconds_per_example": 0.2830496445239987,
+  "generated_tokens_per_second": 51.227762622293625,
+  "generation_peak_gpu_bytes": 380311552,
+  "generation_peak_gpu_reason": null,
+  "generation_hardware": {
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "cpu": "x86_64",
+    "host": "alienware-workstation",
+    "precision": "float32",
+    "threads": 4,
+    "cuda_runtime": "12.4",
+    "software": {
+      "python": "3.11.18",
+      "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+      "packages": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.30.2",
+        "tokenizers": "0.13.3",
+        "numpy": "1.26.4",
+        "sentencepiece": "0.2.0",
+        "safetensors": "0.4.5",
+        "huggingface-hub": "0.26.2",
+        "rouge-score": "0.1.2",
+        "spacy": "3.7.5",
+        "pytorch-lightning": "1.9.5"
+      }
+    }
+  },
+  "inference_batch_size": 1,
+  "warmup_examples": 4,
+  "n_generated": 2,
+  "generation_settings": {
+    "do_sample": false,
+    "num_beams": 4,
+    "max_new_tokens": 128,
+    "length_penalty": 1.0,
+    "early_stopping": true
+  },
+  "predictions_sha256": "71967a67d2dc274b099f06ef56e48179feef97e6df5ba1288662129d77f5499c"
+}

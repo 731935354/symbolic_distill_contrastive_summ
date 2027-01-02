@@ -1,0 +1,46 @@
+[
+  {
+    "step": 2,
+    "alignscore": 0.7228931337594986,
+    "n_dev": 2,
+    "checkpoint": "checkpoints/step-0002",
+    "seconds": 15.03553582902532,
+    "metric_provenance": {
+      "backbone": "roberta-base",
+      "mode": "nli_sp",
+      "source": {
+        "url": "https://github.com/yuh-zha/AlignScore.git",
+        "revision": "a0936d5afee642a46b22f6c02a163478447aa493"
+      },
+      "checkpoint": {
+        "repo_id": "yzha/AlignScore",
+        "revision": "8509e78d25bb914939fc585c626500c9b2944249",
+        "checkpoint_sha256": "6aedb637f0596ab29baef91e94466a57f032e02feea654978518919fe0981607"
+      },
+      "backbone_asset": {
+        "repo_id": "FacebookAI/roberta-base",
+        "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+        "weight_file": "model.safetensors",
+        "weight_sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+      },
+      "spacy_model": "3.7.1",
+      "compatibility": "Pinned local backbone passed through Lightning checkpoint loader; torch 2.6.0 with Lightning 1.9.5.",
+      "software": {
+        "python": "3.11.18",
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+        "packages": {
+          "torch": "2.6.0+cu124",
+          "transformers": "4.30.2",
+          "tokenizers": "0.13.3",
+          "numpy": "1.26.4",
+          "sentencepiece": "0.2.0",
+          "safetensors": "0.4.5",
+          "huggingface-hub": "0.26.2",
+          "rouge-score": "0.1.2",
+          "spacy": "3.7.5",
+          "pytorch-lightning": "1.9.5"
+        }
+      }
+    }
+  }
+]

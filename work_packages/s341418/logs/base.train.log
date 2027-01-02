@@ -1,0 +1,271 @@
+
+Command started 2026-12-06T19:15:44.592977+00:00: ['train', '--model', 'base', '--seed', '42', '--device', 'cuda:0']
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+base update 1/300: CE=1.71094
+base update 10/300: CE=1.44926
+base update 20/300: CE=1.35190
+base update 30/300: CE=1.70053
+base update 40/300: CE=1.17881
+base update 50/300: CE=1.23493
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.layer_norm.bias', 'lm_head.dense.weight', 'lm_head.bias', 'lm_head.layer_norm.weight', 'lm_head.dense.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/lightning_fabric/utilities/cloud_io.py:51: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  return torch.load(f, map_location=map_location)  # type: ignore[arg-type]
+Lightning automatically upgraded your loaded checkpoint from v1.7.7 to v1.9.5. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint --file work_packages/s341418/assets/alignscore/AlignScore-base.ckpt`
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.layer_norm.bias', 'lm_head.dense.weight', 'lm_head.bias', 'lm_head.layer_norm.weight', 'lm_head.dense.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+dev step=50 AlignScore=0.852730; selected=50
+base update 60/300: CE=1.46432
+base update 70/300: CE=1.28461
+base update 80/300: CE=1.28548
+base update 90/300: CE=0.89010
+base update 100/300: CE=1.15121
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.layer_norm.weight', 'lm_head.layer_norm.bias', 'lm_head.dense.weight', 'lm_head.bias', 'lm_head.dense.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.weight', 'roberta.pooler.dense.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/lightning_fabric/utilities/cloud_io.py:51: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  return torch.load(f, map_location=map_location)  # type: ignore[arg-type]
+Lightning automatically upgraded your loaded checkpoint from v1.7.7 to v1.9.5. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint --file work_packages/s341418/assets/alignscore/AlignScore-base.ckpt`
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.layer_norm.weight', 'lm_head.layer_norm.bias', 'lm_head.dense.weight', 'lm_head.bias', 'lm_head.dense.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.weight', 'roberta.pooler.dense.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+dev step=100 AlignScore=0.835971; selected=50
+base update 110/300: CE=1.25786
+base update 120/300: CE=1.31993
+base update 130/300: CE=1.39199
+base update 140/300: CE=1.02726
+base update 150/300: CE=1.04009
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.dense.bias', 'lm_head.layer_norm.weight', 'lm_head.bias', 'lm_head.dense.weight', 'lm_head.layer_norm.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.weight', 'roberta.pooler.dense.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/lightning_fabric/utilities/cloud_io.py:51: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  return torch.load(f, map_location=map_location)  # type: ignore[arg-type]
+Lightning automatically upgraded your loaded checkpoint from v1.7.7 to v1.9.5. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint --file work_packages/s341418/assets/alignscore/AlignScore-base.ckpt`
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.dense.bias', 'lm_head.layer_norm.weight', 'lm_head.bias', 'lm_head.dense.weight', 'lm_head.layer_norm.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.weight', 'roberta.pooler.dense.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+dev step=150 AlignScore=0.828055; selected=50
+base update 160/300: CE=1.08252
+base update 170/300: CE=1.33985
+base update 180/300: CE=1.05541
+base update 190/300: CE=1.09348
+base update 200/300: CE=0.95742
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.layer_norm.weight', 'lm_head.bias', 'lm_head.dense.weight', 'lm_head.dense.bias', 'lm_head.layer_norm.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.weight', 'roberta.pooler.dense.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/lightning_fabric/utilities/cloud_io.py:51: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  return torch.load(f, map_location=map_location)  # type: ignore[arg-type]
+Lightning automatically upgraded your loaded checkpoint from v1.7.7 to v1.9.5. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint --file work_packages/s341418/assets/alignscore/AlignScore-base.ckpt`
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.layer_norm.weight', 'lm_head.bias', 'lm_head.dense.weight', 'lm_head.dense.bias', 'lm_head.layer_norm.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.weight', 'roberta.pooler.dense.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+dev step=200 AlignScore=0.831191; selected=50
+base update 210/300: CE=1.04815
+base update 220/300: CE=0.94029
+base update 230/300: CE=0.98979
+base update 240/300: CE=1.20283
+base update 250/300: CE=1.11546
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.dense.bias', 'lm_head.layer_norm.bias', 'lm_head.dense.weight', 'lm_head.layer_norm.weight', 'lm_head.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.weight', 'roberta.pooler.dense.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/lightning_fabric/utilities/cloud_io.py:51: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  return torch.load(f, map_location=map_location)  # type: ignore[arg-type]
+Lightning automatically upgraded your loaded checkpoint from v1.7.7 to v1.9.5. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint --file work_packages/s341418/assets/alignscore/AlignScore-base.ckpt`
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.dense.bias', 'lm_head.layer_norm.bias', 'lm_head.dense.weight', 'lm_head.layer_norm.weight', 'lm_head.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.weight', 'roberta.pooler.dense.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+dev step=250 AlignScore=0.817395; selected=50
+base update 260/300: CE=1.11048
+base update 270/300: CE=1.17487
+base update 280/300: CE=1.09209
+base update 290/300: CE=1.06933
+base update 300/300: CE=0.84508
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.dense.weight', 'lm_head.bias', 'lm_head.layer_norm.bias', 'lm_head.layer_norm.weight', 'lm_head.dense.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.weight', 'roberta.pooler.dense.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/lightning_fabric/utilities/cloud_io.py:51: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  return torch.load(f, map_location=map_location)  # type: ignore[arg-type]
+Lightning automatically upgraded your loaded checkpoint from v1.7.7 to v1.9.5. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint --file work_packages/s341418/assets/alignscore/AlignScore-base.ckpt`
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.dense.weight', 'lm_head.bias', 'lm_head.layer_norm.bias', 'lm_head.layer_norm.weight', 'lm_head.dense.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.weight', 'roberta.pooler.dense.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+dev step=300 AlignScore=0.817395; selected=50
+{
+  "schema_version": "rawr-results-v1",
+  "protocol": "rawr-fast-2026-12-06",
+  "student_id": "s341418",
+  "method": "mle",
+  "model": "google/flan-t5-base",
+  "seed": 42,
+  "run_id": "s341418__mle__flan-t5-base__seed42",
+  "pilot": false,
+  "experiment": {
+    "schema_version": "rawr-results-v1",
+    "protocol": "rawr-fast-2026-12-06",
+    "student_id": "s341418",
+    "method": "mle",
+    "split_protocol": "rawr-2026-v2",
+    "seed": 42,
+    "source_prefix": "summarize: ",
+    "max_source_tokens": 512,
+    "max_target_tokens": 128,
+    "training": {
+      "steps": 300,
+      "microbatch_dialogues": 1,
+      "effective_batch_dialogues": 8,
+      "learning_rate": 3e-05,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "epsilon": 1e-08,
+      "weight_decay": 0.01,
+      "gradient_clip_norm": 1.0,
+      "warmup_steps": 0,
+      "eval_every": 50,
+      "precision": "float32",
+      "label_smoothing": 0.0,
+      "checkpoint_metric": "dev_alignscore",
+      "checkpoint_tie_break": "earliest_step"
+    },
+    "generation": {
+      "do_sample": false,
+      "num_beams": 4,
+      "max_new_tokens": 128,
+      "length_penalty": 1.0,
+      "early_stopping": true
+    },
+    "evaluation": {
+      "inference_batch_size": 1,
+      "warmup_examples": 4,
+      "alignscore_model": "roberta-base",
+      "alignscore_mode": "nli_sp",
+      "unieval_model": "MingZhong/unieval-sum",
+      "rouge_use_stemmer": false,
+      "score_scale": "0-1",
+      "stress_target_truncation": false,
+      "stress_tie_tolerance": 1e-08,
+      "bootstrap_repetitions": 2000,
+      "bootstrap_seed": 2026
+    },
+    "model_asset": {
+      "repo_id": "google/flan-t5-base",
+      "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+      "weight_file": "model.safetensors",
+      "weight_sha256": "1dfb70afdcedceb9f9fae2f9b68e004ad934361fb35b9b2bd50b45ea90790fc8"
+    },
+    "split_manifest_sha256": "1ad3da329eb44608df2551cc533f88bb72006e66a2b17d061dfe4469c3f934ca",
+    "pilot": false
+  },
+  "experiment_fingerprint": "1fb3f02530195e6f94b263033cb6c3b82f8317cbd528fd8b7dbf5ea7d8e54193",
+  "data_hashes": {
+    "samsum_contrast_200.jsonl": "0d0ed8923cc2cd1066e58292b7d1f8c5b5af1fc68f67d4f127a66c2db5383020",
+    "samsum.test.json": "020c2fc43360a2c5d4655cf32e818f2ca48c3511dcd3a0433b74ebae19e2061f"
+  },
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "tokenizer_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "provenance": {
+    "git_commit": "94639ac1630030d14664c3e3f723270e38da019a",
+    "package_source_sha256": {
+      "analysis.py": "a1888530a8e7f4290eb52c64fcd15bf2e5f2b254e8b35c47345d48427a96da06",
+      "common.py": "e543e29a0fcb684a173dd3f6ada233718b46ca7d466d6e367b82a41fe441f641",
+      "data.py": "5dbee7aa398e8b8d3e40c01e849aa5f44f94c53a8e95c2e2730ec7481e69f6ef",
+      "evaluation.py": "5d0cb5864c8adb2693384fc6037f1d415c769e66c7cf540e597376f3e35f559b",
+      "execute.py": "da58a40d0eae3430d431473c36933c5e4c9edb81151f5051c18e58af9f9af890",
+      "method.py": "45b8061d38113120b6db01b3ab4d0404f65dfcc9fe70f2b9cb3d5ad8c7f7c755",
+      "metric_worker.py": "22295a4e14716db7303249c6d81236288c56f4db1c8c9545a0780d55203b7679",
+      "run.py": "d6055f52f1a40f0a1f6a7f5d6799cb6504a3dd8028faa70f3a85078ccff25eca",
+      "setup_assets.py": "0f26a38ad96f778055b3e8a77513c2142fdedb68f306841f063aeb536b6e0a6a",
+      "test_package.py": "668cf9d8d4fffd71b53da846dbf0d2afe6fc447e373d9c5d25e5ef6e84275e90",
+      "validation.py": "cc3b77625399ae49ca0ce7321c7f93abcd37fe859a92fd4efc67644884a515fa"
+    }
+  },
+  "status": "trained",
+  "selected_checkpoint": "checkpoints/step-0050",
+  "selected_update": 50,
+  "actual_seed_count": 1,
+  "deviations": [
+    "Low-data 159/20/20 adaptation, fixed 300-update budget and single seed.",
+    "Manual PyTorch MLE loop around standard T5; avoids released trainer test leakage."
+  ],
+  "training_hardware": {
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "cpu": "x86_64",
+    "host": "alienware-workstation",
+    "precision": "float32",
+    "threads": 4,
+    "cuda_runtime": "12.4",
+    "software": {
+      "python": "3.11.18",
+      "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+      "packages": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.30.2",
+        "tokenizers": "0.13.3",
+        "numpy": "1.26.4",
+        "sentencepiece": "0.2.0",
+        "safetensors": "0.4.5",
+        "huggingface-hub": "0.26.2",
+        "rouge-score": "0.1.2",
+        "spacy": "3.7.5",
+        "pytorch-lightning": "1.9.5"
+      }
+    }
+  },
+  "selected_dev_alignscore": 0.8527295313775539,
+  "checkpoint_weights_sha256": {
+    "model.safetensors": "c1b8bc1fcfedee06e747178e62fd4483c43f325db64f8b432d0d1bcb4ac27250"
+  }
+}

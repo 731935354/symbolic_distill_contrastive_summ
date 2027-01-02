@@ -1,0 +1,53 @@
+{
+  "scores": [
+    {
+      "id": "d2a3071c6ee88ccb54a0ea6e4694e4d2a916f5b470ef34a56c33844cab36c3ed",
+      "unieval_coherence": 0.4813772850857198,
+      "unieval_fluency": 0.9442347961651586,
+      "unieval_relevance": 0.6557838470876289
+    },
+    {
+      "id": "d3e9419e616c9e84ea6142347b4a2c9126ee26a3a2faf678c5c1bfb06d170081",
+      "unieval_coherence": 0.9873550863479069,
+      "unieval_fluency": 0.9633170309212131,
+      "unieval_relevance": 0.9464465136846207
+    }
+  ],
+  "provenance": {
+    "source": {
+      "url": "https://github.com/maszhongming/UniEval.git",
+      "revision": "d33e7b6cfebe97b2bafe435adbd818230d5a416a"
+    },
+    "model": {
+      "repo_id": "MingZhong/unieval-sum",
+      "revision": "ed8da5a8aa01b19d49a5f8738d382ced54b73ad0",
+      "weight_file": "pytorch_model.bin",
+      "weight_sha256": "5965efa9fb9ba88b0b7dc4e074e247119ee62e1e105ea314d2af50c91b32354f"
+    },
+    "max_input_length": 1024,
+    "batch_size": 1,
+    "dimensions": [
+      "coherence",
+      "fluency",
+      "relevance"
+    ],
+    "software": {
+      "python": "3.11.18",
+      "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+      "packages": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.30.2",
+        "tokenizers": "0.13.3",
+        "numpy": "1.26.4",
+        "sentencepiece": "0.2.0",
+        "safetensors": "0.4.5",
+        "huggingface-hub": "0.26.2",
+        "rouge-score": "0.1.2",
+        "spacy": "3.7.5",
+        "pytorch-lightning": "1.9.5"
+      }
+    }
+  },
+  "predictions_sha256": "71967a67d2dc274b099f06ef56e48179feef97e6df5ba1288662129d77f5499c",
+  "run_id": "s341418__mle__flan-t5-small__seed42__pilot"
+}

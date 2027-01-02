@@ -1,0 +1,75 @@
+{
+  "started": "2026-12-06T18:59:19.062337+00:00",
+  "phase": "experiments",
+  "device": "cuda:0",
+  "completed": [
+    {
+      "model": "small",
+      "stage": "train",
+      "finished": "2026-12-06T19:04:39.851609+00:00"
+    },
+    {
+      "model": "small",
+      "stage": "predict",
+      "finished": "2026-12-06T19:11:10.788602+00:00"
+    },
+    {
+      "model": "small",
+      "stage": "alignscore",
+      "finished": "2026-12-06T19:12:17.406330+00:00"
+    },
+    {
+      "model": "small",
+      "stage": "unieval",
+      "finished": "2026-12-06T19:15:33.183009+00:00"
+    },
+    {
+      "model": "small",
+      "stage": "rouge",
+      "finished": "2026-12-06T19:15:37.257529+00:00"
+    },
+    {
+      "model": "small",
+      "stage": "stress",
+      "finished": "2026-12-06T19:15:44.584427+00:00"
+    },
+    {
+      "model": "base",
+      "stage": "train",
+      "finished": "2026-12-06T19:23:19.319961+00:00"
+    },
+    {
+      "model": "base",
+      "stage": "predict",
+      "finished": "2026-12-06T19:32:27.785060+00:00"
+    },
+    {
+      "model": "base",
+      "stage": "alignscore",
+      "finished": "2026-12-06T19:33:38.485586+00:00"
+    },
+    {
+      "model": "base",
+      "stage": "unieval",
+      "finished": "2026-12-06T19:36:54.069327+00:00"
+    },
+    {
+      "model": "base",
+      "stage": "rouge",
+      "finished": "2026-12-06T19:36:58.240040+00:00"
+    },
+    {
+      "model": "base",
+      "stage": "stress",
+      "finished": "2026-12-06T19:37:10.719852+00:00"
+    },
+    {
+      "model": "both",
+      "stage": "analyze",
+      "finished": "2026-12-06T19:37:11.657924+00:00"
+    }
+  ],
+  "status": "completed",
+  "active": null,
+  "finished": "2026-12-06T19:37:11.657937+00:00"
+}

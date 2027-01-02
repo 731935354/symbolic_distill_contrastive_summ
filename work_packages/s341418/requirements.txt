@@ -1,0 +1,13 @@
+# Python 3.11. Install torch from the appropriate official CPU/CUDA wheel index first.
+torch==2.6.0
+transformers==4.30.2
+tokenizers==0.13.3
+huggingface-hub==0.26.2
+sentencepiece==0.2.0
+safetensors==0.4.5
+numpy==1.26.4
+rouge-score==0.1.2
+nltk==3.9.1
+matplotlib==3.8.4
+tqdm==4.67.1
+pytest==8.3.4

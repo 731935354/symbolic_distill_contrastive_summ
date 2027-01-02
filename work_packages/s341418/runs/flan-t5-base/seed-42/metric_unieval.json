@@ -1,0 +1,4955 @@
+{
+  "scores": [
+    {
+      "id": "13862856",
+      "unieval_coherence": 0.9697926570078684,
+      "unieval_fluency": 0.9485396565022964,
+      "unieval_relevance": 0.8552737454111119
+    },
+    {
+      "id": "13729565",
+      "unieval_coherence": 0.9299601706625471,
+      "unieval_fluency": 0.9463140739944795,
+      "unieval_relevance": 0.7123221052184854
+    },
+    {
+      "id": "13680171",
+      "unieval_coherence": 0.9794673875139602,
+      "unieval_fluency": 0.9407846475768227,
+      "unieval_relevance": 0.9444933723247546
+    },
+    {
+      "id": "13729438",
+      "unieval_coherence": 0.9825966910891364,
+      "unieval_fluency": 0.7685732789298818,
+      "unieval_relevance": 0.9444157397904589
+    },
+    {
+      "id": "13828600",
+      "unieval_coherence": 0.07169233765754508,
+      "unieval_fluency": 0.821810358454444,
+      "unieval_relevance": 0.05705072811819169
+    },
+    {
+      "id": "13716964",
+      "unieval_coherence": 0.8829646723430296,
+      "unieval_fluency": 0.9650381485926525,
+      "unieval_relevance": 0.706696768826014
+    },
+    {
+      "id": "13731487",
+      "unieval_coherence": 0.9750912680314994,
+      "unieval_fluency": 0.9414718012394758,
+      "unieval_relevance": 0.6056355611786042
+    },
+    {
+      "id": "13814882",
+      "unieval_coherence": 0.9715657394181431,
+      "unieval_fluency": 0.9660493860651509,
+      "unieval_relevance": 0.928742380404237
+    },
+    {
+      "id": "13680876",
+      "unieval_coherence": 0.9832106851711453,
+      "unieval_fluency": 0.9475646153236209,
+      "unieval_relevance": 0.9617522016956707
+    },
+    {
+      "id": "13809974",
+      "unieval_coherence": 0.9473630009364139,
+      "unieval_fluency": 0.9423127572110888,
+      "unieval_relevance": 0.9199438471703781
+    },
+    {
+      "id": "13680771",
+      "unieval_coherence": 0.9383601658285645,
+      "unieval_fluency": 0.9653077625375632,
+      "unieval_relevance": 0.9741262483292629
+    },
+    {
+      "id": "13729249",
+      "unieval_coherence": 0.9456421482682301,
+      "unieval_fluency": 0.9470593099010991,
+      "unieval_relevance": 0.9390227889965453
+    },
+    {
+      "id": "13680137",
+      "unieval_coherence": 0.9778289310622847,
+      "unieval_fluency": 0.8532645408758585,
+      "unieval_relevance": 0.8140204275993727
+    },
+    {
+      "id": "13864627",
+      "unieval_coherence": 0.6186508438302051,
+      "unieval_fluency": 0.9169906778145451,
+      "unieval_relevance": 0.8351276613169621
+    },
+    {
+      "id": "13681139",
+      "unieval_coherence": 0.9679995964460986,
+      "unieval_fluency": 0.9342712889707818,
+      "unieval_relevance": 0.8596331860909758
+    },
+    {
+      "id": "13680757",
+      "unieval_coherence": 0.9723670964971795,
+      "unieval_fluency": 0.9600296387959748,
+      "unieval_relevance": 0.6903010725981208
+    },
+    {
+      "id": "13716777",
+      "unieval_coherence": 0.8896176789312696,
+      "unieval_fluency": 0.9565634948546268,
+      "unieval_relevance": 0.8095852197587652
+    },
+    {
+      "id": "13828901",
+      "unieval_coherence": 0.985464789005233,
+      "unieval_fluency": 0.9652490178776716,
+      "unieval_relevance": 0.9661071387782054
+    },
+    {
+      "id": "13728509",
+      "unieval_coherence": 0.9779381514344586,
+      "unieval_fluency": 0.9491450517038078,
+      "unieval_relevance": 0.9107242880125938
+    },
+    {
+      "id": "13728442",
+      "unieval_coherence": 0.9523498471874348,
+      "unieval_fluency": 0.9342720233279086,
+      "unieval_relevance": 0.9712910321681003
+    },
+    {
+      "id": "13728958",
+      "unieval_coherence": 0.05794796189227719,
+      "unieval_fluency": 0.9403507773641148,
+      "unieval_relevance": 0.007805331833149904
+    },
+    {
+      "id": "13862397",
+      "unieval_coherence": 0.8674287944703054,
+      "unieval_fluency": 0.9603277163286295,
+      "unieval_relevance": 0.9591971655102007
+    },
+    {
+      "id": "13829966",
+      "unieval_coherence": 0.9486633378043284,
+      "unieval_fluency": 0.9434790160183757,
+      "unieval_relevance": 0.8691767286210753
+    },
+    {
+      "id": "13864400",
+      "unieval_coherence": 0.9264045267293972,
+      "unieval_fluency": 0.8936338638096025,
+      "unieval_relevance": 0.7750385484684601
+    },
+    {
+      "id": "13716103",
+      "unieval_coherence": 0.9663353323309716,
+      "unieval_fluency": 0.951252957061756,
+      "unieval_relevance": 0.9744594463660495
+    },
+    {
+      "id": "13716128",
+      "unieval_coherence": 0.9501211869806317,
+      "unieval_fluency": 0.7692938920723643,
+      "unieval_relevance": 0.9669552633525318
+    },
+    {
+      "id": "13682496",
+      "unieval_coherence": 0.8280993787227943,
+      "unieval_fluency": 0.9096030559184997,
+      "unieval_relevance": 0.6718559645583415
+    },
+    {
+      "id": "13730015",
+      "unieval_coherence": 0.961111779719674,
+      "unieval_fluency": 0.9379120106878548,
+      "unieval_relevance": 0.9801144508908767
+    },
+    {
+      "id": "13731152",
+      "unieval_coherence": 0.9494344418693008,
+      "unieval_fluency": 0.7850457371790541,
+      "unieval_relevance": 0.8208632909242471
+    },
+    {
+      "id": "13716107",
+      "unieval_coherence": 0.9145516819386306,
+      "unieval_fluency": 0.9464720519589678,
+      "unieval_relevance": 0.6947302052184627
+    },
+    {
+      "id": "13728966",
+      "unieval_coherence": 0.7473859872615262,
+      "unieval_fluency": 0.9527154870732012,
+      "unieval_relevance": 0.961552320797245
+    },
+    {
+      "id": "13828761",
+      "unieval_coherence": 0.9093871957037126,
+      "unieval_fluency": 0.9487212579326775,
+      "unieval_relevance": 0.977424860161232
+    },
+    {
+      "id": "13728735",
+      "unieval_coherence": 0.974852054355053,
+      "unieval_fluency": 0.9676781146981401,
+      "unieval_relevance": 0.9575489233889286
+    },
+    {
+      "id": "13828647",
+      "unieval_coherence": 0.9671583597229673,
+      "unieval_fluency": 0.958805763064523,
+      "unieval_relevance": 0.9297136017692524
+    },
+    {
+      "id": "13680875",
+      "unieval_coherence": 0.9636509384963335,
+      "unieval_fluency": 0.9603255637994749,
+      "unieval_relevance": 0.8367627420465777
+    },
+    {
+      "id": "13829728",
+      "unieval_coherence": 0.939318951591065,
+      "unieval_fluency": 0.9617650595869909,
+      "unieval_relevance": 0.7814745408660716
+    },
+    {
+      "id": "13864532",
+      "unieval_coherence": 0.9573772266265909,
+      "unieval_fluency": 0.698940972314349,
+      "unieval_relevance": 0.8143647641115085
+    },
+    {
+      "id": "13818537",
+      "unieval_coherence": 0.9831451481155474,
+      "unieval_fluency": 0.9626567193604053,
+      "unieval_relevance": 0.43834988583673684
+    },
+    {
+      "id": "13810120",
+      "unieval_coherence": 0.947622185722812,
+      "unieval_fluency": 0.9093067316027006,
+      "unieval_relevance": 0.7952287973291641
+    },
+    {
+      "id": "13731040",
+      "unieval_coherence": 0.8772123943091443,
+      "unieval_fluency": 0.9616147813205266,
+      "unieval_relevance": 0.6036596478230993
+    },
+    {
+      "id": "13728229",
+      "unieval_coherence": 0.9344365553136029,
+      "unieval_fluency": 0.7487386955340076,
+      "unieval_relevance": 0.5519283196272988
+    },
+    {
+      "id": "13680571",
+      "unieval_coherence": 0.9749954237522015,
+      "unieval_fluency": 0.9544102425641101,
+      "unieval_relevance": 0.4839117938057392
+    },
+    {
+      "id": "13829773",
+      "unieval_coherence": 0.9732698213631542,
+      "unieval_fluency": 0.946543765834295,
+      "unieval_relevance": 0.8906868248509141
+    },
+    {
+      "id": "13829332",
+      "unieval_coherence": 0.9524211735382877,
+      "unieval_fluency": 0.9433933907686223,
+      "unieval_relevance": 0.878410412451503
+    },
+    {
+      "id": "13862428",
+      "unieval_coherence": 0.9438497912086884,
+      "unieval_fluency": 0.8189707450467092,
+      "unieval_relevance": 0.8479024579293821
+    },
+    {
+      "id": "13716025",
+      "unieval_coherence": 0.9653678507868478,
+      "unieval_fluency": 0.9565372449208969,
+      "unieval_relevance": 0.9617645294566782
+    },
+    {
+      "id": "13810245",
+      "unieval_coherence": 0.9771207475884912,
+      "unieval_fluency": 0.9197571970973994,
+      "unieval_relevance": 0.9813666395059062
+    },
+    {
+      "id": "13863202",
+      "unieval_coherence": 0.9614777364763629,
+      "unieval_fluency": 0.954913172427228,
+      "unieval_relevance": 0.836910068734069
+    },
+    {
+      "id": "13829473",
+      "unieval_coherence": 0.9738320870485694,
+      "unieval_fluency": 0.9390060773677301,
+      "unieval_relevance": 0.9237857133315056
+    },
+    {
+      "id": "13819035",
+      "unieval_coherence": 0.9433941572579573,
+      "unieval_fluency": 0.9652293046203392,
+      "unieval_relevance": 0.8320855679359376
+    },
+    {
+      "id": "13728057-1",
+      "unieval_coherence": 0.9388102829120769,
+      "unieval_fluency": 0.9485247312909765,
+      "unieval_relevance": 0.34774011677439964
+    },
+    {
+      "id": "13865165",
+      "unieval_coherence": 0.9766578134939643,
+      "unieval_fluency": 0.9523758553970185,
+      "unieval_relevance": 0.8818406423465236
+    },
+    {
+      "id": "13817042",
+      "unieval_coherence": 0.9673453667302992,
+      "unieval_fluency": 0.9507788603211496,
+      "unieval_relevance": 0.9678748840562432
+    },
+    {
+      "id": "13730929",
+      "unieval_coherence": 0.972449908214951,
+      "unieval_fluency": 0.863580854086739,
+      "unieval_relevance": 0.9491516356734553
+    },
+    {
+      "id": "13863033",
+      "unieval_coherence": 0.978481664054412,
+      "unieval_fluency": 0.959921709424419,
+      "unieval_relevance": 0.9775366482693517
+    },
+    {
+      "id": "13829923",
+      "unieval_coherence": 0.9713630783461522,
+      "unieval_fluency": 0.9451991192992673,
+      "unieval_relevance": 0.019965167077397213
+    },
+    {
+      "id": "13729905",
+      "unieval_coherence": 0.9585173648820916,
+      "unieval_fluency": 0.9497361274740274,
+      "unieval_relevance": 0.9349532485675592
+    },
+    {
+      "id": "13829307",
+      "unieval_coherence": 0.9746100397108854,
+      "unieval_fluency": 0.952257203443368,
+      "unieval_relevance": 0.9628137007948
+    },
+    {
+      "id": "13611548",
+      "unieval_coherence": 0.9841597847391683,
+      "unieval_fluency": 0.9607670551292533,
+      "unieval_relevance": 0.9771502778327057
+    },
+    {
+      "id": "13680802",
+      "unieval_coherence": 0.9483861424251723,
+      "unieval_fluency": 0.6565049895217259,
+      "unieval_relevance": 0.7461007724515046
+    },
+    {
+      "id": "13818220",
+      "unieval_coherence": 0.862017153871721,
+      "unieval_fluency": 0.9608038607251742,
+      "unieval_relevance": 0.9170112530363751
+    },
+    {
+      "id": "13819911",
+      "unieval_coherence": 0.9010710772674531,
+      "unieval_fluency": 0.954917248786324,
+      "unieval_relevance": 0.9021380910659297
+    },
+    {
+      "id": "13864554",
+      "unieval_coherence": 0.8992526536744609,
+      "unieval_fluency": 0.9321590656032188,
+      "unieval_relevance": 0.7856073308036345
+    },
+    {
+      "id": "13715960",
+      "unieval_coherence": 0.9342279100567565,
+      "unieval_fluency": 0.9398004206069858,
+      "unieval_relevance": 0.897702298010445
+    },
+    {
+      "id": "13716051",
+      "unieval_coherence": 0.9702909443315793,
+      "unieval_fluency": 0.9560259242359286,
+      "unieval_relevance": 0.9254091487837134
+    },
+    {
+      "id": "13680457",
+      "unieval_coherence": 0.9656430348848407,
+      "unieval_fluency": 0.9687347234925895,
+      "unieval_relevance": 0.9842961143860939
+    },
+    {
+      "id": "13821684",
+      "unieval_coherence": 0.9432753318031135,
+      "unieval_fluency": 0.9263776140485588,
+      "unieval_relevance": 0.06748669682454196
+    },
+    {
+      "id": "13817976",
+      "unieval_coherence": 0.8771505421408337,
+      "unieval_fluency": 0.9360940669394622,
+      "unieval_relevance": 0.9604449460169115
+    },
+    {
+      "id": "13612149-1",
+      "unieval_coherence": 0.9750684858016448,
+      "unieval_fluency": 0.9436571141438023,
+      "unieval_relevance": 0.8559810387830867
+    },
+    {
+      "id": "13818620",
+      "unieval_coherence": 0.948380614800674,
+      "unieval_fluency": 0.9659939047576133,
+      "unieval_relevance": 0.8602636651131286
+    },
+    {
+      "id": "13810034",
+      "unieval_coherence": 0.9777992303576728,
+      "unieval_fluency": 0.9426281137031286,
+      "unieval_relevance": 0.6476529640802724
+    },
+    {
+      "id": "13680607",
+      "unieval_coherence": 0.9699127211016771,
+      "unieval_fluency": 0.9401311655718446,
+      "unieval_relevance": 0.23060157515102334
+    },
+    {
+      "id": "13821155",
+      "unieval_coherence": 0.9329277197555003,
+      "unieval_fluency": 0.9211147835950559,
+      "unieval_relevance": 0.625728505362733
+    },
+    {
+      "id": "13681586",
+      "unieval_coherence": 0.9433303465114478,
+      "unieval_fluency": 0.9556316477562493,
+      "unieval_relevance": 0.9763124759325053
+    },
+    {
+      "id": "13681541",
+      "unieval_coherence": 0.9318557672135911,
+      "unieval_fluency": 0.9676853532870908,
+      "unieval_relevance": 0.7744251426258074
+    },
+    {
+      "id": "13680611",
+      "unieval_coherence": 0.9847974926172758,
+      "unieval_fluency": 0.9564622914754758,
+      "unieval_relevance": 0.9080950459440615
+    },
+    {
+      "id": "13729722",
+      "unieval_coherence": 0.887005068401055,
+      "unieval_fluency": 0.7751682506104486,
+      "unieval_relevance": 0.8088519417229785
+    },
+    {
+      "id": "13730529",
+      "unieval_coherence": 0.9699608956536802,
+      "unieval_fluency": 0.9493373350585418,
+      "unieval_relevance": 0.5308405581987298
+    },
+    {
+      "id": "13813575",
+      "unieval_coherence": 0.9711483734807493,
+      "unieval_fluency": 0.9553611814645533,
+      "unieval_relevance": 0.886974006852737
+    },
+    {
+      "id": "13865384",
+      "unieval_coherence": 0.9707143264996121,
+      "unieval_fluency": 0.7921098910333357,
+      "unieval_relevance": 0.48898875583418006
+    },
+    {
+      "id": "13728017",
+      "unieval_coherence": 0.8608639473148864,
+      "unieval_fluency": 0.9632662980385726,
+      "unieval_relevance": 0.7251116350030721
+    },
+    {
+      "id": "13729058",
+      "unieval_coherence": 0.9673752622386949,
+      "unieval_fluency": 0.9561445825663373,
+      "unieval_relevance": 0.9733862079182595
+    },
+    {
+      "id": "13611803",
+      "unieval_coherence": 0.9539217470583589,
+      "unieval_fluency": 0.9468248294517635,
+      "unieval_relevance": 0.789523422999691
+    },
+    {
+      "id": "13729817",
+      "unieval_coherence": 0.9639492948533138,
+      "unieval_fluency": 0.958504942848848,
+      "unieval_relevance": 0.9708838101301032
+    },
+    {
+      "id": "13728051",
+      "unieval_coherence": 0.9803374346426466,
+      "unieval_fluency": 0.9589592967414089,
+      "unieval_relevance": 0.9772709283773904
+    },
+    {
+      "id": "13810694",
+      "unieval_coherence": 0.8340917151470194,
+      "unieval_fluency": 0.8517679408446065,
+      "unieval_relevance": 0.5018983734511677
+    },
+    {
+      "id": "13820547",
+      "unieval_coherence": 0.9629770388000557,
+      "unieval_fluency": 0.9454349794922473,
+      "unieval_relevance": 0.9299998358631506
+    },
+    {
+      "id": "13731456",
+      "unieval_coherence": 0.8121392089955415,
+      "unieval_fluency": 0.9540745566051895,
+      "unieval_relevance": 0.06494190014394578
+    },
+    {
+      "id": "13728313",
+      "unieval_coherence": 0.9879324768767209,
+      "unieval_fluency": 0.9498704432645882,
+      "unieval_relevance": 0.9251680925523754
+    },
+    {
+      "id": "13730868",
+      "unieval_coherence": 0.9618607016225182,
+      "unieval_fluency": 0.9602537779615392,
+      "unieval_relevance": 0.44935234956493686
+    },
+    {
+      "id": "13862919",
+      "unieval_coherence": 0.9734476310125743,
+      "unieval_fluency": 0.9687806732737452,
+      "unieval_relevance": 0.8364356694364272
+    },
+    {
+      "id": "13682034",
+      "unieval_coherence": 0.9631123422459479,
+      "unieval_fluency": 0.8691549463922426,
+      "unieval_relevance": 0.6809312655828066
+    },
+    {
+      "id": "13814407",
+      "unieval_coherence": 0.9852906379899622,
+      "unieval_fluency": 0.9599037071943598,
+      "unieval_relevance": 0.9459541296206713
+    },
+    {
+      "id": "13728444-1",
+      "unieval_coherence": 0.9038405449632679,
+      "unieval_fluency": 0.9408240735666201,
+      "unieval_relevance": 0.7332502119113459
+    },
+    {
+      "id": "13829161",
+      "unieval_coherence": 0.9631020940513058,
+      "unieval_fluency": 0.9504273547461081,
+      "unieval_relevance": 0.955098122563737
+    },
+    {
+      "id": "13680110",
+      "unieval_coherence": 0.9644633094276887,
+      "unieval_fluency": 0.9544157104818168,
+      "unieval_relevance": 0.6004800625619152
+    },
+    {
+      "id": "13862785",
+      "unieval_coherence": 0.9386825894059283,
+      "unieval_fluency": 0.9605301084456258,
+      "unieval_relevance": 0.5216193572606119
+    },
+    {
+      "id": "13681246",
+      "unieval_coherence": 0.9659525415437187,
+      "unieval_fluency": 0.953096702053993,
+      "unieval_relevance": 0.9114417367282828
+    },
+    {
+      "id": "13715777",
+      "unieval_coherence": 0.9513114392780406,
+      "unieval_fluency": 0.9616713141187255,
+      "unieval_relevance": 0.7401737942893029
+    },
+    {
+      "id": "13729335",
+      "unieval_coherence": 0.9435424081650307,
+      "unieval_fluency": 0.9675636995574391,
+      "unieval_relevance": 0.9714576861024462
+    },
+    {
+      "id": "13827914",
+      "unieval_coherence": 0.9415749113100699,
+      "unieval_fluency": 0.9615838496969555,
+      "unieval_relevance": 0.9732559448326604
+    },
+    {
+      "id": "13864619",
+      "unieval_coherence": 0.9269423640667132,
+      "unieval_fluency": 0.4985630045480666,
+      "unieval_relevance": 0.8869749995414142
+    },
+    {
+      "id": "13612174",
+      "unieval_coherence": 0.9270431123220764,
+      "unieval_fluency": 0.9407860032880433,
+      "unieval_relevance": 0.9050853910858483
+    },
+    {
+      "id": "13682284",
+      "unieval_coherence": 0.8414175004691282,
+      "unieval_fluency": 0.9650840698825094,
+      "unieval_relevance": 0.8919044244170967
+    },
+    {
+      "id": "13862773",
+      "unieval_coherence": 0.9661958561901505,
+      "unieval_fluency": 0.9556840734212174,
+      "unieval_relevance": 0.9748723343106201
+    },
+    {
+      "id": "13729857",
+      "unieval_coherence": 0.9593202796093959,
+      "unieval_fluency": 0.9372529685304487,
+      "unieval_relevance": 0.9467255797076666
+    },
+    {
+      "id": "13731140-1",
+      "unieval_coherence": 0.9861973086319298,
+      "unieval_fluency": 0.9555032710376659,
+      "unieval_relevance": 0.975211836222382
+    },
+    {
+      "id": "13680398",
+      "unieval_coherence": 0.8286551007496085,
+      "unieval_fluency": 0.9603802865804054,
+      "unieval_relevance": 0.8518630857180766
+    },
+    {
+      "id": "13730772",
+      "unieval_coherence": 0.9288639429666635,
+      "unieval_fluency": 0.9576474516626782,
+      "unieval_relevance": 0.957423916693504
+    },
+    {
+      "id": "13819021",
+      "unieval_coherence": 0.8777928998170104,
+      "unieval_fluency": 0.11123903683927183,
+      "unieval_relevance": 0.8152109646614564
+    },
+    {
+      "id": "13611559",
+      "unieval_coherence": 0.9884346565006434,
+      "unieval_fluency": 0.9607573551204034,
+      "unieval_relevance": 0.9063284942971709
+    },
+    {
+      "id": "13862818",
+      "unieval_coherence": 0.8820455176403523,
+      "unieval_fluency": 0.9358337327801278,
+      "unieval_relevance": 0.17554625460485052
+    },
+    {
+      "id": "13829829",
+      "unieval_coherence": 0.9581345042412072,
+      "unieval_fluency": 0.9561310372646314,
+      "unieval_relevance": 0.9163519658325638
+    },
+    {
+      "id": "13611640",
+      "unieval_coherence": 0.9595494995929215,
+      "unieval_fluency": 0.9490417433749176,
+      "unieval_relevance": 0.908688936189039
+    },
+    {
+      "id": "13828103",
+      "unieval_coherence": 0.9695679633163085,
+      "unieval_fluency": 0.942348823297487,
+      "unieval_relevance": 0.9371402112021836
+    },
+    {
+      "id": "13829756",
+      "unieval_coherence": 0.9774835682666639,
+      "unieval_fluency": 0.9630111266049415,
+      "unieval_relevance": 0.9777049286920209
+    },
+    {
+      "id": "13729790",
+      "unieval_coherence": 0.8524722468118848,
+      "unieval_fluency": 0.933472339695241,
+      "unieval_relevance": 0.9446875067882521
+    },
+    {
+      "id": "13812001",
+      "unieval_coherence": 0.967956387240616,
+      "unieval_fluency": 0.9654128128187062,
+      "unieval_relevance": 0.9058470533123506
+    },
+    {
+      "id": "13828618",
+      "unieval_coherence": 0.9853830523971808,
+      "unieval_fluency": 0.9550264120663929,
+      "unieval_relevance": 0.9598762663993987
+    },
+    {
+      "id": "13729101",
+      "unieval_coherence": 0.9640714847835461,
+      "unieval_fluency": 0.9605842223976394,
+      "unieval_relevance": 0.6173490232841972
+    },
+    {
+      "id": "13731428",
+      "unieval_coherence": 0.9632507854786905,
+      "unieval_fluency": 0.9667217487683585,
+      "unieval_relevance": 0.9692196819153901
+    },
+    {
+      "id": "13680972",
+      "unieval_coherence": 0.8995888503202689,
+      "unieval_fluency": 0.950922129207585,
+      "unieval_relevance": 0.819522441071654
+    },
+    {
+      "id": "13863010",
+      "unieval_coherence": 0.899592513042767,
+      "unieval_fluency": 0.8839460850998606,
+      "unieval_relevance": 0.845459253434088
+    },
+    {
+      "id": "13681192",
+      "unieval_coherence": 0.948980477888325,
+      "unieval_fluency": 0.9637171340450298,
+      "unieval_relevance": 0.9611690556983407
+    },
+    {
+      "id": "13864835",
+      "unieval_coherence": 0.9759329081184454,
+      "unieval_fluency": 0.9691945973400581,
+      "unieval_relevance": 0.8700985577645931
+    },
+    {
+      "id": "13727809",
+      "unieval_coherence": 0.9696957848273038,
+      "unieval_fluency": 0.9188811207089161,
+      "unieval_relevance": 0.8897051910896234
+    },
+    {
+      "id": "13727769",
+      "unieval_coherence": 0.9700728356005447,
+      "unieval_fluency": 0.9667546918179503,
+      "unieval_relevance": 0.8709348741369409
+    },
+    {
+      "id": "13865290",
+      "unieval_coherence": 0.9712901833260144,
+      "unieval_fluency": 0.9559023935038662,
+      "unieval_relevance": 0.7584928809085808
+    },
+    {
+      "id": "13828832",
+      "unieval_coherence": 0.7806149742581044,
+      "unieval_fluency": 0.8611076055934561,
+      "unieval_relevance": 0.8627765506802727
+    },
+    {
+      "id": "13716127",
+      "unieval_coherence": 0.9779572385066322,
+      "unieval_fluency": 0.9487989850279792,
+      "unieval_relevance": 0.5270431723545868
+    },
+    {
+      "id": "13729042",
+      "unieval_coherence": 0.9609779200407983,
+      "unieval_fluency": 0.8103757043965132,
+      "unieval_relevance": 0.9724696776796159
+    },
+    {
+      "id": "13818511",
+      "unieval_coherence": 0.9192508420065332,
+      "unieval_fluency": 0.9571700008561603,
+      "unieval_relevance": 0.291739452382004
+    },
+    {
+      "id": "13829996",
+      "unieval_coherence": 0.8930198672051644,
+      "unieval_fluency": 0.9077693009577688,
+      "unieval_relevance": 0.38907351972239174
+    },
+    {
+      "id": "13728493",
+      "unieval_coherence": 0.9875975274837686,
+      "unieval_fluency": 0.9547369224373843,
+      "unieval_relevance": 0.5719655194221026
+    },
+    {
+      "id": "13729529",
+      "unieval_coherence": 0.9199639915239534,
+      "unieval_fluency": 0.9094430573481512,
+      "unieval_relevance": 0.9026656864736092
+    },
+    {
+      "id": "13716897",
+      "unieval_coherence": 0.8956658067591943,
+      "unieval_fluency": 0.9446466344284895,
+      "unieval_relevance": 0.7376187742721908
+    },
+    {
+      "id": "13730939",
+      "unieval_coherence": 0.4762007680895972,
+      "unieval_fluency": 0.9569010188538993,
+      "unieval_relevance": 0.2716842742348394
+    },
+    {
+      "id": "13813429",
+      "unieval_coherence": 0.9727664302218775,
+      "unieval_fluency": 0.9581475978940355,
+      "unieval_relevance": 0.946627272026815
+    },
+    {
+      "id": "13828511",
+      "unieval_coherence": 0.90819524101112,
+      "unieval_fluency": 0.9612031198477277,
+      "unieval_relevance": 0.9697596034120024
+    },
+    {
+      "id": "13729320-1",
+      "unieval_coherence": 0.9805774382327902,
+      "unieval_fluency": 0.9606343089908537,
+      "unieval_relevance": 0.9624471669598593
+    },
+    {
+      "id": "13729210",
+      "unieval_coherence": 0.9082122111075827,
+      "unieval_fluency": 0.9590214656763536,
+      "unieval_relevance": 0.940056489901549
+    },
+    {
+      "id": "13680312",
+      "unieval_coherence": 0.9819953685480453,
+      "unieval_fluency": 0.9434319561321347,
+      "unieval_relevance": 0.9556074400266201
+    },
+    {
+      "id": "13730736",
+      "unieval_coherence": 0.9050209693518667,
+      "unieval_fluency": 0.512757333650041,
+      "unieval_relevance": 0.9513128717740661
+    },
+    {
+      "id": "13829218",
+      "unieval_coherence": 0.9791980879041805,
+      "unieval_fluency": 0.9595274964315773,
+      "unieval_relevance": 0.9795922764715694
+    },
+    {
+      "id": "13729697",
+      "unieval_coherence": 0.9855082875691737,
+      "unieval_fluency": 0.9456358284606392,
+      "unieval_relevance": 0.9842750721795855
+    },
+    {
+      "id": "13729407",
+      "unieval_coherence": 0.958629844870873,
+      "unieval_fluency": 0.9553004834837862,
+      "unieval_relevance": 0.8722476331734448
+    },
+    {
+      "id": "13680992",
+      "unieval_coherence": 0.9476760636923455,
+      "unieval_fluency": 0.9528368996615162,
+      "unieval_relevance": 0.9560486612186512
+    },
+    {
+      "id": "13810012",
+      "unieval_coherence": 0.6665927360650701,
+      "unieval_fluency": 0.9566683198882208,
+      "unieval_relevance": 0.25668794192002165
+    },
+    {
+      "id": "13821805",
+      "unieval_coherence": 0.960334210966038,
+      "unieval_fluency": 0.962643057141881,
+      "unieval_relevance": 0.9128357585729588
+    },
+    {
+      "id": "13819314",
+      "unieval_coherence": 0.9435308156599775,
+      "unieval_fluency": 0.954032944928283,
+      "unieval_relevance": 0.9571412763390891
+    },
+    {
+      "id": "13829353",
+      "unieval_coherence": 0.8029792085248377,
+      "unieval_fluency": 0.9605188103474432,
+      "unieval_relevance": 0.8680954664597108
+    },
+    {
+      "id": "13729285",
+      "unieval_coherence": 0.7851493524775572,
+      "unieval_fluency": 0.9617469916083025,
+      "unieval_relevance": 0.7447756382039564
+    },
+    {
+      "id": "13812250",
+      "unieval_coherence": 0.9813159661114463,
+      "unieval_fluency": 0.9443810023045875,
+      "unieval_relevance": 0.8679590591754153
+    },
+    {
+      "id": "13730167",
+      "unieval_coherence": 0.9629932377533652,
+      "unieval_fluency": 0.9521313303711522,
+      "unieval_relevance": 0.8647536872334357
+    },
+    {
+      "id": "13865416",
+      "unieval_coherence": 0.9638531301325343,
+      "unieval_fluency": 0.9474731542503251,
+      "unieval_relevance": 0.9433628873094333
+    },
+    {
+      "id": "13828681",
+      "unieval_coherence": 0.9125324027024853,
+      "unieval_fluency": 0.9668617186957155,
+      "unieval_relevance": 0.9676490327933538
+    },
+    {
+      "id": "13864454",
+      "unieval_coherence": 0.860541777230088,
+      "unieval_fluency": 0.9611046537018406,
+      "unieval_relevance": 0.9710164306633365
+    },
+    {
+      "id": "13828973",
+      "unieval_coherence": 0.988936455161177,
+      "unieval_fluency": 0.95942876341581,
+      "unieval_relevance": 0.014249621247360617
+    },
+    {
+      "id": "13728295",
+      "unieval_coherence": 0.6384173892606735,
+      "unieval_fluency": 0.9429520264047916,
+      "unieval_relevance": 0.6575137922396886
+    },
+    {
+      "id": "13863025",
+      "unieval_coherence": 0.9696910832774281,
+      "unieval_fluency": 0.9649611672481699,
+      "unieval_relevance": 0.9067194885067272
+    },
+    {
+      "id": "13728896",
+      "unieval_coherence": 0.5852870077209784,
+      "unieval_fluency": 0.9448145711707836,
+      "unieval_relevance": 0.11545769713560182
+    },
+    {
+      "id": "13830023",
+      "unieval_coherence": 0.9876812807326998,
+      "unieval_fluency": 0.9549252401380062,
+      "unieval_relevance": 0.6015185151154873
+    },
+    {
+      "id": "13830056",
+      "unieval_coherence": 0.9325172912192453,
+      "unieval_fluency": 0.9498049353246312,
+      "unieval_relevance": 0.9330811614573044
+    },
+    {
+      "id": "13809969",
+      "unieval_coherence": 0.25055390834101443,
+      "unieval_fluency": 0.6295022701523643,
+      "unieval_relevance": 0.8089845046292992
+    },
+    {
+      "id": "13727853",
+      "unieval_coherence": 0.9758193377024852,
+      "unieval_fluency": 0.964454238348119,
+      "unieval_relevance": 0.7639891884428389
+    },
+    {
+      "id": "13828797",
+      "unieval_coherence": 0.956492304424821,
+      "unieval_fluency": 0.9619018861372641,
+      "unieval_relevance": 0.9624670291919182
+    },
+    {
+      "id": "13729708",
+      "unieval_coherence": 0.9840925945830031,
+      "unieval_fluency": 0.9659158662945678,
+      "unieval_relevance": 0.8320134235158501
+    },
+    {
+      "id": "13681082",
+      "unieval_coherence": 0.985542155467855,
+      "unieval_fluency": 0.96098640399495,
+      "unieval_relevance": 0.9055868978916394
+    },
+    {
+      "id": "13810132",
+      "unieval_coherence": 0.975772865608513,
+      "unieval_fluency": 0.9535269466116144,
+      "unieval_relevance": 0.9014285308227671
+    },
+    {
+      "id": "13829686",
+      "unieval_coherence": 0.8923635879211326,
+      "unieval_fluency": 0.9531668773850898,
+      "unieval_relevance": 0.8401061553161507
+    },
+    {
+      "id": "13612210",
+      "unieval_coherence": 0.9654929210732522,
+      "unieval_fluency": 0.9497165026738693,
+      "unieval_relevance": 0.936058341416808
+    },
+    {
+      "id": "13812772",
+      "unieval_coherence": 0.9742010649772339,
+      "unieval_fluency": 0.9578904841262426,
+      "unieval_relevance": 0.9329490475763805
+    },
+    {
+      "id": "13681309",
+      "unieval_coherence": 0.9581309526508152,
+      "unieval_fluency": 0.9420201369894483,
+      "unieval_relevance": 0.7087948119603864
+    },
+    {
+      "id": "13716296",
+      "unieval_coherence": 0.9927780207346787,
+      "unieval_fluency": 0.6828455020698175,
+      "unieval_relevance": 0.9604192438157865
+    },
+    {
+      "id": "13729524",
+      "unieval_coherence": 0.9766689303596844,
+      "unieval_fluency": 0.9628873703372812,
+      "unieval_relevance": 0.9840663108117763
+    },
+    {
+      "id": "13828739",
+      "unieval_coherence": 0.9607605686785993,
+      "unieval_fluency": 0.9508131583622466,
+      "unieval_relevance": 0.9769135414826758
+    },
+    {
+      "id": "13727631",
+      "unieval_coherence": 0.9663342036205117,
+      "unieval_fluency": 0.9561753528140502,
+      "unieval_relevance": 0.31759310839838545
+    },
+    {
+      "id": "13680506",
+      "unieval_coherence": 0.9809478173241882,
+      "unieval_fluency": 0.9647029735548188,
+      "unieval_relevance": 0.7577397699453079
+    },
+    {
+      "id": "13810947",
+      "unieval_coherence": 0.9121934067851901,
+      "unieval_fluency": 0.9616460472589848,
+      "unieval_relevance": 0.9730269718323479
+    },
+    {
+      "id": "13681439",
+      "unieval_coherence": 0.9568745186147752,
+      "unieval_fluency": 0.9569402558158066,
+      "unieval_relevance": 0.9489031729850457
+    },
+    {
+      "id": "13728634",
+      "unieval_coherence": 0.9527000002767896,
+      "unieval_fluency": 0.9557598653148399,
+      "unieval_relevance": 0.973194642471249
+    },
+    {
+      "id": "13728288",
+      "unieval_coherence": 0.8994065999192532,
+      "unieval_fluency": 0.9418669932432696,
+      "unieval_relevance": 0.9221067723515485
+    },
+    {
+      "id": "13730105",
+      "unieval_coherence": 0.9777563844738931,
+      "unieval_fluency": 0.9617643676042343,
+      "unieval_relevance": 0.8757248574983767
+    },
+    {
+      "id": "13717162",
+      "unieval_coherence": 0.9795215767658173,
+      "unieval_fluency": 0.9433897787593799,
+      "unieval_relevance": 0.9860425300517108
+    },
+    {
+      "id": "13727567",
+      "unieval_coherence": 0.9378995828637932,
+      "unieval_fluency": 0.9546847871551383,
+      "unieval_relevance": 0.6670169261833582
+    },
+    {
+      "id": "13729057",
+      "unieval_coherence": 0.9388523921723085,
+      "unieval_fluency": 0.9623502601815801,
+      "unieval_relevance": 0.6955258759353676
+    },
+    {
+      "id": "13716791",
+      "unieval_coherence": 0.9756883780374971,
+      "unieval_fluency": 0.9553567988108733,
+      "unieval_relevance": 0.19949918216701792
+    },
+    {
+      "id": "13729824",
+      "unieval_coherence": 0.9384668688620004,
+      "unieval_fluency": 0.9617706255846461,
+      "unieval_relevance": 0.9170951141729179
+    },
+    {
+      "id": "13681892",
+      "unieval_coherence": 0.9544955719764067,
+      "unieval_fluency": 0.9299328941147068,
+      "unieval_relevance": 0.5558349275937594
+    },
+    {
+      "id": "13864540",
+      "unieval_coherence": 0.9509122107001995,
+      "unieval_fluency": 0.9624252265889389,
+      "unieval_relevance": 0.9373274903492272
+    },
+    {
+      "id": "13680525",
+      "unieval_coherence": 0.9637228988107093,
+      "unieval_fluency": 0.905657867771675,
+      "unieval_relevance": 0.6083154830972167
+    },
+    {
+      "id": "13863152",
+      "unieval_coherence": 0.9109259959822639,
+      "unieval_fluency": 0.7155919214838234,
+      "unieval_relevance": 0.9045829534482924
+    },
+    {
+      "id": "13729679",
+      "unieval_coherence": 0.9714289758890768,
+      "unieval_fluency": 0.9434949630307866,
+      "unieval_relevance": 0.9835756497866809
+    },
+    {
+      "id": "13813794",
+      "unieval_coherence": 0.9701851850296195,
+      "unieval_fluency": 0.95479196235639,
+      "unieval_relevance": 0.973641343470499
+    },
+    {
+      "id": "13682006",
+      "unieval_coherence": 0.9430496004722011,
+      "unieval_fluency": 0.9545145605638922,
+      "unieval_relevance": 0.7111430291299242
+    },
+    {
+      "id": "13728809",
+      "unieval_coherence": 0.9869915017476757,
+      "unieval_fluency": 0.9609717669040988,
+      "unieval_relevance": 0.5837505270211064
+    },
+    {
+      "id": "13716618",
+      "unieval_coherence": 0.9474542468028857,
+      "unieval_fluency": 0.9575512716095991,
+      "unieval_relevance": 0.32425125630057655
+    },
+    {
+      "id": "13821297",
+      "unieval_coherence": 0.7823930700153177,
+      "unieval_fluency": 0.9365769248176752,
+      "unieval_relevance": 0.17510226782217755
+    },
+    {
+      "id": "13727877",
+      "unieval_coherence": 0.9750286688510137,
+      "unieval_fluency": 0.9616625954852724,
+      "unieval_relevance": 0.978936205028018
+    },
+    {
+      "id": "13821268",
+      "unieval_coherence": 0.9690551978656484,
+      "unieval_fluency": 0.9542086845754967,
+      "unieval_relevance": 0.8942727614588492
+    },
+    {
+      "id": "13611693",
+      "unieval_coherence": 0.8743268424512305,
+      "unieval_fluency": 0.9154307887403232,
+      "unieval_relevance": 0.5401145896117372
+    },
+    {
+      "id": "13680969",
+      "unieval_coherence": 0.9696286301113366,
+      "unieval_fluency": 0.9391998658980151,
+      "unieval_relevance": 0.9486253549243445
+    },
+    {
+      "id": "13730168",
+      "unieval_coherence": 0.9824928542419967,
+      "unieval_fluency": 0.9547652467659383,
+      "unieval_relevance": 0.8901343298185327
+    },
+    {
+      "id": "13681928",
+      "unieval_coherence": 0.9832314380876432,
+      "unieval_fluency": 0.9587330178184896,
+      "unieval_relevance": 0.9630165939920856
+    },
+    {
+      "id": "13730545",
+      "unieval_coherence": 0.9845470280665417,
+      "unieval_fluency": 0.7197269587975701,
+      "unieval_relevance": 0.6599645358725151
+    },
+    {
+      "id": "13681194",
+      "unieval_coherence": 0.9691962629088748,
+      "unieval_fluency": 0.9093714679746511,
+      "unieval_relevance": 0.7409451261762668
+    },
+    {
+      "id": "13612013",
+      "unieval_coherence": 0.9809475176700463,
+      "unieval_fluency": 0.9468834493852504,
+      "unieval_relevance": 0.8740036565555745
+    },
+    {
+      "id": "13731393",
+      "unieval_coherence": 0.9751373716770865,
+      "unieval_fluency": 0.9553296511592594,
+      "unieval_relevance": 0.9567637070694607
+    },
+    {
+      "id": "13681560",
+      "unieval_coherence": 0.9795015331287716,
+      "unieval_fluency": 0.9551535322110999,
+      "unieval_relevance": 0.8963470401591536
+    },
+    {
+      "id": "13828403",
+      "unieval_coherence": 0.9739402844283855,
+      "unieval_fluency": 0.8764960481020055,
+      "unieval_relevance": 0.8479559223041023
+    },
+    {
+      "id": "13680216",
+      "unieval_coherence": 0.1732012614297908,
+      "unieval_fluency": 0.4945501528265783,
+      "unieval_relevance": 0.18201754572230613
+    },
+    {
+      "id": "13716003",
+      "unieval_coherence": 0.9568951385509732,
+      "unieval_fluency": 0.9494185281892435,
+      "unieval_relevance": 0.6165768892945223
+    },
+    {
+      "id": "13829937",
+      "unieval_coherence": 0.8624794122948823,
+      "unieval_fluency": 0.9535308480710301,
+      "unieval_relevance": 0.5852050069873624
+    },
+    {
+      "id": "13812140",
+      "unieval_coherence": 0.9161601360443041,
+      "unieval_fluency": 0.9530707343726648,
+      "unieval_relevance": 0.9570570324857623
+    },
+    {
+      "id": "13818707",
+      "unieval_coherence": 0.9795632477383119,
+      "unieval_fluency": 0.9577038138314913,
+      "unieval_relevance": 0.9664158708615989
+    },
+    {
+      "id": "13716495",
+      "unieval_coherence": 0.9869676832008427,
+      "unieval_fluency": 0.9297680993605252,
+      "unieval_relevance": 0.9607358358703931
+    },
+    {
+      "id": "13729128",
+      "unieval_coherence": 0.9478697257085156,
+      "unieval_fluency": 0.9388053289357163,
+      "unieval_relevance": 0.4603315953804996
+    },
+    {
+      "id": "13729680",
+      "unieval_coherence": 0.9087221314168568,
+      "unieval_fluency": 0.949465033698537,
+      "unieval_relevance": 0.7100200432396095
+    },
+    {
+      "id": "13865119",
+      "unieval_coherence": 0.9727025196174337,
+      "unieval_fluency": 0.9584673549811047,
+      "unieval_relevance": 0.9542375951193811
+    },
+    {
+      "id": "13813011",
+      "unieval_coherence": 0.9396785463420844,
+      "unieval_fluency": 0.9426948264562394,
+      "unieval_relevance": 0.9354125416647698
+    },
+    {
+      "id": "13611436",
+      "unieval_coherence": 0.9905997626399601,
+      "unieval_fluency": 0.9565759681325945,
+      "unieval_relevance": 0.8379385105869108
+    },
+    {
+      "id": "13680625",
+      "unieval_coherence": 0.966155310254069,
+      "unieval_fluency": 0.9435263077976217,
+      "unieval_relevance": 0.9850334133923031
+    },
+    {
+      "id": "13682111",
+      "unieval_coherence": 0.9704890209100678,
+      "unieval_fluency": 0.9543577000681054,
+      "unieval_relevance": 0.8291185230577615
+    },
+    {
+      "id": "13864408",
+      "unieval_coherence": 0.9850006742320416,
+      "unieval_fluency": 0.9406316619720617,
+      "unieval_relevance": 0.6359585288921379
+    },
+    {
+      "id": "13681509",
+      "unieval_coherence": 0.9823196952217152,
+      "unieval_fluency": 0.9549362411326361,
+      "unieval_relevance": 0.9366226744163695
+    },
+    {
+      "id": "13682223",
+      "unieval_coherence": 0.9332644877755947,
+      "unieval_fluency": 0.9635316508172908,
+      "unieval_relevance": 0.925869687151298
+    },
+    {
+      "id": "13729602",
+      "unieval_coherence": 0.9274954136308649,
+      "unieval_fluency": 0.9663547599977648,
+      "unieval_relevance": 0.722563657664386
+    },
+    {
+      "id": "13818361",
+      "unieval_coherence": 0.9766069279628001,
+      "unieval_fluency": 0.9528770281313848,
+      "unieval_relevance": 0.9113744315625879
+    },
+    {
+      "id": "13821778",
+      "unieval_coherence": 0.9192671232329653,
+      "unieval_fluency": 0.956158589999318,
+      "unieval_relevance": 0.932737199187067
+    },
+    {
+      "id": "13865298",
+      "unieval_coherence": 0.9327215934197736,
+      "unieval_fluency": 0.7167636158049722,
+      "unieval_relevance": 0.21791402985279243
+    },
+    {
+      "id": "13680874",
+      "unieval_coherence": 0.8738049539107589,
+      "unieval_fluency": 0.9638608062240019,
+      "unieval_relevance": 0.9024612422872322
+    },
+    {
+      "id": "13727702",
+      "unieval_coherence": 0.9593192931264782,
+      "unieval_fluency": 0.9648211852935643,
+      "unieval_relevance": 0.9476471049711839
+    },
+    {
+      "id": "13819698",
+      "unieval_coherence": 0.9674692528692406,
+      "unieval_fluency": 0.9516673468213153,
+      "unieval_relevance": 0.9603818854597687
+    },
+    {
+      "id": "13828146",
+      "unieval_coherence": 0.956181821374739,
+      "unieval_fluency": 0.9681435980855779,
+      "unieval_relevance": 0.9644177399813196
+    },
+    {
+      "id": "13819724",
+      "unieval_coherence": 0.9495730047023956,
+      "unieval_fluency": 0.9646471427632122,
+      "unieval_relevance": 0.7129665566506493
+    },
+    {
+      "id": "13681924",
+      "unieval_coherence": 0.872312648666891,
+      "unieval_fluency": 0.7097884382742058,
+      "unieval_relevance": 0.7992535300872478
+    },
+    {
+      "id": "13821035",
+      "unieval_coherence": 0.9594729353217398,
+      "unieval_fluency": 0.9517797397784243,
+      "unieval_relevance": 0.8466901969220171
+    },
+    {
+      "id": "13864917",
+      "unieval_coherence": 0.2051457909633287,
+      "unieval_fluency": 0.017563376827942578,
+      "unieval_relevance": 0.1358956815592214
+    },
+    {
+      "id": "13730730",
+      "unieval_coherence": 0.9650573215227324,
+      "unieval_fluency": 0.9607967053012444,
+      "unieval_relevance": 0.9766402296689689
+    },
+    {
+      "id": "13730522",
+      "unieval_coherence": 0.936803319641169,
+      "unieval_fluency": 0.9570625563747266,
+      "unieval_relevance": 0.8393037607132982
+    },
+    {
+      "id": "13730778",
+      "unieval_coherence": 0.9542428755545649,
+      "unieval_fluency": 0.951104531891187,
+      "unieval_relevance": 0.7934463135737371
+    },
+    {
+      "id": "13815679",
+      "unieval_coherence": 0.922621551905804,
+      "unieval_fluency": 0.9545897222667085,
+      "unieval_relevance": 0.8477547187993636
+    },
+    {
+      "id": "13716512",
+      "unieval_coherence": 0.9718294459769131,
+      "unieval_fluency": 0.956074130805156,
+      "unieval_relevance": 0.8375980249901186
+    },
+    {
+      "id": "13612049",
+      "unieval_coherence": 0.952810266984675,
+      "unieval_fluency": 0.7616365037872809,
+      "unieval_relevance": 0.9583012956480089
+    },
+    {
+      "id": "13730333",
+      "unieval_coherence": 0.9780986592083747,
+      "unieval_fluency": 0.9461019497493302,
+      "unieval_relevance": 0.8135410828943709
+    },
+    {
+      "id": "13681165-1",
+      "unieval_coherence": 0.9413295601727742,
+      "unieval_fluency": 0.9561593196729137,
+      "unieval_relevance": 0.8516833357532894
+    },
+    {
+      "id": "13611834",
+      "unieval_coherence": 0.9821981534119748,
+      "unieval_fluency": 0.9259973293847327,
+      "unieval_relevance": 0.9483774662301184
+    },
+    {
+      "id": "13816051",
+      "unieval_coherence": 0.9937719759116885,
+      "unieval_fluency": 0.962276116402649,
+      "unieval_relevance": 0.9773213993511468
+    },
+    {
+      "id": "13810093",
+      "unieval_coherence": 0.9232654094759415,
+      "unieval_fluency": 0.9425489398612317,
+      "unieval_relevance": 0.9108207586731805
+    },
+    {
+      "id": "13727962",
+      "unieval_coherence": 0.9709975103221122,
+      "unieval_fluency": 0.9655732081012627,
+      "unieval_relevance": 0.904895106624895
+    },
+    {
+      "id": "13862566",
+      "unieval_coherence": 0.9790159593527041,
+      "unieval_fluency": 0.9483747575376903,
+      "unieval_relevance": 0.9017967864885184
+    },
+    {
+      "id": "13730927",
+      "unieval_coherence": 0.9545276406736326,
+      "unieval_fluency": 0.9647974293608114,
+      "unieval_relevance": 0.8067840606731072
+    },
+    {
+      "id": "13819626",
+      "unieval_coherence": 0.9186939934934428,
+      "unieval_fluency": 0.9584053543616762,
+      "unieval_relevance": 0.9383688253246972
+    },
+    {
+      "id": "13729256",
+      "unieval_coherence": 0.9074137677380022,
+      "unieval_fluency": 0.9571732520511353,
+      "unieval_relevance": 0.7342863678121011
+    },
+    {
+      "id": "13864921",
+      "unieval_coherence": 0.9807108657654054,
+      "unieval_fluency": 0.9476253879629363,
+      "unieval_relevance": 0.2085881716686008
+    },
+    {
+      "id": "13717284",
+      "unieval_coherence": 0.8840514109068636,
+      "unieval_fluency": 0.9590713226574105,
+      "unieval_relevance": 0.8526328960622115
+    },
+    {
+      "id": "13820710",
+      "unieval_coherence": 0.978018985935344,
+      "unieval_fluency": 0.9601224281483414,
+      "unieval_relevance": 0.968509224492767
+    },
+    {
+      "id": "13715786",
+      "unieval_coherence": 0.8189925042137068,
+      "unieval_fluency": 0.8980594725297535,
+      "unieval_relevance": 0.4542519677647346
+    },
+    {
+      "id": "13864952",
+      "unieval_coherence": 0.9697120280126313,
+      "unieval_fluency": 0.949554443511694,
+      "unieval_relevance": 0.07444335053531292
+    },
+    {
+      "id": "13730578",
+      "unieval_coherence": 0.8641206261232275,
+      "unieval_fluency": 0.960876148188503,
+      "unieval_relevance": 0.5313885392216743
+    },
+    {
+      "id": "13716485",
+      "unieval_coherence": 0.7083144559207325,
+      "unieval_fluency": 0.9443071132459482,
+      "unieval_relevance": 0.9468835725130266
+    },
+    {
+      "id": "13680358",
+      "unieval_coherence": 0.8235635618899714,
+      "unieval_fluency": 0.9546251046114606,
+      "unieval_relevance": 0.8579148717477534
+    },
+    {
+      "id": "13819017",
+      "unieval_coherence": 0.8943585032042687,
+      "unieval_fluency": 0.9285759781277125,
+      "unieval_relevance": 0.9255982814209994
+    },
+    {
+      "id": "13819627",
+      "unieval_coherence": 0.9850869549171096,
+      "unieval_fluency": 0.8955640952195114,
+      "unieval_relevance": 0.9629957596474764
+    },
+    {
+      "id": "13731107",
+      "unieval_coherence": 0.947548733555712,
+      "unieval_fluency": 0.9262657778335746,
+      "unieval_relevance": 0.80479219681927
+    },
+    {
+      "id": "13819533",
+      "unieval_coherence": 0.8982121410187549,
+      "unieval_fluency": 0.9167375404930762,
+      "unieval_relevance": 0.33151289750718804
+    },
+    {
+      "id": "13829543",
+      "unieval_coherence": 0.8103205140766151,
+      "unieval_fluency": 0.9506961965756787,
+      "unieval_relevance": 0.7680199089975894
+    },
+    {
+      "id": "13830143",
+      "unieval_coherence": 0.8765697796491971,
+      "unieval_fluency": 0.9724656321453945,
+      "unieval_relevance": 0.7178862869021824
+    },
+    {
+      "id": "13812901",
+      "unieval_coherence": 0.9908036208096475,
+      "unieval_fluency": 0.9632466585027768,
+      "unieval_relevance": 0.9886183005524848
+    },
+    {
+      "id": "13815477",
+      "unieval_coherence": 0.9696548562414973,
+      "unieval_fluency": 0.9564389918048134,
+      "unieval_relevance": 0.45352604527028995
+    },
+    {
+      "id": "13864977",
+      "unieval_coherence": 0.9851284443999785,
+      "unieval_fluency": 0.9455435874613887,
+      "unieval_relevance": 0.906178254283479
+    },
+    {
+      "id": "13728129",
+      "unieval_coherence": 0.9401061087507033,
+      "unieval_fluency": 0.9540611847528904,
+      "unieval_relevance": 0.9770825286698614
+    },
+    {
+      "id": "13811007",
+      "unieval_coherence": 0.9207686665625766,
+      "unieval_fluency": 0.9590511344785053,
+      "unieval_relevance": 0.78984326913073
+    },
+    {
+      "id": "13682536",
+      "unieval_coherence": 0.9715930914595722,
+      "unieval_fluency": 0.9501867645405565,
+      "unieval_relevance": 0.4256488281258033
+    },
+    {
+      "id": "13820543",
+      "unieval_coherence": 0.9490824021411037,
+      "unieval_fluency": 0.969296062051739,
+      "unieval_relevance": 0.9651797381684396
+    },
+    {
+      "id": "13818311",
+      "unieval_coherence": 0.6610200582145004,
+      "unieval_fluency": 0.9542092917755373,
+      "unieval_relevance": 0.6463733058761396
+    },
+    {
+      "id": "13819098",
+      "unieval_coherence": 0.9639383579030288,
+      "unieval_fluency": 0.966250948856705,
+      "unieval_relevance": 0.8354287203218993
+    },
+    {
+      "id": "13728763",
+      "unieval_coherence": 0.9658200309526734,
+      "unieval_fluency": 0.9392067226484477,
+      "unieval_relevance": 0.8279591403228352
+    },
+    {
+      "id": "13715895",
+      "unieval_coherence": 0.9615429505226694,
+      "unieval_fluency": 0.9272103598008326,
+      "unieval_relevance": 0.8741699804416755
+    },
+    {
+      "id": "13813827",
+      "unieval_coherence": 0.9764802660930968,
+      "unieval_fluency": 0.935041462603279,
+      "unieval_relevance": 0.9385718309412433
+    },
+    {
+      "id": "13681721",
+      "unieval_coherence": 0.9285752491365845,
+      "unieval_fluency": 0.9489876555225163,
+      "unieval_relevance": 0.985022560924521
+    },
+    {
+      "id": "13821284",
+      "unieval_coherence": 0.9676017506318393,
+      "unieval_fluency": 0.9519100078565699,
+      "unieval_relevance": 0.5991511326848785
+    },
+    {
+      "id": "13821073",
+      "unieval_coherence": 0.9408686816077301,
+      "unieval_fluency": 0.7693422281206338,
+      "unieval_relevance": 0.9807886830046185
+    },
+    {
+      "id": "13863055",
+      "unieval_coherence": 0.9485786728481367,
+      "unieval_fluency": 0.9432124296352754,
+      "unieval_relevance": 0.9046994751366615
+    },
+    {
+      "id": "13716119",
+      "unieval_coherence": 0.9772213430515749,
+      "unieval_fluency": 0.9516679358246073,
+      "unieval_relevance": 0.6384831615630502
+    },
+    {
+      "id": "13716169",
+      "unieval_coherence": 0.9803387654885356,
+      "unieval_fluency": 0.9381915493691322,
+      "unieval_relevance": 0.13057796688737025
+    },
+    {
+      "id": "13612245",
+      "unieval_coherence": 0.9483395626846651,
+      "unieval_fluency": 0.951578140449946,
+      "unieval_relevance": 0.8768011914777032
+    },
+    {
+      "id": "13828780",
+      "unieval_coherence": 0.9421806658214047,
+      "unieval_fluency": 0.9598115239937911,
+      "unieval_relevance": 0.07075813221171541
+    },
+    {
+      "id": "13682307",
+      "unieval_coherence": 0.8954240840900486,
+      "unieval_fluency": 0.5183264371814249,
+      "unieval_relevance": 0.7598091511421452
+    },
+    {
+      "id": "13815437",
+      "unieval_coherence": 0.7288702398657976,
+      "unieval_fluency": 0.9309334727524146,
+      "unieval_relevance": 0.5794438681272989
+    },
+    {
+      "id": "13730881",
+      "unieval_coherence": 0.9809824429456105,
+      "unieval_fluency": 0.9631888936881576,
+      "unieval_relevance": 0.9144397505130403
+    },
+    {
+      "id": "13728369-1",
+      "unieval_coherence": 0.9598006600161195,
+      "unieval_fluency": 0.9505859084670167,
+      "unieval_relevance": 0.9598670765330964
+    },
+    {
+      "id": "13715824",
+      "unieval_coherence": 0.954779671348543,
+      "unieval_fluency": 0.9617742085546513,
+      "unieval_relevance": 0.788636509329797
+    },
+    {
+      "id": "13865176",
+      "unieval_coherence": 0.9791420849112958,
+      "unieval_fluency": 0.9506625121446493,
+      "unieval_relevance": 0.9665086154617142
+    },
+    {
+      "id": "13682269",
+      "unieval_coherence": 0.7912469252957528,
+      "unieval_fluency": 0.9612480673580124,
+      "unieval_relevance": 0.8243879577577168
+    },
+    {
+      "id": "13728099",
+      "unieval_coherence": 0.9438339155735174,
+      "unieval_fluency": 0.9685229712478839,
+      "unieval_relevance": 0.9600430811123959
+    },
+    {
+      "id": "13862329",
+      "unieval_coherence": 0.9780607510854706,
+      "unieval_fluency": 0.956345524424519,
+      "unieval_relevance": 0.8636084081919329
+    },
+    {
+      "id": "13829943",
+      "unieval_coherence": 0.9227146737566007,
+      "unieval_fluency": 0.96055550538548,
+      "unieval_relevance": 0.6505574141939534
+    },
+    {
+      "id": "13862409",
+      "unieval_coherence": 0.9709826347091207,
+      "unieval_fluency": 0.9533028848098648,
+      "unieval_relevance": 0.7844518457795236
+    },
+    {
+      "id": "13681010",
+      "unieval_coherence": 0.9759881303792801,
+      "unieval_fluency": 0.9447375198665088,
+      "unieval_relevance": 0.7300716195230755
+    },
+    {
+      "id": "13828943",
+      "unieval_coherence": 0.9611869358609468,
+      "unieval_fluency": 0.9645177230842429,
+      "unieval_relevance": 0.10247467785677603
+    },
+    {
+      "id": "13717052",
+      "unieval_coherence": 0.9479032986740578,
+      "unieval_fluency": 0.5642483279611624,
+      "unieval_relevance": 0.7202454641194187
+    },
+    {
+      "id": "13829210",
+      "unieval_coherence": 0.9621022267437875,
+      "unieval_fluency": 0.937876920058738,
+      "unieval_relevance": 0.11710823871724381
+    },
+    {
+      "id": "13828473",
+      "unieval_coherence": 0.9768439557717391,
+      "unieval_fluency": 0.9539403219858756,
+      "unieval_relevance": 0.9648526557204935
+    },
+    {
+      "id": "13828949",
+      "unieval_coherence": 0.9459404277640536,
+      "unieval_fluency": 0.9418482681270829,
+      "unieval_relevance": 0.7404575163574002
+    },
+    {
+      "id": "13681987",
+      "unieval_coherence": 0.958554306694797,
+      "unieval_fluency": 0.9600196898383311,
+      "unieval_relevance": 0.9623232688255106
+    },
+    {
+      "id": "13716619",
+      "unieval_coherence": 0.9113682303054454,
+      "unieval_fluency": 0.9443052957689284,
+      "unieval_relevance": 0.9665331331152733
+    },
+    {
+      "id": "13716075",
+      "unieval_coherence": 0.9389852760415363,
+      "unieval_fluency": 0.9596944827179404,
+      "unieval_relevance": 0.6994452570128769
+    },
+    {
+      "id": "13731085",
+      "unieval_coherence": 0.9739288454747103,
+      "unieval_fluency": 0.8615825840093593,
+      "unieval_relevance": 0.4765888168979555
+    },
+    {
+      "id": "13680843",
+      "unieval_coherence": 0.9670350296200698,
+      "unieval_fluency": 0.9643036319110244,
+      "unieval_relevance": 0.673309908347989
+    },
+    {
+      "id": "13729583",
+      "unieval_coherence": 0.9728463660882718,
+      "unieval_fluency": 0.9559907727653556,
+      "unieval_relevance": 0.8331405759083429
+    },
+    {
+      "id": "13731321",
+      "unieval_coherence": 0.9877329822774975,
+      "unieval_fluency": 0.9560111788864368,
+      "unieval_relevance": 0.9621305967363204
+    },
+    {
+      "id": "13728067",
+      "unieval_coherence": 0.9262691232270857,
+      "unieval_fluency": 0.940836071084222,
+      "unieval_relevance": 0.5822058470587187
+    },
+    {
+      "id": "13611929",
+      "unieval_coherence": 0.9882807418032354,
+      "unieval_fluency": 0.9611281167523187,
+      "unieval_relevance": 0.9575016227672772
+    },
+    {
+      "id": "13731391",
+      "unieval_coherence": 0.9457965307886955,
+      "unieval_fluency": 0.9359537946421005,
+      "unieval_relevance": 0.9630010277722012
+    },
+    {
+      "id": "13612194",
+      "unieval_coherence": 0.9617694675359714,
+      "unieval_fluency": 0.9424933948419287,
+      "unieval_relevance": 0.9153696189665855
+    },
+    {
+      "id": "13716087",
+      "unieval_coherence": 0.9852916115663363,
+      "unieval_fluency": 0.957252674382906,
+      "unieval_relevance": 0.971482531238098
+    },
+    {
+      "id": "13828227",
+      "unieval_coherence": 0.9433478392474748,
+      "unieval_fluency": 0.6439601323376861,
+      "unieval_relevance": 0.2325772182576883
+    },
+    {
+      "id": "13863223",
+      "unieval_coherence": 0.9271850496261018,
+      "unieval_fluency": 0.9441636296378902,
+      "unieval_relevance": 0.9037188843040868
+    },
+    {
+      "id": "13829640",
+      "unieval_coherence": 0.4781465291230699,
+      "unieval_fluency": 0.9493146021420868,
+      "unieval_relevance": 0.8402267609377999
+    },
+    {
+      "id": "13828336",
+      "unieval_coherence": 0.879268791266184,
+      "unieval_fluency": 0.9544247671297592,
+      "unieval_relevance": 0.952678084667857
+    },
+    {
+      "id": "13862341",
+      "unieval_coherence": 0.8885122789783377,
+      "unieval_fluency": 0.9198238493951295,
+      "unieval_relevance": 0.9558954514244321
+    },
+    {
+      "id": "13612024",
+      "unieval_coherence": 0.9446130329982729,
+      "unieval_fluency": 0.9296741030720848,
+      "unieval_relevance": 0.892407182095277
+    },
+    {
+      "id": "13731505",
+      "unieval_coherence": 0.9590801480234075,
+      "unieval_fluency": 0.5953854733325775,
+      "unieval_relevance": 0.08545124015180361
+    },
+    {
+      "id": "13727992-1",
+      "unieval_coherence": 0.9322691502704337,
+      "unieval_fluency": 0.8054263252649325,
+      "unieval_relevance": 0.6607064071870493
+    },
+    {
+      "id": "13681079",
+      "unieval_coherence": 0.03889582967997903,
+      "unieval_fluency": 0.9368801829421053,
+      "unieval_relevance": 0.9113858968234773
+    },
+    {
+      "id": "13814769",
+      "unieval_coherence": 0.9238340743383664,
+      "unieval_fluency": 0.6637351284787527,
+      "unieval_relevance": 0.4305847469035498
+    },
+    {
+      "id": "13864517",
+      "unieval_coherence": 0.9703182859884026,
+      "unieval_fluency": 0.939814083978747,
+      "unieval_relevance": 0.059225179159924396
+    },
+    {
+      "id": "13809884",
+      "unieval_coherence": 0.6719765656653559,
+      "unieval_fluency": 0.9629622372198553,
+      "unieval_relevance": 0.9769346893177498
+    },
+    {
+      "id": "13680352",
+      "unieval_coherence": 0.9679852874917136,
+      "unieval_fluency": 0.7364589732651913,
+      "unieval_relevance": 0.4281446703670941
+    },
+    {
+      "id": "13830106",
+      "unieval_coherence": 0.9711361640002879,
+      "unieval_fluency": 0.9396347984541233,
+      "unieval_relevance": 0.5033651717132992
+    },
+    {
+      "id": "13716129",
+      "unieval_coherence": 0.8606299133985679,
+      "unieval_fluency": 0.9624067128163277,
+      "unieval_relevance": 0.8308264794072571
+    },
+    {
+      "id": "13681757",
+      "unieval_coherence": 0.8351883489944375,
+      "unieval_fluency": 0.9504537020980316,
+      "unieval_relevance": 0.8300684413096313
+    },
+    {
+      "id": "13820984",
+      "unieval_coherence": 0.9694368525416912,
+      "unieval_fluency": 0.959829209735648,
+      "unieval_relevance": 0.98311713939297
+    },
+    {
+      "id": "13681755",
+      "unieval_coherence": 0.9743862565259386,
+      "unieval_fluency": 0.9600273706203418,
+      "unieval_relevance": 0.9273279848415482
+    },
+    {
+      "id": "13829396",
+      "unieval_coherence": 0.8991690294648661,
+      "unieval_fluency": 0.9679464731482381,
+      "unieval_relevance": 0.9109863385067317
+    },
+    {
+      "id": "13681405",
+      "unieval_coherence": 0.9866872217265795,
+      "unieval_fluency": 0.9422833328244873,
+      "unieval_relevance": 0.9191706262933768
+    },
+    {
+      "id": "13820950",
+      "unieval_coherence": 0.9289076004748391,
+      "unieval_fluency": 0.9331220777592095,
+      "unieval_relevance": 0.9146530542747391
+    },
+    {
+      "id": "13864654",
+      "unieval_coherence": 0.9625530385238337,
+      "unieval_fluency": 0.9349168545907925,
+      "unieval_relevance": 0.05520974193700548
+    },
+    {
+      "id": "13828411",
+      "unieval_coherence": 0.979092183160372,
+      "unieval_fluency": 0.9529444622048127,
+      "unieval_relevance": 0.9202910881999677
+    },
+    {
+      "id": "13716504",
+      "unieval_coherence": 0.914140125148607,
+      "unieval_fluency": 0.9523694683236096,
+      "unieval_relevance": 0.8653200790045488
+    },
+    {
+      "id": "13821656",
+      "unieval_coherence": 0.9432491663045802,
+      "unieval_fluency": 0.9546796740081608,
+      "unieval_relevance": 0.9831062678948094
+    },
+    {
+      "id": "13730814",
+      "unieval_coherence": 0.21449412419943384,
+      "unieval_fluency": 0.47591889176105545,
+      "unieval_relevance": 0.3066088262763491
+    },
+    {
+      "id": "13814888",
+      "unieval_coherence": 0.974317124477101,
+      "unieval_fluency": 0.9681103010409602,
+      "unieval_relevance": 0.9327396646313989
+    },
+    {
+      "id": "13821251",
+      "unieval_coherence": 0.9482982409723116,
+      "unieval_fluency": 0.9240961796900125,
+      "unieval_relevance": 0.46355566407649906
+    },
+    {
+      "id": "13830077",
+      "unieval_coherence": 0.8918574557141458,
+      "unieval_fluency": 0.956094733602391,
+      "unieval_relevance": 0.848069860604086
+    },
+    {
+      "id": "13727832",
+      "unieval_coherence": 0.9531697645312199,
+      "unieval_fluency": 0.9189587019616432,
+      "unieval_relevance": 0.527331178402852
+    },
+    {
+      "id": "13730976",
+      "unieval_coherence": 0.8822229258742057,
+      "unieval_fluency": 0.9588656323816164,
+      "unieval_relevance": 0.9761450050597332
+    },
+    {
+      "id": "13611757",
+      "unieval_coherence": 0.9221469753419199,
+      "unieval_fluency": 0.9534727594329044,
+      "unieval_relevance": 0.8844940397970232
+    },
+    {
+      "id": "13681621",
+      "unieval_coherence": 0.9112656889606425,
+      "unieval_fluency": 0.9617640108931578,
+      "unieval_relevance": 0.9660793766085033
+    },
+    {
+      "id": "13680702",
+      "unieval_coherence": 0.9076774089922407,
+      "unieval_fluency": 0.9295499867032571,
+      "unieval_relevance": 0.08944590122169338
+    },
+    {
+      "id": "13811296",
+      "unieval_coherence": 0.9709452331702678,
+      "unieval_fluency": 0.9390939582355293,
+      "unieval_relevance": 0.7937854745653048
+    },
+    {
+      "id": "13810083",
+      "unieval_coherence": 0.9094001905477759,
+      "unieval_fluency": 0.9569515049823223,
+      "unieval_relevance": 0.8959594844564333
+    },
+    {
+      "id": "13611740",
+      "unieval_coherence": 0.9617193350263505,
+      "unieval_fluency": 0.9510363563017924,
+      "unieval_relevance": 0.5558097755028684
+    },
+    {
+      "id": "13611714",
+      "unieval_coherence": 0.9691215363159591,
+      "unieval_fluency": 0.9528154775810104,
+      "unieval_relevance": 0.9105282318098042
+    },
+    {
+      "id": "13716588",
+      "unieval_coherence": 0.7702459060791917,
+      "unieval_fluency": 0.9693852350144581,
+      "unieval_relevance": 0.8673770630262787
+    },
+    {
+      "id": "13728148",
+      "unieval_coherence": 0.9358050355511744,
+      "unieval_fluency": 0.969975912679406,
+      "unieval_relevance": 0.7729176165904947
+    },
+    {
+      "id": "13716254",
+      "unieval_coherence": 0.9499032657599832,
+      "unieval_fluency": 0.96407856397942,
+      "unieval_relevance": 0.2832971849566525
+    },
+    {
+      "id": "13810149",
+      "unieval_coherence": 0.9457966984354935,
+      "unieval_fluency": 0.8393076469543279,
+      "unieval_relevance": 0.757560050742968
+    },
+    {
+      "id": "13728835",
+      "unieval_coherence": 0.970623348346879,
+      "unieval_fluency": 0.9411320357219518,
+      "unieval_relevance": 0.9810586635595826
+    },
+    {
+      "id": "13731212",
+      "unieval_coherence": 0.9712224504196435,
+      "unieval_fluency": 0.9634934814762953,
+      "unieval_relevance": 0.9457105383598825
+    },
+    {
+      "id": "13865040",
+      "unieval_coherence": 0.9073381629393987,
+      "unieval_fluency": 0.9520003966562259,
+      "unieval_relevance": 0.5573476167875788
+    },
+    {
+      "id": "13682204",
+      "unieval_coherence": 0.9648464532283852,
+      "unieval_fluency": 0.9565768289811227,
+      "unieval_relevance": 0.924748774092944
+    },
+    {
+      "id": "13829899",
+      "unieval_coherence": 0.9758090702697896,
+      "unieval_fluency": 0.9524797949573438,
+      "unieval_relevance": 0.9829529664379942
+    },
+    {
+      "id": "13816899",
+      "unieval_coherence": 0.11408628471344448,
+      "unieval_fluency": 0.9516024674669246,
+      "unieval_relevance": 0.884147822590611
+    },
+    {
+      "id": "13813888",
+      "unieval_coherence": 0.8103660539627937,
+      "unieval_fluency": 0.942811679069015,
+      "unieval_relevance": 0.6981923581033491
+    },
+    {
+      "id": "13731225",
+      "unieval_coherence": 0.8854222785343251,
+      "unieval_fluency": 0.9507611758902965,
+      "unieval_relevance": 0.9428724311750647
+    },
+    {
+      "id": "13682248",
+      "unieval_coherence": 0.9791497078459277,
+      "unieval_fluency": 0.9511318581975047,
+      "unieval_relevance": 0.9795371044036417
+    },
+    {
+      "id": "13810207",
+      "unieval_coherence": 0.9737748351199749,
+      "unieval_fluency": 0.9568250017256696,
+      "unieval_relevance": 0.8445188440289806
+    },
+    {
+      "id": "13729149",
+      "unieval_coherence": 0.9362763105105308,
+      "unieval_fluency": 0.9607753262687833,
+      "unieval_relevance": 0.49925274614710596
+    },
+    {
+      "id": "13828432",
+      "unieval_coherence": 0.6272439942197069,
+      "unieval_fluency": 0.5104617133652268,
+      "unieval_relevance": 0.34159270134299446
+    },
+    {
+      "id": "13728300",
+      "unieval_coherence": 0.6557690298882776,
+      "unieval_fluency": 0.8579206561848034,
+      "unieval_relevance": 0.05129768158619316
+    },
+    {
+      "id": "13810177",
+      "unieval_coherence": 0.026371241592069408,
+      "unieval_fluency": 0.9519446185800263,
+      "unieval_relevance": 0.020345055151976973
+    },
+    {
+      "id": "13730403",
+      "unieval_coherence": 0.9014286148124719,
+      "unieval_fluency": 0.9532106653667257,
+      "unieval_relevance": 0.9184208085262339
+    },
+    {
+      "id": "13681886",
+      "unieval_coherence": 0.9721624109033459,
+      "unieval_fluency": 0.9629290845803752,
+      "unieval_relevance": 0.7891548727408773
+    },
+    {
+      "id": "13728819",
+      "unieval_coherence": 0.9742015790909707,
+      "unieval_fluency": 0.9548159058759782,
+      "unieval_relevance": 0.20205365278314785
+    },
+    {
+      "id": "13611458-1",
+      "unieval_coherence": 0.9318085119461172,
+      "unieval_fluency": 0.8946989539384784,
+      "unieval_relevance": 0.9477594906773468
+    },
+    {
+      "id": "13730606",
+      "unieval_coherence": 0.9645191995057545,
+      "unieval_fluency": 0.9669914189344189,
+      "unieval_relevance": 0.949679848921332
+    },
+    {
+      "id": "13682266",
+      "unieval_coherence": 0.9411102917649297,
+      "unieval_fluency": 0.9389831412901186,
+      "unieval_relevance": 0.8872863868547772
+    },
+    {
+      "id": "13821126",
+      "unieval_coherence": 0.9410245168249476,
+      "unieval_fluency": 0.9717972362590842,
+      "unieval_relevance": 0.9813333856265392
+    },
+    {
+      "id": "13829710",
+      "unieval_coherence": 0.9209521680923115,
+      "unieval_fluency": 0.8350799036845961,
+      "unieval_relevance": 0.6898995343559767
+    },
+    {
+      "id": "13821325",
+      "unieval_coherence": 0.9440819696528198,
+      "unieval_fluency": 0.9597722167057245,
+      "unieval_relevance": 0.06202057532343278
+    },
+    {
+      "id": "13612147",
+      "unieval_coherence": 0.9220366025478669,
+      "unieval_fluency": 0.9643482762746393,
+      "unieval_relevance": 0.8366095973444556
+    },
+    {
+      "id": "13680480",
+      "unieval_coherence": 0.9868559003243994,
+      "unieval_fluency": 0.9334761745294162,
+      "unieval_relevance": 0.9844546664801275
+    },
+    {
+      "id": "13729455",
+      "unieval_coherence": 0.9682062330022595,
+      "unieval_fluency": 0.9559490708299413,
+      "unieval_relevance": 0.9401526322049937
+    },
+    {
+      "id": "13863226",
+      "unieval_coherence": 0.8125458491893484,
+      "unieval_fluency": 0.968510438526967,
+      "unieval_relevance": 0.9522483091026112
+    },
+    {
+      "id": "13728535",
+      "unieval_coherence": 0.9146208420001656,
+      "unieval_fluency": 0.9577621920791316,
+      "unieval_relevance": 0.9575548697200148
+    },
+    {
+      "id": "13862347",
+      "unieval_coherence": 0.9697898284029638,
+      "unieval_fluency": 0.9003310641155551,
+      "unieval_relevance": 0.9185710345094369
+    },
+    {
+      "id": "13728698-1",
+      "unieval_coherence": 0.7594097849651821,
+      "unieval_fluency": 0.9499318507498495,
+      "unieval_relevance": 0.12579444993920433
+    },
+    {
+      "id": "13819478",
+      "unieval_coherence": 0.9184253010414447,
+      "unieval_fluency": 0.9572580652142217,
+      "unieval_relevance": 0.9831757316569163
+    },
+    {
+      "id": "13731344",
+      "unieval_coherence": 0.9870190305042309,
+      "unieval_fluency": 0.48040444068124427,
+      "unieval_relevance": 0.5607371913986906
+    },
+    {
+      "id": "13681335",
+      "unieval_coherence": 0.9782401520082554,
+      "unieval_fluency": 0.9538421835345691,
+      "unieval_relevance": 0.9098253501230469
+    },
+    {
+      "id": "13811388",
+      "unieval_coherence": 0.94606859161858,
+      "unieval_fluency": 0.9536241967626694,
+      "unieval_relevance": 0.8922185027958035
+    },
+    {
+      "id": "13729695",
+      "unieval_coherence": 0.9195313206875099,
+      "unieval_fluency": 0.9579550625299409,
+      "unieval_relevance": 0.8069511435141715
+    },
+    {
+      "id": "13729076",
+      "unieval_coherence": 0.9227128045202159,
+      "unieval_fluency": 0.9461627880580159,
+      "unieval_relevance": 0.9788258486661939
+    },
+    {
+      "id": "13810336",
+      "unieval_coherence": 0.9702554196896273,
+      "unieval_fluency": 0.9660908379608126,
+      "unieval_relevance": 0.9676894267560561
+    },
+    {
+      "id": "13681084",
+      "unieval_coherence": 0.9791060638533036,
+      "unieval_fluency": 0.9598942291240506,
+      "unieval_relevance": 0.5764844124348611
+    },
+    {
+      "id": "13680347",
+      "unieval_coherence": 0.9770189149355857,
+      "unieval_fluency": 0.9230025592673113,
+      "unieval_relevance": 0.952635686833382
+    },
+    {
+      "id": "13716807",
+      "unieval_coherence": 0.7580296089562459,
+      "unieval_fluency": 0.9586559117527248,
+      "unieval_relevance": 0.6505803922807484
+    },
+    {
+      "id": "13682221",
+      "unieval_coherence": 0.7651461071081084,
+      "unieval_fluency": 0.9650589299670884,
+      "unieval_relevance": 0.008860955094326169
+    },
+    {
+      "id": "13729178",
+      "unieval_coherence": 0.9798380895056084,
+      "unieval_fluency": 0.8932479512964819,
+      "unieval_relevance": 0.9615214065553487
+    },
+    {
+      "id": "13681075",
+      "unieval_coherence": 0.9659392152687345,
+      "unieval_fluency": 0.9705358952834936,
+      "unieval_relevance": 0.9644157793878778
+    },
+    {
+      "id": "13862519",
+      "unieval_coherence": 0.9684734403843657,
+      "unieval_fluency": 0.9473003411569139,
+      "unieval_relevance": 0.968468118793569
+    },
+    {
+      "id": "13716982",
+      "unieval_coherence": 0.9742042068382586,
+      "unieval_fluency": 0.9596146527662179,
+      "unieval_relevance": 0.9603865538100465
+    },
+    {
+      "id": "13717309",
+      "unieval_coherence": 0.9584184013754797,
+      "unieval_fluency": 0.9553395015309061,
+      "unieval_relevance": 0.9760733745852537
+    },
+    {
+      "id": "13729802",
+      "unieval_coherence": 0.9575666835237526,
+      "unieval_fluency": 0.9566704845436479,
+      "unieval_relevance": 0.872816528238194
+    },
+    {
+      "id": "13829029",
+      "unieval_coherence": 0.9804089528525214,
+      "unieval_fluency": 0.9678686222966653,
+      "unieval_relevance": 0.8473684037200726
+    },
+    {
+      "id": "13821323",
+      "unieval_coherence": 0.9778366596434527,
+      "unieval_fluency": 0.9445974670113436,
+      "unieval_relevance": 0.8222951976008873
+    },
+    {
+      "id": "13864448",
+      "unieval_coherence": 0.9752104555528992,
+      "unieval_fluency": 0.9492864977128359,
+      "unieval_relevance": 0.26925276242851054
+    },
+    {
+      "id": "13681047",
+      "unieval_coherence": 0.8843241254688425,
+      "unieval_fluency": 0.9297959913051772,
+      "unieval_relevance": 0.9210803018027911
+    },
+    {
+      "id": "13821669",
+      "unieval_coherence": 0.8844489927025015,
+      "unieval_fluency": 0.9348000008695412,
+      "unieval_relevance": 0.9402199275094043
+    },
+    {
+      "id": "13862513",
+      "unieval_coherence": 0.8735178692543825,
+      "unieval_fluency": 0.9334508186653032,
+      "unieval_relevance": 0.8111735981626524
+    },
+    {
+      "id": "13809909",
+      "unieval_coherence": 0.8767770669677545,
+      "unieval_fluency": 0.8558354708513864,
+      "unieval_relevance": 0.8642118099063478
+    },
+    {
+      "id": "13829083",
+      "unieval_coherence": 0.9848421034354115,
+      "unieval_fluency": 0.9050986313002105,
+      "unieval_relevance": 0.5025910637900799
+    },
+    {
+      "id": "13830135",
+      "unieval_coherence": 0.9749742909821534,
+      "unieval_fluency": 0.9562013713387462,
+      "unieval_relevance": 0.2847876625725612
+    },
+    {
+      "id": "13611567",
+      "unieval_coherence": 0.7189330780327178,
+      "unieval_fluency": 0.9159965101982557,
+      "unieval_relevance": 0.5798890841821517
+    },
+    {
+      "id": "13731477",
+      "unieval_coherence": 0.9487156335870386,
+      "unieval_fluency": 0.9609205712843171,
+      "unieval_relevance": 0.4340198192314996
+    },
+    {
+      "id": "13829744",
+      "unieval_coherence": 0.9539940752981579,
+      "unieval_fluency": 0.9683120031020986,
+      "unieval_relevance": 0.9041063493490108
+    },
+    {
+      "id": "13818932",
+      "unieval_coherence": 0.9653102998301056,
+      "unieval_fluency": 0.9481558804397029,
+      "unieval_relevance": 0.949566017831923
+    },
+    {
+      "id": "13612134",
+      "unieval_coherence": 0.9148129226641044,
+      "unieval_fluency": 0.9289908778757052,
+      "unieval_relevance": 0.5383115802089972
+    },
+    {
+      "id": "13682409",
+      "unieval_coherence": 0.8822594605444296,
+      "unieval_fluency": 0.9461360350661993,
+      "unieval_relevance": 0.6976446659976202
+    },
+    {
+      "id": "13729103",
+      "unieval_coherence": 0.9855550591746269,
+      "unieval_fluency": 0.8127709868969218,
+      "unieval_relevance": 0.4014126640029247
+    },
+    {
+      "id": "13864578",
+      "unieval_coherence": 0.11068514741977223,
+      "unieval_fluency": 0.6765318628539316,
+      "unieval_relevance": 0.20065420381653265
+    },
+    {
+      "id": "13818716",
+      "unieval_coherence": 0.8769388919404949,
+      "unieval_fluency": 0.887054408597289,
+      "unieval_relevance": 0.7480553662925706
+    },
+    {
+      "id": "13814235",
+      "unieval_coherence": 0.9822505195615927,
+      "unieval_fluency": 0.9542014772523352,
+      "unieval_relevance": 0.8913198181904203
+    },
+    {
+      "id": "13728495",
+      "unieval_coherence": 0.8852406937676608,
+      "unieval_fluency": 0.9143062643723388,
+      "unieval_relevance": 0.5385876196139541
+    },
+    {
+      "id": "13864890",
+      "unieval_coherence": 0.9264637226034846,
+      "unieval_fluency": 0.9402996919818728,
+      "unieval_relevance": 0.8369975109449831
+    },
+    {
+      "id": "13813695",
+      "unieval_coherence": 0.96877274025962,
+      "unieval_fluency": 0.9394754682578695,
+      "unieval_relevance": 0.5346799637313766
+    },
+    {
+      "id": "13730094",
+      "unieval_coherence": 0.9447409129836255,
+      "unieval_fluency": 0.9472787025912787,
+      "unieval_relevance": 0.9003858128212326
+    },
+    {
+      "id": "13820513",
+      "unieval_coherence": 0.9831808112246628,
+      "unieval_fluency": 0.9631084381019469,
+      "unieval_relevance": 0.894120303683611
+    },
+    {
+      "id": "13611884-1",
+      "unieval_coherence": 0.980246101277431,
+      "unieval_fluency": 0.9493438841100594,
+      "unieval_relevance": 0.6021323465095115
+    },
+    {
+      "id": "13717092",
+      "unieval_coherence": 0.9173647999388453,
+      "unieval_fluency": 0.958471371703442,
+      "unieval_relevance": 0.12183772975105067
+    },
+    {
+      "id": "13682134",
+      "unieval_coherence": 0.8643773363107616,
+      "unieval_fluency": 0.8980358207888113,
+      "unieval_relevance": 0.9489186984943568
+    },
+    {
+      "id": "13821554",
+      "unieval_coherence": 0.9695882469889237,
+      "unieval_fluency": 0.9516144055669925,
+      "unieval_relevance": 0.9698400301451059
+    },
+    {
+      "id": "13865301",
+      "unieval_coherence": 0.9681269789612338,
+      "unieval_fluency": 0.6488335516370344,
+      "unieval_relevance": 0.7655461316090582
+    },
+    {
+      "id": "13680993",
+      "unieval_coherence": 0.9899147172553417,
+      "unieval_fluency": 0.9163347359072856,
+      "unieval_relevance": 0.35730724058972246
+    },
+    {
+      "id": "13680387",
+      "unieval_coherence": 0.9735818042444628,
+      "unieval_fluency": 0.9572914224370452,
+      "unieval_relevance": 0.9094728055721129
+    },
+    {
+      "id": "13611460",
+      "unieval_coherence": 0.9099834749129853,
+      "unieval_fluency": 0.9588523438827312,
+      "unieval_relevance": 0.4342631360463327
+    },
+    {
+      "id": "13821356",
+      "unieval_coherence": 0.9898212233520169,
+      "unieval_fluency": 0.9582327679447172,
+      "unieval_relevance": 0.8229321220196044
+    },
+    {
+      "id": "13820776",
+      "unieval_coherence": 0.9369949871769219,
+      "unieval_fluency": 0.9493293103440221,
+      "unieval_relevance": 0.3005729275632876
+    },
+    {
+      "id": "13611799",
+      "unieval_coherence": 0.9708130408849618,
+      "unieval_fluency": 0.9578125424158452,
+      "unieval_relevance": 0.9304356025633399
+    },
+    {
+      "id": "13682118",
+      "unieval_coherence": 0.9295735501766077,
+      "unieval_fluency": 0.9577908684750008,
+      "unieval_relevance": 0.9822868794840788
+    },
+    {
+      "id": "13680286",
+      "unieval_coherence": 0.9621268733606291,
+      "unieval_fluency": 0.9475419372790228,
+      "unieval_relevance": 0.952477492204146
+    },
+    {
+      "id": "13817847",
+      "unieval_coherence": 0.7301088454358571,
+      "unieval_fluency": 0.9653062128140395,
+      "unieval_relevance": 0.9453186504073936
+    },
+    {
+      "id": "13682419",
+      "unieval_coherence": 0.9695493684544619,
+      "unieval_fluency": 0.9441633435978534,
+      "unieval_relevance": 0.927579182754032
+    },
+    {
+      "id": "13680227",
+      "unieval_coherence": 0.5144033428333288,
+      "unieval_fluency": 0.9498626594005781,
+      "unieval_relevance": 0.011157021548374644
+    },
+    {
+      "id": "13729399",
+      "unieval_coherence": 0.9533358760496253,
+      "unieval_fluency": 0.8585158160490693,
+      "unieval_relevance": 0.8766569590314219
+    },
+    {
+      "id": "13730145",
+      "unieval_coherence": 0.9569566967454994,
+      "unieval_fluency": 0.9412356650861087,
+      "unieval_relevance": 0.422113741034842
+    },
+    {
+      "id": "13821588",
+      "unieval_coherence": 0.8557694045688614,
+      "unieval_fluency": 0.9541681014330284,
+      "unieval_relevance": 0.5590700522151784
+    },
+    {
+      "id": "13730678",
+      "unieval_coherence": 0.9497090226109878,
+      "unieval_fluency": 0.9597778912221849,
+      "unieval_relevance": 0.9029822377223462
+    },
+    {
+      "id": "13828477",
+      "unieval_coherence": 0.9782157173820296,
+      "unieval_fluency": 0.9608780706961565,
+      "unieval_relevance": 0.9858361262694221
+    },
+    {
+      "id": "13828779",
+      "unieval_coherence": 0.8829667681502487,
+      "unieval_fluency": 0.9606907888046006,
+      "unieval_relevance": 0.9347639011977027
+    },
+    {
+      "id": "13816998",
+      "unieval_coherence": 0.7250326300190214,
+      "unieval_fluency": 0.9364727770981953,
+      "unieval_relevance": 0.7936890212064699
+    },
+    {
+      "id": "13727927",
+      "unieval_coherence": 0.8786766226412852,
+      "unieval_fluency": 0.9589354609408736,
+      "unieval_relevance": 0.4583119437051311
+    },
+    {
+      "id": "13729972",
+      "unieval_coherence": 0.9652354865967558,
+      "unieval_fluency": 0.9616313078092241,
+      "unieval_relevance": 0.9023957394969142
+    },
+    {
+      "id": "13731184",
+      "unieval_coherence": 0.9775109698675586,
+      "unieval_fluency": 0.9516259644896915,
+      "unieval_relevance": 0.31600467009448224
+    },
+    {
+      "id": "13682287",
+      "unieval_coherence": 0.9403185756433151,
+      "unieval_fluency": 0.9694961775739137,
+      "unieval_relevance": 0.9850856446167593
+    },
+    {
+      "id": "13728432",
+      "unieval_coherence": 0.9688768654416601,
+      "unieval_fluency": 0.9480879708651994,
+      "unieval_relevance": 0.7898593101549132
+    },
+    {
+      "id": "13680404",
+      "unieval_coherence": 0.9557608938663532,
+      "unieval_fluency": 0.9599239315707779,
+      "unieval_relevance": 0.9664981178845578
+    },
+    {
+      "id": "13828584",
+      "unieval_coherence": 0.8705570520710914,
+      "unieval_fluency": 0.9483576817309852,
+      "unieval_relevance": 0.8654782882683998
+    },
+    {
+      "id": "13819068",
+      "unieval_coherence": 0.9503145141657383,
+      "unieval_fluency": 0.9118554761603136,
+      "unieval_relevance": 0.9477099121213706
+    },
+    {
+      "id": "13611680",
+      "unieval_coherence": 0.9859211844731827,
+      "unieval_fluency": 0.9372909851401253,
+      "unieval_relevance": 0.8531658552566043
+    },
+    {
+      "id": "13716638",
+      "unieval_coherence": 0.9682959259649464,
+      "unieval_fluency": 0.9662948216489007,
+      "unieval_relevance": 0.9277377457483793
+    },
+    {
+      "id": "13828316",
+      "unieval_coherence": 0.9328207167077089,
+      "unieval_fluency": 0.9674361533818416,
+      "unieval_relevance": 0.9537320466756426
+    },
+    {
+      "id": "13821420",
+      "unieval_coherence": 0.9753841068130984,
+      "unieval_fluency": 0.9596473636285121,
+      "unieval_relevance": 0.9784833961696668
+    },
+    {
+      "id": "13730635",
+      "unieval_coherence": 0.972776060635373,
+      "unieval_fluency": 0.9692354574300293,
+      "unieval_relevance": 0.8547753186082178
+    },
+    {
+      "id": "13681093",
+      "unieval_coherence": 0.9343181713941164,
+      "unieval_fluency": 0.9108833487409378,
+      "unieval_relevance": 0.3629847695736586
+    },
+    {
+      "id": "13681482",
+      "unieval_coherence": 0.9486388710823634,
+      "unieval_fluency": 0.9425500638428393,
+      "unieval_relevance": 0.8712495888002755
+    },
+    {
+      "id": "13611370",
+      "unieval_coherence": 0.9765261313728716,
+      "unieval_fluency": 0.953252734794007,
+      "unieval_relevance": 0.9907526028989032
+    },
+    {
+      "id": "13820209",
+      "unieval_coherence": 0.9614207210830646,
+      "unieval_fluency": 0.9547347729382304,
+      "unieval_relevance": 0.9728903554040712
+    },
+    {
+      "id": "13715827",
+      "unieval_coherence": 0.9410228792939943,
+      "unieval_fluency": 0.9187802925587608,
+      "unieval_relevance": 0.8578707909508083
+    },
+    {
+      "id": "13829919",
+      "unieval_coherence": 0.9638246433381751,
+      "unieval_fluency": 0.9681474594843179,
+      "unieval_relevance": 0.9307670321522477
+    },
+    {
+      "id": "13821448",
+      "unieval_coherence": 0.9583963131849664,
+      "unieval_fluency": 0.9536304593319207,
+      "unieval_relevance": 0.6409635348470097
+    },
+    {
+      "id": "13730164",
+      "unieval_coherence": 0.9405079151720221,
+      "unieval_fluency": 0.9622001371445356,
+      "unieval_relevance": 0.9585253664975171
+    },
+    {
+      "id": "13821583",
+      "unieval_coherence": 0.7763150293136719,
+      "unieval_fluency": 0.6838254367144353,
+      "unieval_relevance": 0.04905170093603071
+    },
+    {
+      "id": "13862754",
+      "unieval_coherence": 0.9363450674799116,
+      "unieval_fluency": 0.9561256304601228,
+      "unieval_relevance": 0.8313751924461538
+    },
+    {
+      "id": "13819277",
+      "unieval_coherence": 0.07428810010585933,
+      "unieval_fluency": 0.4752315919785508,
+      "unieval_relevance": 0.01402159935767226
+    },
+    {
+      "id": "13612154",
+      "unieval_coherence": 0.9547671355058317,
+      "unieval_fluency": 0.9601850406124213,
+      "unieval_relevance": 0.5769126242509389
+    },
+    {
+      "id": "13716336",
+      "unieval_coherence": 0.9792292501667731,
+      "unieval_fluency": 0.9609460686297104,
+      "unieval_relevance": 0.9576193402216976
+    },
+    {
+      "id": "13680442",
+      "unieval_coherence": 0.6565951917313235,
+      "unieval_fluency": 0.9654770980612523,
+      "unieval_relevance": 0.4761642456696341
+    },
+    {
+      "id": "13862683",
+      "unieval_coherence": 0.9536907247636804,
+      "unieval_fluency": 0.9495789297545163,
+      "unieval_relevance": 0.8791378966960529
+    },
+    {
+      "id": "13864490",
+      "unieval_coherence": 0.9065878827744143,
+      "unieval_fluency": 0.9599024532117801,
+      "unieval_relevance": 0.950058964402244
+    },
+    {
+      "id": "13730432",
+      "unieval_coherence": 0.9774537653040858,
+      "unieval_fluency": 0.9312630539623035,
+      "unieval_relevance": 0.9812386788041905
+    },
+    {
+      "id": "13680737",
+      "unieval_coherence": 0.16045995382186867,
+      "unieval_fluency": 0.9434707548448887,
+      "unieval_relevance": 0.02858518993070503
+    },
+    {
+      "id": "13819108",
+      "unieval_coherence": 0.977421100392226,
+      "unieval_fluency": 0.9666072883503662,
+      "unieval_relevance": 0.8045103213760444
+    },
+    {
+      "id": "13730348",
+      "unieval_coherence": 0.9859709756097461,
+      "unieval_fluency": 0.9666764659209353,
+      "unieval_relevance": 0.9798116205639155
+    },
+    {
+      "id": "13828587",
+      "unieval_coherence": 0.7692511014463103,
+      "unieval_fluency": 0.9352858173690577,
+      "unieval_relevance": 0.715665552431129
+    },
+    {
+      "id": "13828022-1",
+      "unieval_coherence": 0.9033911751219564,
+      "unieval_fluency": 0.9293320091589674,
+      "unieval_relevance": 0.9501871360272489
+    },
+    {
+      "id": "13729584",
+      "unieval_coherence": 0.9879294866376539,
+      "unieval_fluency": 0.9624486354639047,
+      "unieval_relevance": 0.9631382036457341
+    },
+    {
+      "id": "13680826",
+      "unieval_coherence": 0.9685267279347634,
+      "unieval_fluency": 0.9514446969826863,
+      "unieval_relevance": 0.795235206812222
+    },
+    {
+      "id": "13865006",
+      "unieval_coherence": 0.9395149932810655,
+      "unieval_fluency": 0.9632761710978301,
+      "unieval_relevance": 0.7238031154216644
+    },
+    {
+      "id": "13716905",
+      "unieval_coherence": 0.7874608330967258,
+      "unieval_fluency": 0.9346252720745972,
+      "unieval_relevance": 0.491647411652192
+    },
+    {
+      "id": "13730619",
+      "unieval_coherence": 0.9578515389924965,
+      "unieval_fluency": 0.9646941626565542,
+      "unieval_relevance": 0.9818572009515026
+    },
+    {
+      "id": "13681203",
+      "unieval_coherence": 0.8944033228542941,
+      "unieval_fluency": 0.9058157356816904,
+      "unieval_relevance": 0.9860749521615322
+    },
+    {
+      "id": "13815421",
+      "unieval_coherence": 0.9822297737563281,
+      "unieval_fluency": 0.9084475965750942,
+      "unieval_relevance": 0.9708266635871883
+    },
+    {
+      "id": "13828505",
+      "unieval_coherence": 0.970482818740313,
+      "unieval_fluency": 0.9536866419709504,
+      "unieval_relevance": 0.8904325228063169
+    },
+    {
+      "id": "13716957",
+      "unieval_coherence": 0.8977478389876784,
+      "unieval_fluency": 0.9465448812286217,
+      "unieval_relevance": 0.7139859259121064
+    },
+    {
+      "id": "13829569",
+      "unieval_coherence": 0.9432483569600373,
+      "unieval_fluency": 0.928170029124198,
+      "unieval_relevance": 0.015837621973405946
+    },
+    {
+      "id": "13729275",
+      "unieval_coherence": 0.9223180661657991,
+      "unieval_fluency": 0.9574188491346018,
+      "unieval_relevance": 0.7517951698812364
+    },
+    {
+      "id": "13829296",
+      "unieval_coherence": 0.9717404799607758,
+      "unieval_fluency": 0.9440918720552793,
+      "unieval_relevance": 0.8365645324387014
+    },
+    {
+      "id": "13611442",
+      "unieval_coherence": 0.9765188158019326,
+      "unieval_fluency": 0.9621027827059387,
+      "unieval_relevance": 0.9734893939323639
+    },
+    {
+      "id": "13717198",
+      "unieval_coherence": 0.9919254837731332,
+      "unieval_fluency": 0.9654592308950177,
+      "unieval_relevance": 0.9308756209465073
+    },
+    {
+      "id": "13827924",
+      "unieval_coherence": 0.9449252457827153,
+      "unieval_fluency": 0.9449539456222493,
+      "unieval_relevance": 0.9839273839877218
+    },
+    {
+      "id": "13729525",
+      "unieval_coherence": 0.8613223777727657,
+      "unieval_fluency": 0.9600366014914128,
+      "unieval_relevance": 0.45074269855835325
+    },
+    {
+      "id": "13829179",
+      "unieval_coherence": 0.9802816405471843,
+      "unieval_fluency": 0.9515607050916959,
+      "unieval_relevance": 0.6060224749801157
+    },
+    {
+      "id": "13816842",
+      "unieval_coherence": 0.9421521188333276,
+      "unieval_fluency": 0.9169782326010801,
+      "unieval_relevance": 0.9602713759253749
+    },
+    {
+      "id": "13611822",
+      "unieval_coherence": 0.9714182968375725,
+      "unieval_fluency": 0.9251178551854965,
+      "unieval_relevance": 0.5813727729199487
+    },
+    {
+      "id": "13717169",
+      "unieval_coherence": 0.6866201167624926,
+      "unieval_fluency": 0.9536897868257358,
+      "unieval_relevance": 0.2042791507586225
+    },
+    {
+      "id": "13682597",
+      "unieval_coherence": 0.9525651226080568,
+      "unieval_fluency": 0.9371491824959018,
+      "unieval_relevance": 0.9293992082546084
+    },
+    {
+      "id": "13729534",
+      "unieval_coherence": 0.95680412578714,
+      "unieval_fluency": 0.9330127839694875,
+      "unieval_relevance": 0.856473977729346
+    },
+    {
+      "id": "13727579",
+      "unieval_coherence": 0.972287919964636,
+      "unieval_fluency": 0.9597357721608583,
+      "unieval_relevance": 0.9077890916355122
+    },
+    {
+      "id": "13681972",
+      "unieval_coherence": 0.8554026607382785,
+      "unieval_fluency": 0.9583402442276622,
+      "unieval_relevance": 0.9323144068201153
+    },
+    {
+      "id": "13682397",
+      "unieval_coherence": 0.9700960414890709,
+      "unieval_fluency": 0.9562645475409048,
+      "unieval_relevance": 0.8940351634383485
+    },
+    {
+      "id": "13681605",
+      "unieval_coherence": 0.932249535229261,
+      "unieval_fluency": 0.9512664924922754,
+      "unieval_relevance": 0.971551232265857
+    },
+    {
+      "id": "13730987",
+      "unieval_coherence": 0.9633423049213443,
+      "unieval_fluency": 0.9629550690363651,
+      "unieval_relevance": 0.9173660027962542
+    },
+    {
+      "id": "13810073",
+      "unieval_coherence": 0.9835668672388597,
+      "unieval_fluency": 0.9512641527165493,
+      "unieval_relevance": 0.9832979191423957
+    },
+    {
+      "id": "13727934",
+      "unieval_coherence": 0.9290061238511982,
+      "unieval_fluency": 0.9663724986075772,
+      "unieval_relevance": 0.9576328682595607
+    },
+    {
+      "id": "13716072",
+      "unieval_coherence": 0.9796378205725507,
+      "unieval_fluency": 0.9506654798333454,
+      "unieval_relevance": 0.7946278082300988
+    },
+    {
+      "id": "13863131",
+      "unieval_coherence": 0.9629864271204316,
+      "unieval_fluency": 0.9602153854271558,
+      "unieval_relevance": 0.9706697733255939
+    },
+    {
+      "id": "13820610-1",
+      "unieval_coherence": 0.9027067247915731,
+      "unieval_fluency": 0.4515688968225566,
+      "unieval_relevance": 0.2714624500463032
+    },
+    {
+      "id": "13681241",
+      "unieval_coherence": 0.855497041218114,
+      "unieval_fluency": 0.9559643397724709,
+      "unieval_relevance": 0.36539390060903665
+    },
+    {
+      "id": "13730001",
+      "unieval_coherence": 0.9519607080071598,
+      "unieval_fluency": 0.9522817471004446,
+      "unieval_relevance": 0.92602749552653
+    },
+    {
+      "id": "13681603",
+      "unieval_coherence": 0.9727717034860333,
+      "unieval_fluency": 0.958110053277483,
+      "unieval_relevance": 0.5175097154502668
+    },
+    {
+      "id": "13681503",
+      "unieval_coherence": 0.9462881591119334,
+      "unieval_fluency": 0.9340283913929438,
+      "unieval_relevance": 0.93228959532157
+    },
+    {
+      "id": "13829636",
+      "unieval_coherence": 0.9694350067918223,
+      "unieval_fluency": 0.9466190993808675,
+      "unieval_relevance": 0.4967329416590679
+    },
+    {
+      "id": "13820577",
+      "unieval_coherence": 0.9757120284337404,
+      "unieval_fluency": 0.958745294500692,
+      "unieval_relevance": 0.9782603527211378
+    },
+    {
+      "id": "13821443",
+      "unieval_coherence": 0.904324440271777,
+      "unieval_fluency": 0.9452943341108306,
+      "unieval_relevance": 0.565421715809976
+    },
+    {
+      "id": "13814648",
+      "unieval_coherence": 0.9218325186358788,
+      "unieval_fluency": 0.9435709965099308,
+      "unieval_relevance": 0.4941002003028534
+    },
+    {
+      "id": "13682447",
+      "unieval_coherence": 0.9540423622912757,
+      "unieval_fluency": 0.9314729503804037,
+      "unieval_relevance": 0.7031449081032417
+    },
+    {
+      "id": "13716170",
+      "unieval_coherence": 0.9815984628010076,
+      "unieval_fluency": 0.9386975488890726,
+      "unieval_relevance": 0.9532485215160025
+    },
+    {
+      "id": "13819822",
+      "unieval_coherence": 0.9864902827897005,
+      "unieval_fluency": 0.9610573525892454,
+      "unieval_relevance": 0.9725701465135751
+    },
+    {
+      "id": "13681714",
+      "unieval_coherence": 0.8932313309304301,
+      "unieval_fluency": 0.9516438478699265,
+      "unieval_relevance": 0.9066278003638575
+    },
+    {
+      "id": "13728433",
+      "unieval_coherence": 0.9843928692327344,
+      "unieval_fluency": 0.9584196516376255,
+      "unieval_relevance": 0.6624419663748149
+    },
+    {
+      "id": "13820579",
+      "unieval_coherence": 0.9713180991531867,
+      "unieval_fluency": 0.942394660051087,
+      "unieval_relevance": 0.9489886013983532
+    },
+    {
+      "id": "13682408",
+      "unieval_coherence": 0.8940206116990662,
+      "unieval_fluency": 0.9298579632988915,
+      "unieval_relevance": 0.32061632018045627
+    },
+    {
+      "id": "13727624",
+      "unieval_coherence": 0.9631631323494642,
+      "unieval_fluency": 0.9457355432469687,
+      "unieval_relevance": 0.9154920731187138
+    },
+    {
+      "id": "13731506",
+      "unieval_coherence": 0.37468053160589826,
+      "unieval_fluency": 0.9580296323350787,
+      "unieval_relevance": 0.9324689147956162
+    },
+    {
+      "id": "13731254",
+      "unieval_coherence": 0.9601244512952242,
+      "unieval_fluency": 0.9499446027425754,
+      "unieval_relevance": 0.9523872492078348
+    },
+    {
+      "id": "13728818",
+      "unieval_coherence": 0.923591464673606,
+      "unieval_fluency": 0.8728946801228396,
+      "unieval_relevance": 0.8665458312712458
+    },
+    {
+      "id": "13817335",
+      "unieval_coherence": 0.9837534466960857,
+      "unieval_fluency": 0.9338867464296586,
+      "unieval_relevance": 0.8920829763302943
+    },
+    {
+      "id": "13862283",
+      "unieval_coherence": 0.9254944634386635,
+      "unieval_fluency": 0.9622026672240028,
+      "unieval_relevance": 0.7552394295199554
+    },
+    {
+      "id": "13828550",
+      "unieval_coherence": 0.969844054274522,
+      "unieval_fluency": 0.9545674514500501,
+      "unieval_relevance": 0.9828056443434485
+    },
+    {
+      "id": "13829902",
+      "unieval_coherence": 0.911604582864174,
+      "unieval_fluency": 0.9636364407784791,
+      "unieval_relevance": 0.5840438838494214
+    },
+    {
+      "id": "13828281",
+      "unieval_coherence": 0.9859000014717713,
+      "unieval_fluency": 0.9342000126375862,
+      "unieval_relevance": 0.8436942162442386
+    },
+    {
+      "id": "13681989",
+      "unieval_coherence": 0.953585677284602,
+      "unieval_fluency": 0.9473175560497812,
+      "unieval_relevance": 0.9594006104300203
+    },
+    {
+      "id": "13819472",
+      "unieval_coherence": 0.9457493922015677,
+      "unieval_fluency": 0.9532709691289477,
+      "unieval_relevance": 0.9204846355655507
+    },
+    {
+      "id": "13811792",
+      "unieval_coherence": 0.7297142711025553,
+      "unieval_fluency": 0.9435956562296772,
+      "unieval_relevance": 0.8548489823772069
+    },
+    {
+      "id": "13813083",
+      "unieval_coherence": 0.7023483573050318,
+      "unieval_fluency": 0.9537570320411336,
+      "unieval_relevance": 0.6965545035828146
+    },
+    {
+      "id": "13862593",
+      "unieval_coherence": 0.9901139621923231,
+      "unieval_fluency": 0.9494394079360013,
+      "unieval_relevance": 0.9444118714237806
+    },
+    {
+      "id": "13611749",
+      "unieval_coherence": 0.9786201424308819,
+      "unieval_fluency": 0.961841503362622,
+      "unieval_relevance": 0.937545372818358
+    },
+    {
+      "id": "13728321-1",
+      "unieval_coherence": 0.976184001717182,
+      "unieval_fluency": 0.9440786030340245,
+      "unieval_relevance": 0.8627134594959602
+    },
+    {
+      "id": "13731258",
+      "unieval_coherence": 0.9560607907340899,
+      "unieval_fluency": 0.9656077388602057,
+      "unieval_relevance": 0.9590826758128956
+    },
+    {
+      "id": "13814886",
+      "unieval_coherence": 0.9813023736972912,
+      "unieval_fluency": 0.9567474740299364,
+      "unieval_relevance": 0.9893894792860309
+    },
+    {
+      "id": "13681871",
+      "unieval_coherence": 0.9177556629143507,
+      "unieval_fluency": 0.9407003969046999,
+      "unieval_relevance": 0.9071915997060233
+    },
+    {
+      "id": "13682100",
+      "unieval_coherence": 0.8879947625780452,
+      "unieval_fluency": 0.9679163992633734,
+      "unieval_relevance": 0.9351823603734118
+    },
+    {
+      "id": "13681102",
+      "unieval_coherence": 0.9308200671725063,
+      "unieval_fluency": 0.9563597391292387,
+      "unieval_relevance": 0.530930085000222
+    },
+    {
+      "id": "13729197",
+      "unieval_coherence": 0.9681013357792374,
+      "unieval_fluency": 0.9689379643449175,
+      "unieval_relevance": 0.9722454923981034
+    },
+    {
+      "id": "13680968",
+      "unieval_coherence": 0.964650378391936,
+      "unieval_fluency": 0.961444931605082,
+      "unieval_relevance": 0.6013084225510738
+    },
+    {
+      "id": "13680767",
+      "unieval_coherence": 0.9772221585702995,
+      "unieval_fluency": 0.9559601949760154,
+      "unieval_relevance": 0.9761623534421237
+    },
+    {
+      "id": "13827932",
+      "unieval_coherence": 0.9756729625625723,
+      "unieval_fluency": 0.941395209986351,
+      "unieval_relevance": 0.769482291037135
+    },
+    {
+      "id": "13730560",
+      "unieval_coherence": 0.9266454034540771,
+      "unieval_fluency": 0.960026941355241,
+      "unieval_relevance": 0.8194682837287388
+    },
+    {
+      "id": "13682578",
+      "unieval_coherence": 0.9553472687506982,
+      "unieval_fluency": 0.9647960246086043,
+      "unieval_relevance": 0.8819581047140154
+    },
+    {
+      "id": "13682475",
+      "unieval_coherence": 0.9738940059706443,
+      "unieval_fluency": 0.9671908714929405,
+      "unieval_relevance": 0.984466324247809
+    },
+    {
+      "id": "13680955",
+      "unieval_coherence": 0.9869366256163445,
+      "unieval_fluency": 0.9657737885831517,
+      "unieval_relevance": 0.9804379379662039
+    },
+    {
+      "id": "13729118",
+      "unieval_coherence": 0.9463559064464324,
+      "unieval_fluency": 0.9444199922727856,
+      "unieval_relevance": 0.5117478024987766
+    },
+    {
+      "id": "13730685",
+      "unieval_coherence": 0.9803537409826603,
+      "unieval_fluency": 0.9630918008947744,
+      "unieval_relevance": 0.6346624278756933
+    },
+    {
+      "id": "13728122",
+      "unieval_coherence": 0.907500064168385,
+      "unieval_fluency": 0.9704491036742795,
+      "unieval_relevance": 0.9370346909535555
+    },
+    {
+      "id": "13716405",
+      "unieval_coherence": 0.9811538338668195,
+      "unieval_fluency": 0.9552610919095361,
+      "unieval_relevance": 0.960341208614118
+    },
+    {
+      "id": "13681171",
+      "unieval_coherence": 0.4061847223406457,
+      "unieval_fluency": 0.8331411695572941,
+      "unieval_relevance": 0.9303936823286937
+    },
+    {
+      "id": "13682188",
+      "unieval_coherence": 0.9216098467315553,
+      "unieval_fluency": 0.9554408829839831,
+      "unieval_relevance": 0.966795862665352
+    },
+    {
+      "id": "13817819",
+      "unieval_coherence": 0.9673451856805119,
+      "unieval_fluency": 0.8920383026270411,
+      "unieval_relevance": 0.9673703094930491
+    },
+    {
+      "id": "13819721",
+      "unieval_coherence": 0.8992095725254008,
+      "unieval_fluency": 0.9482312911031667,
+      "unieval_relevance": 0.7450266908321332
+    },
+    {
+      "id": "13730570",
+      "unieval_coherence": 0.8677506811331537,
+      "unieval_fluency": 0.9588029576625547,
+      "unieval_relevance": 0.9016725394855393
+    },
+    {
+      "id": "13828334",
+      "unieval_coherence": 0.9624217995414882,
+      "unieval_fluency": 0.9405941718864422,
+      "unieval_relevance": 0.48987277432556414
+    },
+    {
+      "id": "13864673",
+      "unieval_coherence": 0.9564453669279349,
+      "unieval_fluency": 0.9578493414700536,
+      "unieval_relevance": 0.103023523496234
+    },
+    {
+      "id": "13730771",
+      "unieval_coherence": 0.9589061853462651,
+      "unieval_fluency": 0.9412045391636582,
+      "unieval_relevance": 0.9478779846496047
+    },
+    {
+      "id": "13728528",
+      "unieval_coherence": 0.9625055715541331,
+      "unieval_fluency": 0.8208480879956424,
+      "unieval_relevance": 0.20680180811405396
+    },
+    {
+      "id": "13680873",
+      "unieval_coherence": 0.9248614008238345,
+      "unieval_fluency": 0.962284923271003,
+      "unieval_relevance": 0.9756885699415977
+    },
+    {
+      "id": "13810096",
+      "unieval_coherence": 0.9337463023313255,
+      "unieval_fluency": 0.9568934627113761,
+      "unieval_relevance": 0.7291210042259986
+    },
+    {
+      "id": "13730077",
+      "unieval_coherence": 0.9702093681701931,
+      "unieval_fluency": 0.9604573712115164,
+      "unieval_relevance": 0.9582886406442557
+    },
+    {
+      "id": "13828328",
+      "unieval_coherence": 0.9632100012360937,
+      "unieval_fluency": 0.9576273721538019,
+      "unieval_relevance": 0.974489963651788
+    },
+    {
+      "id": "13730593",
+      "unieval_coherence": 0.5886610886591813,
+      "unieval_fluency": 0.9669672780124802,
+      "unieval_relevance": 0.9492944846654403
+    },
+    {
+      "id": "13611413",
+      "unieval_coherence": 0.7117777988050703,
+      "unieval_fluency": 0.9684548721971636,
+      "unieval_relevance": 0.9508220706111938
+    },
+    {
+      "id": "13728290",
+      "unieval_coherence": 0.9438506722322465,
+      "unieval_fluency": 0.9573975404578953,
+      "unieval_relevance": 0.5058116125915859
+    },
+    {
+      "id": "13727811",
+      "unieval_coherence": 0.9690674875889229,
+      "unieval_fluency": 0.8938874829967399,
+      "unieval_relevance": 0.018284626045235952
+    },
+    {
+      "id": "13862791",
+      "unieval_coherence": 0.9344187857390813,
+      "unieval_fluency": 0.7635537107318182,
+      "unieval_relevance": 0.9810471104457797
+    },
+    {
+      "id": "13611616",
+      "unieval_coherence": 0.9838769880626128,
+      "unieval_fluency": 0.9578124043338841,
+      "unieval_relevance": 0.9347168676495468
+    },
+    {
+      "id": "13821034",
+      "unieval_coherence": 0.9685058837258672,
+      "unieval_fluency": 0.9666427293312908,
+      "unieval_relevance": 0.950404233519302
+    },
+    {
+      "id": "13862536",
+      "unieval_coherence": 0.7771810609610498,
+      "unieval_fluency": 0.9584161884247822,
+      "unieval_relevance": 0.8722832153129458
+    },
+    {
+      "id": "13828451",
+      "unieval_coherence": 0.9802029255539818,
+      "unieval_fluency": 0.9635852192474499,
+      "unieval_relevance": 0.0576735480763093
+    },
+    {
+      "id": "13717358",
+      "unieval_coherence": 0.9481119260786991,
+      "unieval_fluency": 0.9214407419609116,
+      "unieval_relevance": 0.6143530783946838
+    },
+    {
+      "id": "13828297",
+      "unieval_coherence": 0.9547126567501026,
+      "unieval_fluency": 0.7623031310967383,
+      "unieval_relevance": 0.8016611807423066
+    },
+    {
+      "id": "13717250",
+      "unieval_coherence": 0.9511748170469859,
+      "unieval_fluency": 0.9604792066686393,
+      "unieval_relevance": 0.7345361814834874
+    },
+    {
+      "id": "13828274",
+      "unieval_coherence": 0.9641139519752774,
+      "unieval_fluency": 0.9262106182128259,
+      "unieval_relevance": 0.9590234659551801
+    },
+    {
+      "id": "13716518",
+      "unieval_coherence": 0.9747109653258416,
+      "unieval_fluency": 0.8168196928360724,
+      "unieval_relevance": 0.9252605002200571
+    },
+    {
+      "id": "13728954",
+      "unieval_coherence": 0.8253205169040232,
+      "unieval_fluency": 0.967304570487406,
+      "unieval_relevance": 0.9423183225883822
+    },
+    {
+      "id": "13680247",
+      "unieval_coherence": 0.988075363638771,
+      "unieval_fluency": 0.9578831115730322,
+      "unieval_relevance": 0.9861624358579665
+    },
+    {
+      "id": "13865102",
+      "unieval_coherence": 0.9802054294859085,
+      "unieval_fluency": 0.946504431474563,
+      "unieval_relevance": 0.8741866788808911
+    },
+    {
+      "id": "13864950",
+      "unieval_coherence": 0.955525491707616,
+      "unieval_fluency": 0.9543854583761997,
+      "unieval_relevance": 0.7344140782406813
+    },
+    {
+      "id": "13729704",
+      "unieval_coherence": 0.7953993111978583,
+      "unieval_fluency": 0.8441142106085159,
+      "unieval_relevance": 0.8875344782233752
+    },
+    {
+      "id": "13865120",
+      "unieval_coherence": 0.9387774009846441,
+      "unieval_fluency": 0.9637413974350699,
+      "unieval_relevance": 0.8792091808158179
+    },
+    {
+      "id": "13681594",
+      "unieval_coherence": 0.9638574604581206,
+      "unieval_fluency": 0.9575974948730734,
+      "unieval_relevance": 0.9720338316854122
+    },
+    {
+      "id": "13611426",
+      "unieval_coherence": 0.8371111049916535,
+      "unieval_fluency": 0.9265200667691141,
+      "unieval_relevance": 0.9467272641672131
+    },
+    {
+      "id": "13730553",
+      "unieval_coherence": 0.7789956832188057,
+      "unieval_fluency": 0.9054036027594692,
+      "unieval_relevance": 0.9180133908833977
+    },
+    {
+      "id": "13865144",
+      "unieval_coherence": 0.8975387130321901,
+      "unieval_fluency": 0.952687116557835,
+      "unieval_relevance": 0.884365370238987
+    },
+    {
+      "id": "13819831",
+      "unieval_coherence": 0.985745415275175,
+      "unieval_fluency": 0.9541382339514237,
+      "unieval_relevance": 0.9535754392922852
+    },
+    {
+      "id": "13729409",
+      "unieval_coherence": 0.9787659717093032,
+      "unieval_fluency": 0.9568688893160566,
+      "unieval_relevance": 0.8373396569404967
+    },
+    {
+      "id": "13682461-1",
+      "unieval_coherence": 0.966020645016316,
+      "unieval_fluency": 0.7459309121433094,
+      "unieval_relevance": 0.6020776217134396
+    },
+    {
+      "id": "13611836",
+      "unieval_coherence": 0.9513127380012455,
+      "unieval_fluency": 0.9316697027879416,
+      "unieval_relevance": 0.8994781715763369
+    },
+    {
+      "id": "13829607",
+      "unieval_coherence": 0.8348908255395393,
+      "unieval_fluency": 0.9638869919324983,
+      "unieval_relevance": 0.8862108316508263
+    },
+    {
+      "id": "13728118",
+      "unieval_coherence": 0.752276470804391,
+      "unieval_fluency": 0.9314834626096755,
+      "unieval_relevance": 0.6756701396363346
+    },
+    {
+      "id": "13863014",
+      "unieval_coherence": 0.9451973093433194,
+      "unieval_fluency": 0.9654747511837591,
+      "unieval_relevance": 0.8378490737919573
+    },
+    {
+      "id": "13828110",
+      "unieval_coherence": 0.9853511221649691,
+      "unieval_fluency": 0.9386276421637721,
+      "unieval_relevance": 0.9618114719483633
+    },
+    {
+      "id": "13680401",
+      "unieval_coherence": 0.961842881100842,
+      "unieval_fluency": 0.9384518154339797,
+      "unieval_relevance": 0.984342318856402
+    },
+    {
+      "id": "13731424",
+      "unieval_coherence": 0.9639856193622209,
+      "unieval_fluency": 0.9614796561561785,
+      "unieval_relevance": 0.9476965124893868
+    },
+    {
+      "id": "13729106-1",
+      "unieval_coherence": 0.980368320020203,
+      "unieval_fluency": 0.9650530424874031,
+      "unieval_relevance": 0.9110483319839294
+    },
+    {
+      "id": "13863084",
+      "unieval_coherence": 0.9445943043584961,
+      "unieval_fluency": 0.9240679106849807,
+      "unieval_relevance": 0.7226797967473242
+    },
+    {
+      "id": "13830127",
+      "unieval_coherence": 0.9268872925043179,
+      "unieval_fluency": 0.9200211136614879,
+      "unieval_relevance": 0.9725307468293608
+    },
+    {
+      "id": "13681429",
+      "unieval_coherence": 0.9745137136901463,
+      "unieval_fluency": 0.9567270224823406,
+      "unieval_relevance": 0.6884107981017077
+    },
+    {
+      "id": "13681520",
+      "unieval_coherence": 0.6949882098210185,
+      "unieval_fluency": 0.6375440705065283,
+      "unieval_relevance": 0.004878694310818851
+    },
+    {
+      "id": "13731240",
+      "unieval_coherence": 0.8955271426552209,
+      "unieval_fluency": 0.9620608547544526,
+      "unieval_relevance": 0.42607986659852587
+    },
+    {
+      "id": "13829372",
+      "unieval_coherence": 0.9406895299918165,
+      "unieval_fluency": 0.9549326357893024,
+      "unieval_relevance": 0.25965492252303246
+    },
+    {
+      "id": "13729918",
+      "unieval_coherence": 0.6979679748085262,
+      "unieval_fluency": 0.9152166507290745,
+      "unieval_relevance": 0.9778310916894196
+    },
+    {
+      "id": "13716782",
+      "unieval_coherence": 0.8906122864511221,
+      "unieval_fluency": 0.7705643035692833,
+      "unieval_relevance": 0.11635818962707825
+    },
+    {
+      "id": "13728821",
+      "unieval_coherence": 0.9565214194024798,
+      "unieval_fluency": 0.9578309551133838,
+      "unieval_relevance": 0.63158330797619
+    },
+    {
+      "id": "13829842",
+      "unieval_coherence": 0.9754310206052164,
+      "unieval_fluency": 0.9471372868790332,
+      "unieval_relevance": 0.9428467281870169
+    },
+    {
+      "id": "13821023",
+      "unieval_coherence": 0.8410468365371279,
+      "unieval_fluency": 0.7266332869983723,
+      "unieval_relevance": 0.6223813258219607
+    },
+    {
+      "id": "13730896",
+      "unieval_coherence": 0.9532341787922165,
+      "unieval_fluency": 0.7106647871525854,
+      "unieval_relevance": 0.32871898378808506
+    },
+    {
+      "id": "13820473",
+      "unieval_coherence": 0.9675175809756751,
+      "unieval_fluency": 0.9566923548697699,
+      "unieval_relevance": 0.8732201115951184
+    },
+    {
+      "id": "13829374",
+      "unieval_coherence": 0.5317627167469933,
+      "unieval_fluency": 0.7056145395781188,
+      "unieval_relevance": 0.12394423216467469
+    },
+    {
+      "id": "13681619",
+      "unieval_coherence": 0.9157712598711312,
+      "unieval_fluency": 0.9557594517320428,
+      "unieval_relevance": 0.8934645496953718
+    },
+    {
+      "id": "13611491",
+      "unieval_coherence": 0.9699569493050478,
+      "unieval_fluency": 0.960939622016828,
+      "unieval_relevance": 0.9711727505457536
+    },
+    {
+      "id": "13810230",
+      "unieval_coherence": 0.9232330741032733,
+      "unieval_fluency": 0.9668021748311996,
+      "unieval_relevance": 0.9626193068198747
+    },
+    {
+      "id": "13729996",
+      "unieval_coherence": 0.7233927122064899,
+      "unieval_fluency": 0.7361382460721853,
+      "unieval_relevance": 0.20617637011370846
+    },
+    {
+      "id": "13815087",
+      "unieval_coherence": 0.9853114390277677,
+      "unieval_fluency": 0.9580476292713311,
+      "unieval_relevance": 0.9654195703030591
+    },
+    {
+      "id": "13612019",
+      "unieval_coherence": 0.9776110850923875,
+      "unieval_fluency": 0.9353281224356916,
+      "unieval_relevance": 0.9302626946143043
+    },
+    {
+      "id": "13731495",
+      "unieval_coherence": 0.9710266303893107,
+      "unieval_fluency": 0.9251998889130879,
+      "unieval_relevance": 0.9819631042067059
+    },
+    {
+      "id": "13821847",
+      "unieval_coherence": 0.9711085966425804,
+      "unieval_fluency": 0.9581455382622499,
+      "unieval_relevance": 0.8678403598425969
+    },
+    {
+      "id": "13829367",
+      "unieval_coherence": 0.9731938959973627,
+      "unieval_fluency": 0.9509214060895048,
+      "unieval_relevance": 0.9364150376644351
+    },
+    {
+      "id": "13828762",
+      "unieval_coherence": 0.8801061628472816,
+      "unieval_fluency": 0.893918070636343,
+      "unieval_relevance": 0.45330979169620844
+    },
+    {
+      "id": "13817550",
+      "unieval_coherence": 0.9646938949565265,
+      "unieval_fluency": 0.9310639115296303,
+      "unieval_relevance": 0.9731935787717543
+    },
+    {
+      "id": "13729140",
+      "unieval_coherence": 0.9825550309046156,
+      "unieval_fluency": 0.9581742349009312,
+      "unieval_relevance": 0.9562557835501097
+    },
+    {
+      "id": "13829783",
+      "unieval_coherence": 0.9441285362266125,
+      "unieval_fluency": 0.9585513515550899,
+      "unieval_relevance": 0.7228769939015068
+    },
+    {
+      "id": "13716595",
+      "unieval_coherence": 0.9647222902264847,
+      "unieval_fluency": 0.9573829762175824,
+      "unieval_relevance": 0.8515847677874823
+    },
+    {
+      "id": "13863098",
+      "unieval_coherence": 0.9395173044269322,
+      "unieval_fluency": 0.9648227997136737,
+      "unieval_relevance": 0.9506350157341393
+    },
+    {
+      "id": "13819045",
+      "unieval_coherence": 0.9701300919784793,
+      "unieval_fluency": 0.9617425382337205,
+      "unieval_relevance": 0.9550254270317943
+    },
+    {
+      "id": "13819958",
+      "unieval_coherence": 0.9735113880213816,
+      "unieval_fluency": 0.8611215704028587,
+      "unieval_relevance": 0.6225607331911949
+    },
+    {
+      "id": "13611946",
+      "unieval_coherence": 0.9874366120354415,
+      "unieval_fluency": 0.9531173388416337,
+      "unieval_relevance": 0.9660653216105656
+    },
+    {
+      "id": "13865481",
+      "unieval_coherence": 0.9634308663563728,
+      "unieval_fluency": 0.9264744910294741,
+      "unieval_relevance": 0.8418784065006651
+    },
+    {
+      "id": "13728157",
+      "unieval_coherence": 0.9542803560689861,
+      "unieval_fluency": 0.9603747582651769,
+      "unieval_relevance": 0.946705446340367
+    },
+    {
+      "id": "13828502",
+      "unieval_coherence": 0.9242216099817744,
+      "unieval_fluency": 0.9459286381159093,
+      "unieval_relevance": 0.8714364582077752
+    },
+    {
+      "id": "13681191",
+      "unieval_coherence": 0.9851119496768329,
+      "unieval_fluency": 0.9774125471587038,
+      "unieval_relevance": 0.9755984875269879
+    },
+    {
+      "id": "13682380",
+      "unieval_coherence": 0.9666167855870869,
+      "unieval_fluency": 0.9610580016495732,
+      "unieval_relevance": 0.4520456536879512
+    },
+    {
+      "id": "13813401",
+      "unieval_coherence": 0.9513393972187156,
+      "unieval_fluency": 0.9596294883732113,
+      "unieval_relevance": 0.824536025649804
+    },
+    {
+      "id": "13611734",
+      "unieval_coherence": 0.9417513872353929,
+      "unieval_fluency": 0.9307914812052213,
+      "unieval_relevance": 0.34984120308356237
+    },
+    {
+      "id": "13727920",
+      "unieval_coherence": 0.9601547877177669,
+      "unieval_fluency": 0.7418430986912528,
+      "unieval_relevance": 0.6372786850323099
+    },
+    {
+      "id": "13864476",
+      "unieval_coherence": 0.947082331404973,
+      "unieval_fluency": 0.9555414521557651,
+      "unieval_relevance": 0.9536332819444602
+    },
+    {
+      "id": "13731446",
+      "unieval_coherence": 0.9739009201355249,
+      "unieval_fluency": 0.9386372092142966,
+      "unieval_relevance": 0.9274612767094249
+    },
+    {
+      "id": "13717307",
+      "unieval_coherence": 0.9082862484294922,
+      "unieval_fluency": 0.9398440147141666,
+      "unieval_relevance": 0.8581872296838912
+    },
+    {
+      "id": "13864836",
+      "unieval_coherence": 0.9118423749555292,
+      "unieval_fluency": 0.921874652615665,
+      "unieval_relevance": 0.7349007166757688
+    },
+    {
+      "id": "13681870",
+      "unieval_coherence": 0.9487692957533433,
+      "unieval_fluency": 0.5777121245739611,
+      "unieval_relevance": 0.08344592919460236
+    },
+    {
+      "id": "13817081",
+      "unieval_coherence": 0.9698957713591541,
+      "unieval_fluency": 0.9163038261343724,
+      "unieval_relevance": 0.8368642333314349
+    },
+    {
+      "id": "13681521",
+      "unieval_coherence": 0.9631729284278872,
+      "unieval_fluency": 0.942945393048228,
+      "unieval_relevance": 0.9419484294494217
+    },
+    {
+      "id": "13731261",
+      "unieval_coherence": 0.961727657894502,
+      "unieval_fluency": 0.8610180819650989,
+      "unieval_relevance": 0.49131308734990076
+    },
+    {
+      "id": "13727739",
+      "unieval_coherence": 0.9671815898285873,
+      "unieval_fluency": 0.9516025981573605,
+      "unieval_relevance": 0.9655568364036845
+    },
+    {
+      "id": "13728825",
+      "unieval_coherence": 0.9431502237878813,
+      "unieval_fluency": 0.9676961355178507,
+      "unieval_relevance": 0.9796598098088272
+    },
+    {
+      "id": "13730473",
+      "unieval_coherence": 0.9605388476494667,
+      "unieval_fluency": 0.954654467419857,
+      "unieval_relevance": 0.796158460952499
+    },
+    {
+      "id": "13814020",
+      "unieval_coherence": 0.7412353673441471,
+      "unieval_fluency": 0.9557930852690801,
+      "unieval_relevance": 0.5883442486587148
+    },
+    {
+      "id": "13829508",
+      "unieval_coherence": 0.9094576250405574,
+      "unieval_fluency": 0.931362614216575,
+      "unieval_relevance": 0.3623075838261396
+    },
+    {
+      "id": "13809978",
+      "unieval_coherence": 0.8695165822542297,
+      "unieval_fluency": 0.9530754132536664,
+      "unieval_relevance": 0.9308237905929713
+    },
+    {
+      "id": "13829183",
+      "unieval_coherence": 0.9647731342531628,
+      "unieval_fluency": 0.9233955888960332,
+      "unieval_relevance": 0.3622534157179861
+    },
+    {
+      "id": "13828929",
+      "unieval_coherence": 0.8826703009017549,
+      "unieval_fluency": 0.935089505911793,
+      "unieval_relevance": 0.44260721007514586
+    },
+    {
+      "id": "13727581",
+      "unieval_coherence": 0.9659275264676134,
+      "unieval_fluency": 0.9529771173729359,
+      "unieval_relevance": 0.8885698437624612
+    },
+    {
+      "id": "13728981",
+      "unieval_coherence": 0.9507094191842852,
+      "unieval_fluency": 0.9391501139496383,
+      "unieval_relevance": 0.7939101759385061
+    },
+    {
+      "id": "13863081",
+      "unieval_coherence": 0.9873191194688629,
+      "unieval_fluency": 0.9514331520844734,
+      "unieval_relevance": 0.7765928655661168
+    },
+    {
+      "id": "13821497",
+      "unieval_coherence": 0.9194761560998341,
+      "unieval_fluency": 0.9186074728798067,
+      "unieval_relevance": 0.6953926380390039
+    },
+    {
+      "id": "13810494",
+      "unieval_coherence": 0.9822518247171256,
+      "unieval_fluency": 0.9515857123021929,
+      "unieval_relevance": 0.5903402187355671
+    },
+    {
+      "id": "13728942",
+      "unieval_coherence": 0.7971232984654881,
+      "unieval_fluency": 0.9613457234494603,
+      "unieval_relevance": 0.967868002025639
+    },
+    {
+      "id": "13864860",
+      "unieval_coherence": 0.9765667610987064,
+      "unieval_fluency": 0.922869792322451,
+      "unieval_relevance": 0.9393587457527183
+    },
+    {
+      "id": "13731138",
+      "unieval_coherence": 0.9151839972351682,
+      "unieval_fluency": 0.9524737195545002,
+      "unieval_relevance": 0.9653164649179589
+    },
+    {
+      "id": "13727549",
+      "unieval_coherence": 0.961532556226179,
+      "unieval_fluency": 0.959164116384283,
+      "unieval_relevance": 0.9901249291199117
+    },
+    {
+      "id": "13821299",
+      "unieval_coherence": 0.8626471965325848,
+      "unieval_fluency": 0.9539019766124613,
+      "unieval_relevance": 0.0725702406200913
+    },
+    {
+      "id": "13829232",
+      "unieval_coherence": 0.9779378387310272,
+      "unieval_fluency": 0.9684316690385586,
+      "unieval_relevance": 0.9669351347387638
+    },
+    {
+      "id": "13827939",
+      "unieval_coherence": 0.9656105412881852,
+      "unieval_fluency": 0.9644880579213065,
+      "unieval_relevance": 0.5289697527167027
+    },
+    {
+      "id": "13862717",
+      "unieval_coherence": 0.5495239757369069,
+      "unieval_fluency": 0.9569786853342582,
+      "unieval_relevance": 0.8758628535415253
+    },
+    {
+      "id": "13729811",
+      "unieval_coherence": 0.8769093309564212,
+      "unieval_fluency": 0.8429991168516504,
+      "unieval_relevance": 0.11839657668453077
+    },
+    {
+      "id": "13864470",
+      "unieval_coherence": 0.9707053307331198,
+      "unieval_fluency": 0.9507039788184968,
+      "unieval_relevance": 0.9748344803488802
+    },
+    {
+      "id": "13728767-1",
+      "unieval_coherence": 0.9349199962264177,
+      "unieval_fluency": 0.9565754121391636,
+      "unieval_relevance": 0.7960467044821358
+    },
+    {
+      "id": "13730566",
+      "unieval_coherence": 0.9015376538698259,
+      "unieval_fluency": 0.9563737339065428,
+      "unieval_relevance": 0.8255800509458222
+    },
+    {
+      "id": "13715917",
+      "unieval_coherence": 0.9614383359735207,
+      "unieval_fluency": 0.9611149712223424,
+      "unieval_relevance": 0.9593389664014165
+    },
+    {
+      "id": "13864469",
+      "unieval_coherence": 0.9567264678140794,
+      "unieval_fluency": 0.9493184684197694,
+      "unieval_relevance": 0.8507253084301849
+    },
+    {
+      "id": "13716120",
+      "unieval_coherence": 0.9753494400583298,
+      "unieval_fluency": 0.9376396197499798,
+      "unieval_relevance": 0.9585987683149527
+    },
+    {
+      "id": "13810877",
+      "unieval_coherence": 0.9163491195282365,
+      "unieval_fluency": 0.9264026562864563,
+      "unieval_relevance": 0.8711397087365939
+    },
+    {
+      "id": "13729618",
+      "unieval_coherence": 0.9079287215655588,
+      "unieval_fluency": 0.9092499735928219,
+      "unieval_relevance": 0.12044136764173151
+    },
+    {
+      "id": "13717117",
+      "unieval_coherence": 0.7426906278667341,
+      "unieval_fluency": 0.6747850297743746,
+      "unieval_relevance": 0.8792009041815296
+    },
+    {
+      "id": "13731166",
+      "unieval_coherence": 0.9898247444678675,
+      "unieval_fluency": 0.9437430824811609,
+      "unieval_relevance": 0.9620965508226663
+    },
+    {
+      "id": "13682349",
+      "unieval_coherence": 0.6267053225213766,
+      "unieval_fluency": 0.9503096816175015,
+      "unieval_relevance": 0.9236098795369537
+    },
+    {
+      "id": "13829456",
+      "unieval_coherence": 0.010704640052176808,
+      "unieval_fluency": 0.7866939494182333,
+      "unieval_relevance": 0.0014108207395898355
+    },
+    {
+      "id": "13682321",
+      "unieval_coherence": 0.9854435870662984,
+      "unieval_fluency": 0.960806280308515,
+      "unieval_relevance": 0.24746401849484345
+    },
+    {
+      "id": "13813019",
+      "unieval_coherence": 0.9376829545064151,
+      "unieval_fluency": 0.9386616361527542,
+      "unieval_relevance": 0.42507799923324
+    },
+    {
+      "id": "13682062",
+      "unieval_coherence": 0.9764094496371721,
+      "unieval_fluency": 0.9525418252945971,
+      "unieval_relevance": 0.8489320894007467
+    },
+    {
+      "id": "13811899",
+      "unieval_coherence": 0.9714186752268955,
+      "unieval_fluency": 0.9455976799369266,
+      "unieval_relevance": 0.7386305175782211
+    },
+    {
+      "id": "13862364",
+      "unieval_coherence": 0.9758101105604603,
+      "unieval_fluency": 0.9499992177193403,
+      "unieval_relevance": 0.9531230240202287
+    },
+    {
+      "id": "13814079",
+      "unieval_coherence": 0.9643958423496416,
+      "unieval_fluency": 0.9615415417987945,
+      "unieval_relevance": 0.1135788994530156
+    },
+    {
+      "id": "13862650",
+      "unieval_coherence": 0.9563144412276037,
+      "unieval_fluency": 0.9620654644060312,
+      "unieval_relevance": 0.9385729084787292
+    },
+    {
+      "id": "13716625",
+      "unieval_coherence": 0.9575372905792322,
+      "unieval_fluency": 0.9282424090766451,
+      "unieval_relevance": 0.7336242472229829
+    },
+    {
+      "id": "13819925",
+      "unieval_coherence": 0.7543982606293034,
+      "unieval_fluency": 0.4771887671376793,
+      "unieval_relevance": 0.2792744952290936
+    },
+    {
+      "id": "13716592",
+      "unieval_coherence": 0.9075699416359698,
+      "unieval_fluency": 0.9300258148744206,
+      "unieval_relevance": 0.07110280895236895
+    },
+    {
+      "id": "13730597",
+      "unieval_coherence": 0.9211269968419721,
+      "unieval_fluency": 0.968023534420578,
+      "unieval_relevance": 0.9085999565764158
+    },
+    {
+      "id": "13864432",
+      "unieval_coherence": 0.8954598678977455,
+      "unieval_fluency": 0.9533878807723342,
+      "unieval_relevance": 0.9044352849910123
+    },
+    {
+      "id": "13716726",
+      "unieval_coherence": 0.9825858089179421,
+      "unieval_fluency": 0.9648450310951389,
+      "unieval_relevance": 0.9083000582956859
+    },
+    {
+      "id": "13730711",
+      "unieval_coherence": 0.9769111114044574,
+      "unieval_fluency": 0.9543813203430548,
+      "unieval_relevance": 0.9301405614518703
+    },
+    {
+      "id": "13862372",
+      "unieval_coherence": 0.9452587255024173,
+      "unieval_fluency": 0.7978896691843418,
+      "unieval_relevance": 0.9225929538702897
+    },
+    {
+      "id": "13730521",
+      "unieval_coherence": 0.7440704183217242,
+      "unieval_fluency": 0.9534184881714154,
+      "unieval_relevance": 0.9164739271204457
+    },
+    {
+      "id": "13680903",
+      "unieval_coherence": 0.9703748671624326,
+      "unieval_fluency": 0.9583314320460127,
+      "unieval_relevance": 0.7517961667569935
+    },
+    {
+      "id": "13864638",
+      "unieval_coherence": 0.9888019758869787,
+      "unieval_fluency": 0.9643659023139424,
+      "unieval_relevance": 0.20231441199650893
+    },
+    {
+      "id": "13810193",
+      "unieval_coherence": 0.9687281664953005,
+      "unieval_fluency": 0.9635295900519156,
+      "unieval_relevance": 0.6316870119194962
+    },
+    {
+      "id": "13864511",
+      "unieval_coherence": 0.9827940624258322,
+      "unieval_fluency": 0.9678461082599754,
+      "unieval_relevance": 0.8731972242332641
+    },
+    {
+      "id": "13611729",
+      "unieval_coherence": 0.9878499750835109,
+      "unieval_fluency": 0.9671303169796542,
+      "unieval_relevance": 0.7980129335867105
+    },
+    {
+      "id": "13680316",
+      "unieval_coherence": 0.9543178316801532,
+      "unieval_fluency": 0.9548716904137753,
+      "unieval_relevance": 0.9686170952791469
+    },
+    {
+      "id": "13728213",
+      "unieval_coherence": 0.9794108086856206,
+      "unieval_fluency": 0.9647943388311491,
+      "unieval_relevance": 0.9559968569941932
+    },
+    {
+      "id": "13731296",
+      "unieval_coherence": 0.8650037321054185,
+      "unieval_fluency": 0.9592174296029304,
+      "unieval_relevance": 0.6130201333200969
+    },
+    {
+      "id": "13728117",
+      "unieval_coherence": 0.9740402309561339,
+      "unieval_fluency": 0.957191427126601,
+      "unieval_relevance": 0.9717116745131261
+    },
+    {
+      "id": "13864699",
+      "unieval_coherence": 0.8404748329002232,
+      "unieval_fluency": 0.9346414402743408,
+      "unieval_relevance": 0.7908406533441179
+    },
+    {
+      "id": "13810210",
+      "unieval_coherence": 0.9802076535675266,
+      "unieval_fluency": 0.9597043461200976,
+      "unieval_relevance": 0.9809032860091728
+    },
+    {
+      "id": "13830046",
+      "unieval_coherence": 0.9513718728172169,
+      "unieval_fluency": 0.9083695474856749,
+      "unieval_relevance": 0.9225968695280343
+    },
+    {
+      "id": "13730138",
+      "unieval_coherence": 0.9674603105064244,
+      "unieval_fluency": 0.9622906015515145,
+      "unieval_relevance": 0.9435271463448207
+    },
+    {
+      "id": "13731177",
+      "unieval_coherence": 0.9003763459779157,
+      "unieval_fluency": 0.9521144603340882,
+      "unieval_relevance": 0.34475289663938097
+    },
+    {
+      "id": "13728101",
+      "unieval_coherence": 0.9604211184211269,
+      "unieval_fluency": 0.9487289637222951,
+      "unieval_relevance": 0.9290638490037647
+    },
+    {
+      "id": "13810006",
+      "unieval_coherence": 0.9428715620121286,
+      "unieval_fluency": 0.9379141256085792,
+      "unieval_relevance": 0.4940018477036014
+    },
+    {
+      "id": "13730484",
+      "unieval_coherence": 0.9800309965107854,
+      "unieval_fluency": 0.9614896979050793,
+      "unieval_relevance": 0.9435400379532598
+    },
+    {
+      "id": "13682340",
+      "unieval_coherence": 0.9767474403957307,
+      "unieval_fluency": 0.9698409928093215,
+      "unieval_relevance": 0.9520349212338065
+    },
+    {
+      "id": "13809965",
+      "unieval_coherence": 0.9836391876640207,
+      "unieval_fluency": 0.6586591553577704,
+      "unieval_relevance": 0.9697121129120208
+    },
+    {
+      "id": "13731361",
+      "unieval_coherence": 0.9753248919047337,
+      "unieval_fluency": 0.9576324363592802,
+      "unieval_relevance": 0.8827321002379567
+    },
+    {
+      "id": "13682217",
+      "unieval_coherence": 0.9846587062139025,
+      "unieval_fluency": 0.958545263763661,
+      "unieval_relevance": 0.6259453168714223
+    },
+    {
+      "id": "13727573-1",
+      "unieval_coherence": 0.9398253096291412,
+      "unieval_fluency": 0.931429483265697,
+      "unieval_relevance": 0.6051459739198302
+    },
+    {
+      "id": "13731055",
+      "unieval_coherence": 0.9446164034446981,
+      "unieval_fluency": 0.7905109983946875,
+      "unieval_relevance": 0.707456001808181
+    },
+    {
+      "id": "13828119",
+      "unieval_coherence": 0.9454709996293476,
+      "unieval_fluency": 0.9574206562450877,
+      "unieval_relevance": 0.9645391165788875
+    },
+    {
+      "id": "13863035",
+      "unieval_coherence": 0.9720538283907553,
+      "unieval_fluency": 0.9665882376634656,
+      "unieval_relevance": 0.9349679881765451
+    },
+    {
+      "id": "13729445",
+      "unieval_coherence": 0.9732867873571268,
+      "unieval_fluency": 0.9498314741366405,
+      "unieval_relevance": 0.7974167398294144
+    },
+    {
+      "id": "13611880",
+      "unieval_coherence": 0.9512519029234904,
+      "unieval_fluency": 0.9524931999795786,
+      "unieval_relevance": 0.7550364343351298
+    },
+    {
+      "id": "13828456",
+      "unieval_coherence": 0.8272939634593779,
+      "unieval_fluency": 0.965482224441468,
+      "unieval_relevance": 0.8223494634577128
+    },
+    {
+      "id": "13681174",
+      "unieval_coherence": 0.9700995493318872,
+      "unieval_fluency": 0.9515404352098547,
+      "unieval_relevance": 0.27073251374079066
+    },
+    {
+      "id": "13727810",
+      "unieval_coherence": 0.9554476584229855,
+      "unieval_fluency": 0.9367155944891281,
+      "unieval_relevance": 0.2734014214593887
+    },
+    {
+      "id": "13814606",
+      "unieval_coherence": 0.8095391194664456,
+      "unieval_fluency": 0.9551899083771149,
+      "unieval_relevance": 0.9074468467940885
+    },
+    {
+      "id": "13716413",
+      "unieval_coherence": 0.7207188901395408,
+      "unieval_fluency": 0.6517697080780255,
+      "unieval_relevance": 0.022667235729988237
+    },
+    {
+      "id": "13681516",
+      "unieval_coherence": 0.9599081621183319,
+      "unieval_fluency": 0.9641625253978577,
+      "unieval_relevance": 0.9324333606370752
+    },
+    {
+      "id": "13680521",
+      "unieval_coherence": 0.9770152317718991,
+      "unieval_fluency": 0.9548126237438388,
+      "unieval_relevance": 0.7203088535303999
+    },
+    {
+      "id": "13731077",
+      "unieval_coherence": 0.9869391695330578,
+      "unieval_fluency": 0.9612528158143997,
+      "unieval_relevance": 0.9360183161524719
+    },
+    {
+      "id": "13716564",
+      "unieval_coherence": 0.9872344684097649,
+      "unieval_fluency": 0.9585818119213456,
+      "unieval_relevance": 0.9232446923820654
+    },
+    {
+      "id": "13727763",
+      "unieval_coherence": 0.8100763599656566,
+      "unieval_fluency": 0.9476457622616579,
+      "unieval_relevance": 0.07209346169960154
+    },
+    {
+      "id": "13862356",
+      "unieval_coherence": 0.9464117509840279,
+      "unieval_fluency": 0.9268608287313806,
+      "unieval_relevance": 0.8536929089818701
+    },
+    {
+      "id": "13727705",
+      "unieval_coherence": 0.9764517757634666,
+      "unieval_fluency": 0.9543392186252635,
+      "unieval_relevance": 0.8811157728114737
+    },
+    {
+      "id": "13829478",
+      "unieval_coherence": 0.7517378469772571,
+      "unieval_fluency": 0.9572285124043244,
+      "unieval_relevance": 0.7703240953214329
+    },
+    {
+      "id": "13681362",
+      "unieval_coherence": 0.9049609750052009,
+      "unieval_fluency": 0.9690560545441642,
+      "unieval_relevance": 0.9752720783250761
+    },
+    {
+      "id": "13727716",
+      "unieval_coherence": 0.9727513416010438,
+      "unieval_fluency": 0.9171339794855051,
+      "unieval_relevance": 0.8889821508122787
+    },
+    {
+      "id": "13864453",
+      "unieval_coherence": 0.7776581155216769,
+      "unieval_fluency": 0.9607081056197507,
+      "unieval_relevance": 0.7767883498109098
+    },
+    {
+      "id": "13730863",
+      "unieval_coherence": 0.889959274833788,
+      "unieval_fluency": 0.8805097583612733,
+      "unieval_relevance": 0.9309386260869308
+    },
+    {
+      "id": "13821078",
+      "unieval_coherence": 0.9498771600736731,
+      "unieval_fluency": 0.9519888844077595,
+      "unieval_relevance": 0.9701754566576415
+    },
+    {
+      "id": "13681055",
+      "unieval_coherence": 0.9903698773856038,
+      "unieval_fluency": 0.9463633862628706,
+      "unieval_relevance": 0.9324463559975048
+    },
+    {
+      "id": "13865057",
+      "unieval_coherence": 0.07833480749908608,
+      "unieval_fluency": 0.626126583729035,
+      "unieval_relevance": 0.27603699946820387
+    },
+    {
+      "id": "13862663",
+      "unieval_coherence": 0.9831371429502965,
+      "unieval_fluency": 0.9380286603199091,
+      "unieval_relevance": 0.9640714554271278
+    },
+    {
+      "id": "13819324",
+      "unieval_coherence": 0.9591560395167339,
+      "unieval_fluency": 0.8307924260553863,
+      "unieval_relevance": 0.9838933183701645
+    },
+    {
+      "id": "13809894",
+      "unieval_coherence": 0.9896132149810525,
+      "unieval_fluency": 0.9348699136356733,
+      "unieval_relevance": 0.7386701791697864
+    },
+    {
+      "id": "13717011",
+      "unieval_coherence": 0.4236324385044629,
+      "unieval_fluency": 0.4793262297695025,
+      "unieval_relevance": 0.4404582364895207
+    },
+    {
+      "id": "13811786",
+      "unieval_coherence": 0.9718524540363137,
+      "unieval_fluency": 0.920436140226196,
+      "unieval_relevance": 0.801744648972558
+    },
+    {
+      "id": "13680782",
+      "unieval_coherence": 0.9679820539785526,
+      "unieval_fluency": 0.9647426991693153,
+      "unieval_relevance": 0.9447509104697833
+    },
+    {
+      "id": "13819440",
+      "unieval_coherence": 0.9846659074368624,
+      "unieval_fluency": 0.883449683701409,
+      "unieval_relevance": 0.9894490833378381
+    },
+    {
+      "id": "13729761",
+      "unieval_coherence": 0.9754101840609658,
+      "unieval_fluency": 0.9455274687095705,
+      "unieval_relevance": 0.9757735481501907
+    },
+    {
+      "id": "13828346",
+      "unieval_coherence": 0.9437566366788738,
+      "unieval_fluency": 0.9633464523425517,
+      "unieval_relevance": 0.888916419886695
+    },
+    {
+      "id": "13717034",
+      "unieval_coherence": 0.952598979632929,
+      "unieval_fluency": 0.9486613075322954,
+      "unieval_relevance": 0.8851238467040623
+    },
+    {
+      "id": "13811563-1",
+      "unieval_coherence": 0.9605944970491357,
+      "unieval_fluency": 0.9613866281957416,
+      "unieval_relevance": 0.9376082221685008
+    },
+    {
+      "id": "13819343",
+      "unieval_coherence": 0.9587044763179389,
+      "unieval_fluency": 0.9410859427125455,
+      "unieval_relevance": 0.9363072727654604
+    },
+    {
+      "id": "13829066",
+      "unieval_coherence": 0.9209073895346298,
+      "unieval_fluency": 0.7500688127605261,
+      "unieval_relevance": 0.3391598185785394
+    },
+    {
+      "id": "13716506",
+      "unieval_coherence": 0.8726649487743685,
+      "unieval_fluency": 0.9594446961129975,
+      "unieval_relevance": 0.8364450056839207
+    },
+    {
+      "id": "13611791",
+      "unieval_coherence": 0.9714433017812866,
+      "unieval_fluency": 0.9360063372061425,
+      "unieval_relevance": 0.9820467414472259
+    },
+    {
+      "id": "13729306",
+      "unieval_coherence": 0.934409780050257,
+      "unieval_fluency": 0.9554496611879348,
+      "unieval_relevance": 0.1258663454434722
+    },
+    {
+      "id": "13680305",
+      "unieval_coherence": 0.98381777488501,
+      "unieval_fluency": 0.9596209829373776,
+      "unieval_relevance": 0.9753434631531872
+    },
+    {
+      "id": "13862438",
+      "unieval_coherence": 0.8944749487071788,
+      "unieval_fluency": 0.9514697664551682,
+      "unieval_relevance": 0.5565620129524111
+    },
+    {
+      "id": "13818744",
+      "unieval_coherence": 0.9755032475248547,
+      "unieval_fluency": 0.9606998968344357,
+      "unieval_relevance": 0.8898360159210106
+    },
+    {
+      "id": "13728397",
+      "unieval_coherence": 0.9675060350819243,
+      "unieval_fluency": 0.9517859442230862,
+      "unieval_relevance": 0.9483432965922909
+    },
+    {
+      "id": "13810165",
+      "unieval_coherence": 0.849959885071374,
+      "unieval_fluency": 0.9419437172124405,
+      "unieval_relevance": 0.8474686853509885
+    },
+    {
+      "id": "13829523",
+      "unieval_coherence": 0.9717833813235018,
+      "unieval_fluency": 0.9519383805163367,
+      "unieval_relevance": 0.9143332652944508
+    },
+    {
+      "id": "13865093",
+      "unieval_coherence": 0.5581357950089294,
+      "unieval_fluency": 0.006928916075070132,
+      "unieval_relevance": 0.06463501999183768
+    },
+    {
+      "id": "13729313",
+      "unieval_coherence": 0.734353396923096,
+      "unieval_fluency": 0.5323303641260452,
+      "unieval_relevance": 0.27674054057372605
+    },
+    {
+      "id": "13863052",
+      "unieval_coherence": 0.9219369190444164,
+      "unieval_fluency": 0.9494835535295582,
+      "unieval_relevance": 0.5555952559164772
+    },
+    {
+      "id": "13731481",
+      "unieval_coherence": 0.9755358716615186,
+      "unieval_fluency": 0.6415908364605115,
+      "unieval_relevance": 0.3163487812560564
+    },
+    {
+      "id": "13820639",
+      "unieval_coherence": 0.8176784304546312,
+      "unieval_fluency": 0.9544452631745173,
+      "unieval_relevance": 0.22848343685585584
+    },
+    {
+      "id": "13829254",
+      "unieval_coherence": 0.9221326982123932,
+      "unieval_fluency": 0.8957840681902902,
+      "unieval_relevance": 0.8712628300117654
+    },
+    {
+      "id": "13829695",
+      "unieval_coherence": 0.9814744553685114,
+      "unieval_fluency": 0.9556876683924161,
+      "unieval_relevance": 0.9807997857032011
+    },
+    {
+      "id": "13862900",
+      "unieval_coherence": 0.9420755119152356,
+      "unieval_fluency": 0.9423125075488616,
+      "unieval_relevance": 0.9571224803894983
+    },
+    {
+      "id": "13681891",
+      "unieval_coherence": 0.9425398888421459,
+      "unieval_fluency": 0.9685241455908582,
+      "unieval_relevance": 0.49200123966830084
+    },
+    {
+      "id": "13680391",
+      "unieval_coherence": 0.975150671463647,
+      "unieval_fluency": 0.9658853576023018,
+      "unieval_relevance": 0.9708021027534538
+    },
+    {
+      "id": "13611832",
+      "unieval_coherence": 0.9589834310880144,
+      "unieval_fluency": 0.949077677091679,
+      "unieval_relevance": 0.8655803934678769
+    },
+    {
+      "id": "13716404",
+      "unieval_coherence": 0.8591014838653802,
+      "unieval_fluency": 0.9606800623457076,
+      "unieval_relevance": 0.3332900597821725
+    },
+    {
+      "id": "13864430",
+      "unieval_coherence": 0.9595716768001359,
+      "unieval_fluency": 0.8932175856600907,
+      "unieval_relevance": 0.7776003101373925
+    },
+    {
+      "id": "13865430",
+      "unieval_coherence": 0.9367598403900167,
+      "unieval_fluency": 0.9593294157176394,
+      "unieval_relevance": 0.4683971820760582
+    },
+    {
+      "id": "13731338",
+      "unieval_coherence": 0.9155582122815371,
+      "unieval_fluency": 0.9610275413028049,
+      "unieval_relevance": 0.843299551696642
+    },
+    {
+      "id": "13865445",
+      "unieval_coherence": 0.8074804190345968,
+      "unieval_fluency": 0.9470574019268059,
+      "unieval_relevance": 0.923411840254112
+    },
+    {
+      "id": "13611508",
+      "unieval_coherence": 0.834998908928328,
+      "unieval_fluency": 0.9374702665006672,
+      "unieval_relevance": 0.9239479310221995
+    },
+    {
+      "id": "13730310",
+      "unieval_coherence": 0.9833814375427351,
+      "unieval_fluency": 0.9432292284882027,
+      "unieval_relevance": 0.9655446390115721
+    },
+    {
+      "id": "13680539",
+      "unieval_coherence": 0.9042908873416236,
+      "unieval_fluency": 0.9625494066374571,
+      "unieval_relevance": 0.9415700726218893
+    },
+    {
+      "id": "13865367",
+      "unieval_coherence": 0.9546319732352543,
+      "unieval_fluency": 0.9526124982197429,
+      "unieval_relevance": 0.7359112358205767
+    },
+    {
+      "id": "13681441",
+      "unieval_coherence": 0.9214093305558266,
+      "unieval_fluency": 0.9387226559026333,
+      "unieval_relevance": 0.756728668281874
+    },
+    {
+      "id": "13809941",
+      "unieval_coherence": 0.9561940812020571,
+      "unieval_fluency": 0.9173081212904384,
+      "unieval_relevance": 0.9418283438833666
+    },
+    {
+      "id": "13728877",
+      "unieval_coherence": 0.9573427323540429,
+      "unieval_fluency": 0.9625733157002626,
+      "unieval_relevance": 0.6728688487752298
+    },
+    {
+      "id": "13729234",
+      "unieval_coherence": 0.9684385728165795,
+      "unieval_fluency": 0.9606249941437919,
+      "unieval_relevance": 0.9515318223107853
+    },
+    {
+      "id": "13612216",
+      "unieval_coherence": 0.9707580330313184,
+      "unieval_fluency": 0.9563994511116656,
+      "unieval_relevance": 0.8892833804355883
+    },
+    {
+      "id": "13716653",
+      "unieval_coherence": 0.9526785473871147,
+      "unieval_fluency": 0.957233510538833,
+      "unieval_relevance": 0.6524379144268557
+    },
+    {
+      "id": "13865170",
+      "unieval_coherence": 0.8938063823596564,
+      "unieval_fluency": 0.9703804843007011,
+      "unieval_relevance": 0.8928233200224988
+    },
+    {
+      "id": "13715861",
+      "unieval_coherence": 0.9453330445429942,
+      "unieval_fluency": 0.9263359189523612,
+      "unieval_relevance": 0.5005196116362727
+    },
+    {
+      "id": "13829438",
+      "unieval_coherence": 0.9900140816135004,
+      "unieval_fluency": 0.9532864532251244,
+      "unieval_relevance": 0.9311236505798255
+    },
+    {
+      "id": "13810151",
+      "unieval_coherence": 0.9534173307626647,
+      "unieval_fluency": 0.9656845409970932,
+      "unieval_relevance": 0.005446652600385875
+    },
+    {
+      "id": "13821357",
+      "unieval_coherence": 0.9747563611378692,
+      "unieval_fluency": 0.9206916883923204,
+      "unieval_relevance": 0.35550446575775546
+    },
+    {
+      "id": "13611902-1",
+      "unieval_coherence": 0.9858772351423167,
+      "unieval_fluency": 0.9349131669366518,
+      "unieval_relevance": 0.9911194410587412
+    },
+    {
+      "id": "13820989",
+      "unieval_coherence": 0.3311640422402896,
+      "unieval_fluency": 0.9540966086652278,
+      "unieval_relevance": 0.9645237598966313
+    },
+    {
+      "id": "13717193",
+      "unieval_coherence": 0.9815405438129113,
+      "unieval_fluency": 0.961283479261283,
+      "unieval_relevance": 0.9029940502195318
+    },
+    {
+      "id": "13829115",
+      "unieval_coherence": 0.9716630637228872,
+      "unieval_fluency": 0.9583232051755078,
+      "unieval_relevance": 0.8034387242510532
+    },
+    {
+      "id": "13818810",
+      "unieval_coherence": 0.7424425846001843,
+      "unieval_fluency": 0.153266859945284,
+      "unieval_relevance": 0.483411506726969
+    }
+  ],
+  "provenance": {
+    "source": {
+      "url": "https://github.com/maszhongming/UniEval.git",
+      "revision": "d33e7b6cfebe97b2bafe435adbd818230d5a416a"
+    },
+    "model": {
+      "repo_id": "MingZhong/unieval-sum",
+      "revision": "ed8da5a8aa01b19d49a5f8738d382ced54b73ad0",
+      "weight_file": "pytorch_model.bin",
+      "weight_sha256": "5965efa9fb9ba88b0b7dc4e074e247119ee62e1e105ea314d2af50c91b32354f"
+    },
+    "max_input_length": 1024,
+    "batch_size": 1,
+    "dimensions": [
+      "coherence",
+      "fluency",
+      "relevance"
+    ],
+    "software": {
+      "python": "3.11.18",
+      "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+      "packages": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.30.2",
+        "tokenizers": "0.13.3",
+        "numpy": "1.26.4",
+        "sentencepiece": "0.2.0",
+        "safetensors": "0.4.5",
+        "huggingface-hub": "0.26.2",
+        "rouge-score": "0.1.2",
+        "spacy": "3.7.5",
+        "pytorch-lightning": "1.9.5"
+      }
+    }
+  },
+  "predictions_sha256": "1b19204ce761d345c28faa209c25a69f0f2c97a1b94f91cf4c80bc0cfd441693",
+  "run_id": "s341418__mle__flan-t5-base__seed42"
+}

@@ -1,0 +1,6 @@
+
+Command started 2026-12-06T19:36:54.079803+00:00: ['score', '--metric', 'rouge', '--model', 'base', '--seed', '42', '--device', 'cpu']
+{
+  "metric": "rouge",
+  "scored_rows": 819
+}

@@ -1,0 +1,46 @@
+
+Command started 2026-12-06T19:15:37.267619+00:00: ['stress', '--model', 'small', '--seed', '42', '--device', 'cuda:0']
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+{
+  "n_dialogues": 20,
+  "n_pairs": 60,
+  "overall": {
+    "gap": {
+      "mean": 0.4406080802281697,
+      "ci95": [
+        0.31960029020905495,
+        0.5487917588651179
+      ]
+    },
+    "preference": {
+      "mean": 0.8833333333333332,
+      "ci95": [
+        0.7999999999999999,
+        0.9666666666666666
+      ]
+    }
+  },
+  "edit_bins": {
+    "low": {
+      "count": 2,
+      "mean_gap": 0.3308532238006592,
+      "mean_preference": 1.0
+    },
+    "medium": {
+      "count": 11,
+      "mean_gap": 0.5693744637749412,
+      "mean_preference": 1.0
+    },
+    "high": {
+      "count": 47,
+      "mean_gap": 0.41514168648009603,
+      "mean_preference": 0.851063829787234
+    }
+  },
+  "bootstrap_unit": "dialogue",
+  "bootstrap_seed": 2026,
+  "bootstrap_repetitions": 2000,
+  "tie_tolerance": 1e-08,
+  "interpretation": "Agreement with teacher contrast labels; not verified factual accuracy."
+}

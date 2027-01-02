@@ -1,0 +1,58 @@
+{
+  "n_dialogues": 20,
+  "n_pairs": 60,
+  "overall": {
+    "gap": {
+      "mean": 0.5572648008664449,
+      "ci95": [
+        0.43573815767963725,
+        0.6691262956460317
+      ]
+    },
+    "preference": {
+      "mean": 0.9333333333333332,
+      "ci95": [
+        0.85,
+        1.0
+      ]
+    }
+  },
+  "edit_bins": {
+    "low": {
+      "count": 2,
+      "mean_gap": 0.36633002758026123,
+      "mean_preference": 1.0
+    },
+    "medium": {
+      "count": 11,
+      "mean_gap": 0.6644384644248269,
+      "mean_preference": 1.0
+    },
+    "high": {
+      "count": 47,
+      "mean_gap": 0.5403064869819804,
+      "mean_preference": 0.9148936170212766
+    }
+  },
+  "bootstrap_unit": "dialogue",
+  "bootstrap_seed": 2026,
+  "bootstrap_repetitions": 2000,
+  "tie_tolerance": 1e-08,
+  "interpretation": "Agreement with teacher contrast labels; not verified factual accuracy.",
+  "base_minus_small": {
+    "gap": {
+      "mean": 0.11665672063827515,
+      "ci95": [
+        0.07304985856016476,
+        0.1606970327099164
+      ]
+    },
+    "preference": {
+      "mean": 0.05,
+      "ci95": [
+        0.0,
+        0.10000000000000002
+      ]
+    }
+  }
+}

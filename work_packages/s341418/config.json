@@ -1,0 +1,47 @@
+{
+  "schema_version": "rawr-results-v1",
+  "protocol": "rawr-fast-2026-12-06",
+  "student_id": "s341418",
+  "method": "mle",
+  "split_protocol": "rawr-2026-v2",
+  "seed": 42,
+  "source_prefix": "summarize: ",
+  "max_source_tokens": 512,
+  "max_target_tokens": 128,
+  "training": {
+    "steps": 300,
+    "microbatch_dialogues": 1,
+    "effective_batch_dialogues": 8,
+    "learning_rate": 0.00003,
+    "betas": [0.9, 0.999],
+    "epsilon": 1e-8,
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "warmup_steps": 0,
+    "eval_every": 50,
+    "precision": "float32",
+    "label_smoothing": 0.0,
+    "checkpoint_metric": "dev_alignscore",
+    "checkpoint_tie_break": "earliest_step"
+  },
+  "generation": {
+    "do_sample": false,
+    "num_beams": 4,
+    "max_new_tokens": 128,
+    "length_penalty": 1.0,
+    "early_stopping": true
+  },
+  "evaluation": {
+    "inference_batch_size": 1,
+    "warmup_examples": 4,
+    "alignscore_model": "roberta-base",
+    "alignscore_mode": "nli_sp",
+    "unieval_model": "MingZhong/unieval-sum",
+    "rouge_use_stemmer": false,
+    "score_scale": "0-1",
+    "stress_target_truncation": false,
+    "stress_tie_tolerance": 1e-8,
+    "bootstrap_repetitions": 2000,
+    "bootstrap_seed": 2026
+  }
+}

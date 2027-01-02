@@ -1,0 +1,24 @@
+{
+  "created": "2026-12-07T03:49:22.785642+00:00",
+  "code": {
+    "git_commit": "1c2135c01490d161878e4bcb0d74f886ceb9d02b",
+    "package_source_sha256": {
+      "analysis.py": "c51dc11e16f8d55605961b6b96dd892b152f30617ac65e361c6f80019758cb09",
+      "common.py": "e543e29a0fcb684a173dd3f6ada233718b46ca7d466d6e367b82a41fe441f641",
+      "data.py": "5dbee7aa398e8b8d3e40c01e849aa5f44f94c53a8e95c2e2730ec7481e69f6ef",
+      "evaluation.py": "5d0cb5864c8adb2693384fc6037f1d415c769e66c7cf540e597376f3e35f559b",
+      "execute.py": "da58a40d0eae3430d431473c36933c5e4c9edb81151f5051c18e58af9f9af890",
+      "method.py": "45b8061d38113120b6db01b3ab4d0404f65dfcc9fe70f2b9cb3d5ad8c7f7c755",
+      "metric_worker.py": "22295a4e14716db7303249c6d81236288c56f4db1c8c9545a0780d55203b7679",
+      "run.py": "d6055f52f1a40f0a1f6a7f5d6799cb6504a3dd8028faa70f3a85078ccff25eca",
+      "setup_assets.py": "0f26a38ad96f778055b3e8a77513c2142fdedb68f306841f063aeb536b6e0a6a",
+      "test_package.py": "668cf9d8d4fffd71b53da846dbf0d2afe6fc447e373d9c5d25e5ef6e84275e90",
+      "validation.py": "cc3b77625399ae49ca0ce7321c7f93abcd37fe859a92fd4efc67644884a515fa"
+    }
+  },
+  "seed": 42,
+  "inputs": [
+    "runs/flan-t5-small/seed-42",
+    "runs/flan-t5-base/seed-42"
+  ]
+}

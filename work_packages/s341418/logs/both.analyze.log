@@ -1,0 +1,86 @@
+
+Command started 2026-12-06T19:37:10.725654+00:00: ['analyze', '--seed', '42']
+{
+  "e1": [
+    {
+      "model_size": "small",
+      "alignscore": 0.7673359433344255,
+      "unieval_coherence": 0.804936247616537,
+      "unieval_fluency": 0.8854985440790875,
+      "unieval_relevance": 0.6135485783844495,
+      "rouge1": 0.44072225753999095,
+      "rouge2": 0.2048177446837088,
+      "rougeL": 0.3659406565103085,
+      "total_parameters": 76961152,
+      "trainable_parameters": 76961152,
+      "model_weight_bytes": 307867048,
+      "training_wall_seconds": 315.6243465280277,
+      "development_seconds": 148.11219872994116,
+      "training_peak_gpu_bytes": 1720766464,
+      "generation_wall_seconds": 384.68734907603357,
+      "seconds_per_example": 0.4697037229255599,
+      "generation_peak_gpu_bytes": 460357632,
+      "generated_tokens_per_second": 56.47703271808361
+    },
+    {
+      "model_size": "base",
+      "alignscore": 0.8112140498232092,
+      "unieval_coherence": 0.9134284648000665,
+      "unieval_fluency": 0.9224169604402866,
+      "unieval_relevance": 0.7641385807707167,
+      "rouge1": 0.49292708208820324,
+      "rouge2": 0.2491265357733923,
+      "rougeL": 0.4077938490287959,
+      "total_parameters": 247577856,
+      "trainable_parameters": 247577856,
+      "model_weight_bytes": 990345064,
+      "training_wall_seconds": 445.26009841501946,
+      "development_seconds": 176.78657474403735,
+      "training_peak_gpu_bytes": 5303713792,
+      "generation_wall_seconds": 537.4599537110189,
+      "seconds_per_example": 0.6562392597204137,
+      "generation_peak_gpu_bytes": 1438199296,
+      "generated_tokens_per_second": 43.590224421811996
+    }
+  ],
+  "e2": [
+    {
+      "model_size": "small",
+      "n_dialogues": 20,
+      "n_pairs": 60,
+      "mean_gap": 0.4406080802281697,
+      "gap_ci_low": 0.31960029020905495,
+      "gap_ci_high": 0.5487917588651179,
+      "mean_preference": 0.8833333333333332,
+      "preference_ci_low": 0.7999999999999999,
+      "preference_ci_high": 0.9666666666666666
+    },
+    {
+      "model_size": "base",
+      "n_dialogues": 20,
+      "n_pairs": 60,
+      "mean_gap": 0.5572648008664449,
+      "gap_ci_low": 0.43573815767963725,
+      "gap_ci_high": 0.6691262956460317,
+      "mean_preference": 0.9333333333333332,
+      "preference_ci_low": 0.85,
+      "preference_ci_high": 1.0
+    }
+  ],
+  "base_minus_small": {
+    "gap": {
+      "mean": 0.11665672063827515,
+      "ci95": [
+        0.07304985856016476,
+        0.1606970327099164
+      ]
+    },
+    "preference": {
+      "mean": 0.05,
+      "ci95": [
+        0.0,
+        0.10000000000000002
+      ]
+    }
+  }
+}

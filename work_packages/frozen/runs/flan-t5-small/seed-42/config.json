@@ -1,0 +1,42 @@
+{
+  "schema_version": "rawr-results-v1",
+  "protocol": "rawr-fast-2026-12-06",
+  "student_id": "s364094",
+  "method": "frozen",
+  "split_protocol": "rawr-2026-v2",
+  "seed": 42,
+  "source_prefix": "summarize: ",
+  "max_source_tokens": 512,
+  "max_target_tokens": 128,
+  "training": null,
+  "generation": {
+    "do_sample": false,
+    "num_beams": 4,
+    "max_new_tokens": 128,
+    "length_penalty": 1.0,
+    "early_stopping": true
+  },
+  "evaluation": {
+    "inference_batch_size": 1,
+    "warmup_examples": 4,
+    "alignscore_model": "roberta-base",
+    "alignscore_mode": "nli_sp",
+    "unieval_model": "MingZhong/unieval-sum",
+    "rouge_use_stemmer": false,
+    "score_scale": "0-1",
+    "stress_target_truncation": false,
+    "stress_tie_tolerance": 1e-08,
+    "bootstrap_repetitions": 2000,
+    "bootstrap_seed": 2026
+  },
+  "training_reason": "not_applicable",
+  "optimizer_steps": 0,
+  "model": "google/flan-t5-small",
+  "run_id": "s364094__frozen__flan-t5-small__seed42",
+  "selected_step": null,
+  "checkpoint": {
+    "location": "https://huggingface.co/google/flan-t5-small",
+    "revision_requested": "main (default)",
+    "revision_note": "The exact revision was not recorded during the run. The 60 stress pairs match s360905's run of revision 0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab to within 1e-5."
+  }
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "size": "small",
+    "source": "dev only",
+    "prediction": {
+      "run_id": "development-loading-probe",
+      "id": "d2a3071c6ee88ccb54a0ea6e4694e4d2a916f5b470ef34a56c33844cab36c3ed",
+      "prediction": "Thomas texted back to the BBC about 70 casualties.",
+      "generated_tokens": 13,
+      "source_tokens_before_truncation": 242,
+      "source_truncated": false
+    },
+    "note": "Loading/generation check, not final results."
+  },
+  {
+    "size": "base",
+    "source": "dev only",
+    "prediction": {
+      "run_id": "development-loading-probe",
+      "id": "d2a3071c6ee88ccb54a0ea6e4694e4d2a916f5b470ef34a56c33844cab36c3ed",
+      "prediction": "Leah, Sarah and Adam are worried about the situation in Paris. Thomas texted back that he's safe in Normandy.",
+      "generated_tokens": 31,
+      "source_tokens_before_truncation": 242,
+      "source_truncated": false
+    },
+    "note": "Loading/generation check, not final results."
+  }
+]

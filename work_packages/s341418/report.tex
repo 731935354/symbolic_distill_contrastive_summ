@@ -1,0 +1,27 @@
+\paragraph{MLE size and factual-error study.}
+We fine-tuned FLAN-T5-small and FLAN-T5-base using human-reference cross-entropy.
+After removing one exact test overlap, we used 159 training, 20 development and
+20 contrast-evaluation dialogues. Both models received 300 AdamW updates with
+an effective batch of eight and seed 42. Development AlignScore selected updates
+150 and 50, respectively.
+
+For E1, all 819 test dialogues were summarized with four beams. Small/base
+AlignScore was 0.767/0.811 and ROUGE-L was 0.366/0.408. Base improved all seven
+quality measures but required 247.6M versus 77.0M parameters and 0.656 versus
+0.470 seconds per example on the same RTX 2080 Ti. The source-length table
+contains 692, 116 and 11 examples in the at-most-256, 257--512 and over-512-token
+groups. ROUGE-L declined across these groups for both sizes; this observational
+comparison cannot isolate truncation's effect. Resource and quality tables accompany
+the compact size-comparison figure.
+
+For E2, full-target normalized likelihood preferred intended positives in 53/60
+and 56/60 pairs. With 2,000 dialogue-cluster bootstrap draws, the paired preference
+difference was five percentage points (95\% interval: zero to ten). All failures
+occurred in the high-edit bin; low/medium bins contained only two/eleven pairs.
+Shorter negatives were more often preferred than longer negatives. Selected failures
+included speaker swaps and invented events; one positive also overstated a speaker's
+intention. Likelihood therefore need not imply factual support.
+
+These results use one seed and teacher-provided labels. Small subgroups, automatic
+metric errors and label uncertainty limit generalization; this is a low-data
+adaptation, not a full-paper numerical reproduction.

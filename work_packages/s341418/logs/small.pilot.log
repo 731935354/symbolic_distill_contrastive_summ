@@ -1,0 +1,87 @@
+
+Command started 2026-12-06T18:56:29.186732+00:00: ['pilot', '--model', 'small', '--seed', '42', '--device', 'cuda:0']
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+small update 1/2: CE=1.87453
+small update 2/2: CE=1.81653
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.dense.bias', 'lm_head.layer_norm.bias', 'lm_head.dense.weight', 'lm_head.layer_norm.weight', 'lm_head.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/lightning_fabric/utilities/cloud_io.py:51: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  return torch.load(f, map_location=map_location)  # type: ignore[arg-type]
+Lightning automatically upgraded your loaded checkpoint from v1.7.7 to v1.9.5. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint --file work_packages/s341418/assets/alignscore/AlignScore-base.ckpt`
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.dense.bias', 'lm_head.layer_norm.bias', 'lm_head.dense.weight', 'lm_head.layer_norm.weight', 'lm_head.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+dev step=2 AlignScore=0.722893; selected=2
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.layer_norm.weight', 'lm_head.layer_norm.bias', 'lm_head.bias', 'lm_head.dense.weight', 'lm_head.dense.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/lightning_fabric/utilities/cloud_io.py:51: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  return torch.load(f, map_location=map_location)  # type: ignore[arg-type]
+Lightning automatically upgraded your loaded checkpoint from v1.7.7 to v1.9.5. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint --file work_packages/s341418/assets/alignscore/AlignScore-base.ckpt`
+Some weights of the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base were not used when initializing RobertaModel: ['lm_head.layer_norm.weight', 'lm_head.layer_norm.bias', 'lm_head.bias', 'lm_head.dense.weight', 'lm_head.dense.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at /home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/assets/roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Traceback (most recent call last):
+  File "/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/metric_worker.py", line 121, in <module>
+    main()
+  File "/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/metric_worker.py", line 109, in main
+    scores, provenance = globals()[args.metric](rows, args.device, lock)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/metric_worker.py", line 58, in unieval
+    from metric import evaluator as module
+  File "/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/external/UniEval/metric/evaluator.py", line 6, in <module>
+    from utils import add_question, print_scores
+  File "/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/external/UniEval/utils.py", line 1, in <module>
+    from prettytable import PrettyTable
+ModuleNotFoundError: No module named 'prettytable'
+Traceback (most recent call last):
+  File "/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/run.py", line 116, in main
+    result = dispatch(args)
+             ^^^^^^^^^^^^^^
+  File "/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/run.py", line 101, in dispatch
+    score_run(directory, metric, data.load('dev')[:2], method.device_for(args.device))
+  File "/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/evaluation.py", line 99, in score_run
+    result = metric_worker(metric, rows, device=device)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/evaluation.py", line 74, in metric_worker
+    subprocess.run(command, check=True)
+  File "/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/bin/python', '/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/metric_worker.py', '--metric', 'unieval', '--input', '/tmp/rawr-metric-ke3dp1vh/input.jsonl', '--output', '/tmp/rawr-metric-ke3dp1vh/output.json', '--device', 'cuda:0']' returned non-zero exit status 1.
+
+Command started 2026-12-06T18:57:39.644380+00:00: ['pilot', '--model', 'small', '--seed', '42', '--device', 'cuda:0', '--resume']
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+/home/k_faz/Desktop/DNLP/symbolic_distill_contrastive_summ/work_packages/s341418/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Evaluating coherence of 2 samples !!!
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:00<00:00,  3.68it/s]100%|██████████| 2/2 [00:00<00:00,  6.04it/s]
+Evaluating fluency of 2 samples !!!
+  0%|          | 0/3 [00:00<?, ?it/s] 67%|██████▋   | 2/3 [00:00<00:00, 19.82it/s]100%|██████████| 3/3 [00:00<00:00, 19.50it/s]
+Evaluating relevance of 2 samples !!!
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 19.97it/s]100%|██████████| 2/2 [00:00<00:00, 19.94it/s]
+{
+  "pilot": true,
+  "model": "small",
+  "dev_predictions": 2,
+  "dev_stress_pairs": 6,
+  "note": "Pilot artifacts are not final E1/E2 evidence."
+}

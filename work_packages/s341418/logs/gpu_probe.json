@@ -1,0 +1,7 @@
+{
+  "time": "2026-12-06T18:46:47.406610+00:00",
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "cuda_forward_backward": true,
+  "allocated_bytes": 17099264,
+  "note": "Synthetic runtime check; not experimental results. NVML still reports a version mismatch."
+}

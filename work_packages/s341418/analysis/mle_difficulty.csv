@@ -1,0 +1,13 @@
+model_size,dimension,group,count,mean_gap,mean_preference
+small,edit_bin,low,2,0.3308532238006592,1.0
+small,edit_bin,medium,11,0.5693744637749412,1.0
+small,edit_bin,high,47,0.41514168648009603,0.851063829787234
+small,length_difference,negative_shorter,23,0.30861887206201966,0.782608695652174
+small,length_difference,same_length,3,0.5307605266571045,1.0
+small,length_difference,negative_longer,34,0.5219402698909535,0.9411764705882353
+base,edit_bin,low,2,0.36633002758026123,1.0
+base,edit_bin,medium,11,0.6644384644248269,1.0
+base,edit_bin,high,47,0.5403064869819804,0.9148936170212766
+base,length_difference,negative_shorter,23,0.4356752063917077,0.8695652173913043
+base,length_difference,same_length,3,0.6135139067967733,1.0
+base,length_difference,negative_longer,34,0.634553428958444,0.9705882352941176

@@ -1,0 +1,24 @@
+% Generated from real run exports; inspect analysis/examples_to_review.md before final submission.
+\paragraph{MLE size and factual-error study.}
+We adapted FLAN-T5-small and FLAN-T5-base using human-reference cross-entropy
+only. The shared checksum-verified protocol removed one exact overlap with the
+test set and allocated 159 dialogues to training, 20 to development and 20 to
+held-out contrast evaluation. We used 300 AdamW updates, an effective batch of
+eight dialogues and seed 42. The checkpoint with the highest development
+AlignScore was selected before final test and contrast evaluation.
+
+For E1, we generated summaries for all 819 test dialogues with four beams and
+measured consistency, coherence, fluency, relevance, reference overlap and
+resource use. Small/base mean AlignScore was 0.767/0.811 and ROUGE-L
+was 0.366/0.408. The accompanying source-length table separates
+inputs of at most 256, 257--512 and more than 512 tokens; the last group is
+subject to source truncation.
+
+For E2, we compared full-target, valid-token-normalized conditional
+log-likelihoods for all 60 intended positive/negative pairs. Small/base
+agreement with the intended labels was 0.883/0.933. We grouped errors
+by lexical edit distance and signed summary-length difference and calculated
+95\% intervals by resampling dialogues, retaining each dialogue's three pairs.
+These exploratory results describe one seed and a small adaptation set;
+they do not establish training stability or verified factual accuracy.
+Automatic evaluation and the teacher-provided contrast labels may be noisy.
